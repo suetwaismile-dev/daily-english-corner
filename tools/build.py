@@ -99,8 +99,10 @@ def check_day(path, day, errors, warnings):
         errors.append(f"{name}: bad date {date!r}")
         return
     news = day.get("news", [])
-    if not 3 <= len(news) <= 5:
-        errors.append(f"{name}: need 3 to 5 news items, found {len(news)}")
+    for lv in LEVELS:
+        n = sum(1 for item in news if lv in item.get("levels", {}))
+        if not 3 <= n <= 5:
+            errors.append(f"{name}: level {lv} needs 3 to 5 news stories, found {n}")
     seen_urls = {}
     for i, item in enumerate(news):
         where = f"{name} news[{i}]"
@@ -118,12 +120,16 @@ def check_day(path, day, errors, warnings):
             errors.append(f"{where}: tag is missing")
         check_svg(item.get("art"), where, errors)
         levels = item.get("levels", {})
+        if not levels:
+            errors.append(f"{where}: story has no levels")
+        for lv in levels:
+            if lv not in LEVELS:
+                errors.append(f"{where}: unknown level {lv}")
         for lv in LEVELS:
             block = levels.get(lv)
             w2 = f"{where} {lv}"
-            if not block:
-                errors.append(f"{w2}: missing level")
-                continue
+            if block is None:
+                continue  # this story is not used at this level
             for key in ("title", "en", "zh"):
                 if not block.get(key):
                     errors.append(f"{w2}: '{key}' is missing")
@@ -282,8 +288,8 @@ def render_level(day, lv, page_date):
     news_date = day.get("news_label", "")
     out = [f'<div class="lv" data-lv="{lv}">']
     out.append(f'<section class="wrap" id="news-{lv}"><div class="sec-title"><h2>📰 今日新聞</h2><span>{esc(news_date)}・{lv} 程度</span></div>')
-    out += [render_news(n, lv) for n in day["news"]]
-    out.append(f'<p class="src">每則新聞都是我照原報導、用 {lv} 程度的英文重寫的，點「原文出處」可以看原報導。</p>')
+    out += [render_news(n, lv) for n in day["news"] if lv in n["levels"]]
+    out.append(f'<p class="src">這些新聞是按 {lv} 程度挑的，都是我照原報導、用 {lv} 程度的英文重寫的，點「原文出處」可以看原報導。</p>')
     out.append(toc(lv, "news") + "</section>")
     films = [m for m in day["movies"] if m.get("words", {}).get(lv)]
     out.append(f'<section class="wrap" id="movies-{lv}"><div class="sec-title"><h2>🎬 電影台詞</h2><span>原台詞・標出 {lv} 程度的生詞</span></div>')
@@ -337,8 +343,8 @@ def word_index(days):
     for day in days:
         d = day["date"]
         for item in day["news"]:
-            for lv in LEVELS:
-                for wd in item["levels"][lv]["words"]:
+            for lv, block in item["levels"].items():
+                for wd in block["words"]:
                     k = (wd["w"].lower(), lv)
                     e = idx.setdefault(k, {"w": wd["w"], "zh": wd["zh"], "lv": lv, "d": []})
                     if d not in e["d"]:
@@ -366,7 +372,7 @@ def render_page(template, day, all_dates, latest, link, idx, day_links):
     rep = {
         "{{TITLE}}": f"每日英文角・{page_date.month}/{page_date.day}",
         "{{DATE_LABEL}}": date_label(page_date),
-        "{{COUNT_FALLBACK}}": f"今天 {len(day['news'])} 則國際新聞・4 個程度",
+        "{{COUNT_FALLBACK}}": "4 個程度，各有不同的新聞",
         "{{OLD_DAY_NOTE}}": old,
         "{{LEVEL_BUTTONS}}": buttons,
         "{{LEVEL_BLOCKS}}": "\n".join(render_level(day, lv, page_date) for lv in LEVELS),

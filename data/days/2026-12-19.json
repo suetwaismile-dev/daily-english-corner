@@ -1,7 +1,108 @@
 {
  "date": "2026-12-19",
- "news_label": "12 月 17–18 日的國際消息",
+ "news_label": "按程度挑選的新聞",
  "news": [
+  {
+   "id": "indoor-species",
+   "tag": "科學 Science",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"房子裡的小甲蟲和蜘蛛插圖\"><rect width=\"320\" height=\"110\" fill=\"#f6efe2\"/><path d=\"M60 100 V52 L120 16 L180 52 V100 Z\" fill=\"#fff\" stroke=\"#b9a98c\" stroke-width=\"3\"/><rect x=\"104\" y=\"66\" width=\"32\" height=\"34\" fill=\"#d9c6a5\"/><rect x=\"74\" y=\"60\" width=\"20\" height=\"18\" fill=\"#cfe5f3\" stroke=\"#b9a98c\"/><rect x=\"146\" y=\"60\" width=\"20\" height=\"18\" fill=\"#cfe5f3\" stroke=\"#b9a98c\"/><rect y=\"100\" width=\"320\" height=\"10\" fill=\"#9cbf7a\"/><g transform=\"translate(226 48)\"><ellipse cx=\"0\" cy=\"0\" rx=\"16\" ry=\"13\" fill=\"#e0582b\"/><path d=\"M0 -13 V13\" stroke=\"#2b2622\" stroke-width=\"2\"/><circle cx=\"-7\" cy=\"-3\" r=\"3\" fill=\"#2b2622\"/><circle cx=\"7\" cy=\"4\" r=\"3\" fill=\"#2b2622\"/><circle cx=\"0\" cy=\"-16\" r=\"5\" fill=\"#2b2622\"/></g><g transform=\"translate(282 30)\" stroke=\"#2b2622\" stroke-width=\"2\" fill=\"none\"><path d=\"M0 -30 V-6\"/><path d=\"M-14 -8 L-4 -2 M-16 2 L-4 2 M-14 12 L-4 6 M14 -8 L4 -2 M16 2 L4 2 M14 12 L4 6\"/><circle cx=\"0\" cy=\"2\" r=\"6\" fill=\"#2b2622\"/></g></svg>",
+   "source": {
+    "name": "Science News",
+    "title": "You're never home alone thanks to these common critters",
+    "date": "2026-12-08",
+    "url": "https://sciencenews.org/article/never-home-alone-critters-indoors-database"
+   },
+   "levels": {
+    "A2": {
+     "title": "You Are Never Alone at Home",
+     "en": "Scientists studied more than 23,000 photos of **wild** animals inside homes in the US and Canada. Ordinary people took the photos and shared them online. The scientists found more than 2,000 kinds of animals. The most **common** ones were small **insects** and spiders. Once, an alligator even walked into a **garage** near Tampa.",
+     "zh": "科學家分析了兩萬三千多筆美國和加拿大民眾拍下、分享到網上的室內野生動物照片，發現兩千多種動物，最常見的是小昆蟲和蜘蛛，甚至有短吻鱷走進坦帕附近的車庫。",
+     "words": [
+      {
+       "w": "wild",
+       "ipa": "/waɪld/",
+       "pos": "adj.",
+       "zh": "野生的",
+       "en": "living in nature, not kept by people",
+       "emoji": "🐾"
+      },
+      {
+       "w": "common",
+       "ipa": "/ˈkɑːmən/",
+       "pos": "adj.",
+       "zh": "常見的",
+       "en": "found or seen often",
+       "emoji": "👀"
+      },
+      {
+       "w": "insect",
+       "ipa": "/ˈɪnsekt/",
+       "pos": "n.",
+       "zh": "昆蟲",
+       "en": "a small animal with six legs",
+       "emoji": "🐞",
+       "forms": [
+        "insects"
+       ]
+      },
+      {
+       "w": "garage",
+       "ipa": "/ɡəˈrɑːʒ/",
+       "pos": "n.",
+       "zh": "車庫",
+       "en": "a building where you keep a car",
+       "emoji": "🚗"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Our Homes Are Full of Wild Animals",
+     "en": "A new study found more than 2,000 species living in or visiting homes in the US and Canada. Researchers used over 23,000 photos that **volunteers** posted on the iNaturalist **platform**. The most common were the Asian lady beetle, the brown marmorated stink bug and the house centipede, and **spiders** also made the top 10. Bedbugs appear to be **widespread**.",
+     "zh": "一項新研究發現，美國和加拿大的住家裡有兩千多種生物出沒。研究人員用了志工上傳到 iNaturalist 平台的兩萬三千多筆照片，最常見的是異色瓢蟲、茶翅椿象和家蚰蜒，蜘蛛也進了前十名，床蝨則似乎到處都有。",
+     "words": [
+      {
+       "w": "volunteer",
+       "ipa": "/ˌvɑːlənˈtɪr/",
+       "pos": "n.",
+       "zh": "志工、志願者",
+       "en": "a person who helps without being paid",
+       "emoji": "🙋",
+       "forms": [
+        "volunteers"
+       ]
+      },
+      {
+       "w": "platform",
+       "ipa": "/ˈplætfɔːrm/",
+       "pos": "n.",
+       "zh": "（網路）平台",
+       "en": "a website or app where people share things",
+       "emoji": "💻",
+       "note": "→ 也指「月台、講台」"
+      },
+      {
+       "w": "spider",
+       "ipa": "/ˈspaɪdər/",
+       "pos": "n.",
+       "zh": "蜘蛛",
+       "en": "a small animal with eight legs",
+       "emoji": "🕷️",
+       "forms": [
+        "spiders"
+       ]
+      },
+      {
+       "w": "widespread",
+       "ipa": "/ˈwaɪdspred/",
+       "pos": "adj.",
+       "zh": "分布廣的、普遍的",
+       "en": "found in many places",
+       "emoji": "🌍"
+      }
+     ]
+    }
+   }
+  },
   {
    "id": "japan",
    "tag": "日本 Japan",
@@ -13,37 +114,6 @@
     "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"
    },
    "levels": {
-    "A2": {
-     "title": "Japan Has a New Plan to Stay Safe",
-     "en": "Japan's **government** has a new safety plan, or **strategy**. It will spend about 66 trillion yen on its **military** in the next five years. That is much more money than in the old plan. Japan will also think about new kinds of submarines.",
-     "zh": "日本政府通過新的安全戰略，未來五年要在軍事上花約 66 兆日圓，比舊計畫多很多，也會考慮新型潛艇。",
-     "words": [
-      {
-       "w": "government",
-       "ipa": "/ˈɡʌvərnmənt/",
-       "pos": "n.",
-       "zh": "政府",
-       "en": "the people who run a country",
-       "emoji": "🏛️"
-      },
-      {
-       "w": "strategy",
-       "ipa": "/ˈstrætədʒi/",
-       "pos": "n.",
-       "zh": "戰略、策略",
-       "en": "a plan to reach a goal",
-       "emoji": "🗺️"
-      },
-      {
-       "w": "military",
-       "ipa": "/ˈmɪləteri/",
-       "pos": "adj.",
-       "zh": "軍事的、軍隊的",
-       "en": "about the army, navy and air force",
-       "emoji": "🪖"
-      }
-     ]
-    },
     "B1": {
      "title": "Japan Approves New Security Plans",
      "en": "On Friday, Japan's government **approved** three new **security** documents. Japan will spend about 66.3 trillion yen on defence from 2027 to 2031, up from 43 trillion yen in the old plan. It will also study whether its **submarines** should use **nuclear** power.",
@@ -187,38 +257,6 @@
     "url": "https://www.kpbs.org/news/politics/2026/12/17/congress-overwhelmingly-overrides-trump-veto-and-passes-second-epstein-bill-into-law"
    },
    "levels": {
-    "A2": {
-     "title": "Congress Says Yes to the Epstein Files Law",
-     "en": "President Trump said no to a **bill**, but almost everyone in the US Congress voted for it again. Now it is a **law**. The law asks for the **release** of more government records about Jeffrey Epstein.",
-     "zh": "川普否決了一項法案，但美國國會幾乎全體再次投票支持，法案因此成為法律，要求政府公開更多艾普斯坦相關紀錄。",
-     "words": [
-      {
-       "w": "bill",
-       "ipa": "/bɪl/",
-       "pos": "n.",
-       "zh": "法案",
-       "en": "a plan for a new law",
-       "emoji": "📜",
-       "note": "→ 平常也指「帳單」"
-      },
-      {
-       "w": "law",
-       "ipa": "/lɔː/",
-       "pos": "n.",
-       "zh": "法律",
-       "en": "a rule that everyone must follow",
-       "emoji": "⚖️"
-      },
-      {
-       "w": "release",
-       "ipa": "/rɪˈliːs/",
-       "pos": "n.",
-       "zh": "公開、發布",
-       "en": "making something public",
-       "emoji": "📤"
-      }
-     ]
-    },
     "B1": {
      "title": "Congress Overturns Trump on Epstein Records",
      "en": "Congress **voted** to cancel President Trump's veto, so a bill that makes the government release more Epstein **records** became law. A huge **majority** said yes: 415 to 5 in the House and 98 to 1 in the Senate. The last time Congress did this was in January 2021.",
@@ -385,54 +423,6 @@
       }
      ]
     },
-    "B1": {
-     "title": "Cholera Puts 150 People in Hospital in Mozambique",
-     "en": "Mozambique has **confirmed** 222 cases of the **disease** cholera in Manica province over the last three months, and 150 people are still in hospital. Cases have been found in the Sussundenga and Mossurize **districts**. The World Health Organization **warns** that cholera is rising across Africa.",
-     "zh": "莫三比克馬尼卡省三個月內確診 222 例霍亂，150 人仍在住院，病例出現在蘇松德加和莫蘇里澤兩區。世界衛生組織警告霍亂正在非洲擴散。",
-     "words": [
-      {
-       "w": "confirm",
-       "ipa": "/kənˈfɜːrm/",
-       "pos": "v.",
-       "zh": "確認、證實",
-       "en": "to say something is definitely true",
-       "emoji": "✔️",
-       "forms": [
-        "confirmed"
-       ]
-      },
-      {
-       "w": "disease",
-       "ipa": "/dɪˈziːz/",
-       "pos": "n.",
-       "zh": "疾病",
-       "en": "an illness",
-       "emoji": "🦠"
-      },
-      {
-       "w": "district",
-       "ipa": "/ˈdɪstrɪkt/",
-       "pos": "n.",
-       "zh": "區、地區",
-       "en": "an area of a country or city",
-       "emoji": "📍",
-       "forms": [
-        "districts"
-       ]
-      },
-      {
-       "w": "warn",
-       "ipa": "/wɔːrn/",
-       "pos": "v.",
-       "zh": "警告",
-       "en": "to tell someone about a danger",
-       "emoji": "⚠️",
-       "forms": [
-        "warns"
-       ]
-      }
-     ]
-    },
     "B2": {
      "title": "Health Officials Battle a Cholera Outbreak",
      "en": "Health officials in Mozambique's Manica **province** are battling a cholera **outbreak** that has left 150 people **hospitalised**. In the northern province of Cabo Delgado, authorities declared an outbreak in late November after 28 cases of **acute** watery diarrhoea.",
@@ -473,40 +463,6 @@
        "zh": "急性的、嚴重的",
        "en": "very serious and sudden",
        "emoji": "🚨"
-      }
-     ]
-    },
-    "C1": {
-     "title": "Mozambique Races to Curb a Waterborne Disease",
-     "en": "Mozambique is racing to **curb** a **cholera** outbreak in Manica, where 222 cases have been confirmed in three months, as the WHO warns of a wider surge across Africa. Cholera is a **waterborne** infection, so clean water and sanitation are central to containing it.",
-     "zh": "莫三比克正努力遏制馬尼卡省的霍亂疫情（三個月確診 222 例），世衛警告非洲疫情更廣泛升溫。霍亂經由水傳播，乾淨的水和衛生設施是控制疫情的關鍵。",
-     "words": [
-      {
-       "w": "curb",
-       "ipa": "/kɜːrb/",
-       "pos": "v.",
-       "zh": "遏制、抑制",
-       "en": "to control or limit something bad",
-       "emoji": "🛑",
-       "est": true
-      },
-      {
-       "w": "cholera",
-       "ipa": "/ˈkɑːlərə/",
-       "pos": "n.",
-       "zh": "霍亂",
-       "en": "a serious disease caught from dirty water or food",
-       "emoji": "🦠",
-       "est": true
-      },
-      {
-       "w": "waterborne",
-       "ipa": "/ˈwɔːtərbɔːrn/",
-       "pos": "adj.",
-       "zh": "經水傳播的",
-       "en": "spread by water",
-       "emoji": "💧",
-       "est": true
       }
      ]
     }
@@ -684,6 +640,103 @@
        "zh": "聯絡、聯繫",
        "en": "communication between groups",
        "emoji": "📞"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "boj",
+   "tag": "日本經濟 Economy",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"疊起的硬幣和上升箭頭插圖\"><rect width=\"320\" height=\"110\" fill=\"#e8eef5\"/><g fill=\"#e0b43c\" stroke=\"#a8832a\" stroke-width=\"2\"><ellipse cx=\"90\" cy=\"92\" rx=\"30\" ry=\"8\"/><ellipse cx=\"90\" cy=\"82\" rx=\"30\" ry=\"8\"/><ellipse cx=\"90\" cy=\"72\" rx=\"30\" ry=\"8\"/><ellipse cx=\"150\" cy=\"92\" rx=\"30\" ry=\"8\"/><ellipse cx=\"150\" cy=\"82\" rx=\"30\" ry=\"8\"/><ellipse cx=\"150\" cy=\"72\" rx=\"30\" ry=\"8\"/><ellipse cx=\"150\" cy=\"62\" rx=\"30\" ry=\"8\"/><ellipse cx=\"150\" cy=\"52\" rx=\"30\" ry=\"8\"/></g><path d=\"M200 92 L240 62 L262 74 L296 30\" stroke=\"#d9352b\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M280 28 L298 26 L296 44\" stroke=\"#d9352b\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"212\" y=\"104\" font-size=\"16\" font-family=\"sans-serif\" fill=\"#2f4a6e\" font-weight=\"700\">1.5%</text></svg>",
+   "source": {
+    "name": "Taipei Times（Bloomberg 稿）",
+    "title": "Japan rate at 31-year high",
+    "date": "2026-12-19",
+    "url": "https://taipeitimes.com/News/biz/archives/2026/12/19/2003869713"
+   },
+   "levels": {
+    "B2": {
+     "title": "Bank of Japan Raises Interest Rates Again",
+     "en": "The Bank of Japan raised its key **interest rate** by a quarter point to 1.5%, the highest level since 1995. It was the bank's third rise this year, and two board members voted against it. The bank wants to keep **inflation** near its 2% target, but high oil prices and a weak yen make that harder. Most **analysts** expect another rise in March.",
+     "zh": "日本央行把政策利率調升一碼到 1.5%，是 1995 年以來最高，也是今年第三次升息，有兩名委員投反對票。央行想讓通膨維持在 2% 目標附近，但油價高、日圓弱讓這件事更難。多數分析師預期 3 月會再升息。",
+     "words": [
+      {
+       "w": "interest rate",
+       "ipa": "/ˈɪntrəst reɪt/",
+       "pos": "n.",
+       "zh": "利率",
+       "en": "the cost of borrowing money",
+       "emoji": "📈",
+       "head": "rate"
+      },
+      {
+       "w": "inflation",
+       "ipa": "/ɪnˈfleɪʃən/",
+       "pos": "n.",
+       "zh": "通貨膨脹",
+       "en": "a general rise in prices",
+       "emoji": "🎈"
+      },
+      {
+       "w": "analyst",
+       "ipa": "/ˈænəlɪst/",
+       "pos": "n.",
+       "zh": "分析師",
+       "en": "an expert who studies data and predicts",
+       "emoji": "🧮",
+       "forms": [
+        "analysts"
+       ]
+      }
+     ]
+    },
+    "C1": {
+     "title": "BOJ Hikes to a 31-Year High Despite Two Dissents",
+     "en": "Governor Kazuo Ueda's quarter-point hike to 1.5% passed despite two **dissenting** votes. It is the Bank of Japan's third increase this year, the first time in 37 years it has raised rates three times in one year, and signals resolve to stop inflation **overshooting** its 2% target. The yen has hovered beyond ¥160 per dollar, and traders are watching for possible **intervention**. The bank said financial conditions will remain **accommodative**.",
+     "zh": "植田和男提出的升息一碼至 1.5% 在兩票反對下通過，是日本央行今年第三次升息、37 年來首次一年升息三次，顯示要防止通膨超出 2% 目標。日圓在 1 美元兌 160 日圓以上徘徊，交易員留意政府是否進場干預。央行表示金融環境仍將保持寬鬆。",
+     "words": [
+      {
+       "w": "dissent",
+       "ipa": "/dɪˈsent/",
+       "pos": "v.",
+       "zh": "持異議、投反對票",
+       "en": "to disagree with an official decision",
+       "emoji": "🙅",
+       "forms": [
+        "dissenting"
+       ],
+       "est": true
+      },
+      {
+       "w": "overshoot",
+       "ipa": "/ˌoʊvərˈʃuːt/",
+       "pos": "v.",
+       "zh": "超出（目標）",
+       "en": "to go past a target",
+       "emoji": "🎯",
+       "forms": [
+        "overshooting"
+       ],
+       "est": true
+      },
+      {
+       "w": "intervention",
+       "ipa": "/ˌɪntərˈvenʃən/",
+       "pos": "n.",
+       "zh": "干預",
+       "en": "action taken to change what is happening",
+       "emoji": "✋",
+       "est": true
+      },
+      {
+       "w": "accommodative",
+       "ipa": "/əˈkɑːmədeɪtɪv/",
+       "pos": "adj.",
+       "zh": "（貨幣政策）寬鬆的",
+       "en": "keeping borrowing cheap to help the economy",
+       "emoji": "🛋️",
+       "est": true
       }
      ]
     }
@@ -1213,11 +1266,11 @@
     "ok": 0
    },
    {
-    "q": "The **government** will spend more money on schools.",
+    "q": "There are many small **insects** in the garden.",
     "opts": [
-     "公司",
-     "政府",
-     "學校"
+     "花",
+     "昆蟲",
+     "鳥"
     ],
     "ok": 1
    },

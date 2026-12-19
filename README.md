@@ -19,8 +19,9 @@ The page is generated. **Do not edit `index.html` or `archive/*.html` by hand**:
 
 ## Rules for content
 
-- **News:** 3 to 5 stories. Each story links to the article actually read for it, on that article's own site (`source.url`, https, no `?` or `#`). Two stories may not share a source URL; a briefing page that covers several stories is not a source for each of them. Facts in every level's text must come from that article.
-- **Four levels per story:** `A2`, `B1`, `B2`, `C1`. Each level is its own rewrite of the story in English suited to that level, with 2 to 4 target words of that level marked `**like this**` in `en`, plus a Traditional Chinese summary `zh`.
+- **News, chosen per level:** each level (`A2`, `B1`, `B2`, `C1`) shows 3 to 5 stories, picked to suit that level. Lighter, concrete stories (science, animals, health, everyday life) suit A2 and B1; politics, economics and diplomacy suit B2 and C1. A story can appear at one level or several: put a block under `levels` only for the levels that use it. The pool for the day is usually 5 to 7 stories.
+- **Sources:** each story links to the article actually read for it, on that article's own site (`source.url`, https, no `?` or `#`). Two stories may not share a source URL; a briefing page that covers several stories is not a source for each of them. Facts in every level's text must come from that article. Prefer news from the last day or two; a lighter story for A2/B1 can be a little older, and its date shows on the page.
+- **Each level block** is its own rewrite of the story in English suited to that level, with 2 to 4 target words of that level marked `**like this**` in `en`, plus a Traditional Chinese summary `zh`.
 - **Word levels** come from the word lists in `tools/cefr/` (CEFR-J Wordlist 1.5 for A1–B2, Octanove C1/C2). The build checks each word: a listed word must sit at a level the list gives it. A word in neither list gets `"est": true` and shows as e.g. `C1*`; use that mainly for specialised words at C1. A phrase can name the listed word to check with `"head"` (e.g. `"in unison"` → `"head": "unison"`). If a word appears inflected in the text, list the form in `"forms"` (e.g. `"approved"`).
 - **Films:** only original dialogue, quoted exactly, with its source named in `source` (and `source_url` when there is one, e.g. AFI's list). Never invent or paraphrase a line. New releases: lines from official trailers as quoted by a reputable outlet; `release` is the US release date (`YYYY-MM-DD`). A film whose release date is after the page date shows under 即將上映 automatically. Classic films: `"classic": true, "year": 1972`. Each film lists `words` per level; a film appears on a level's page only if it has words for that level, so aim for every level to have at least two films. `match` is the exact text to highlight in the line when it differs from `w` (e.g. `"consequences"`).
 - **Pictures:** every news story (`art`, 320×110, `class="art"`) and film (`poster`, 96×132) has one simple self-drawn inline SVG of a generic subject. No posters, stills, characters, logos or anything loaded from the web; the build rejects `href`, `http`, `<image>` and `<script>` inside art.
@@ -38,6 +39,7 @@ See `data/days/2026-12-19.json` for a complete example.
   "news": [
     {
       "id": "japan",
+      "//": "this story is used at A2 and B1 only; other stories cover B2 and C1",
       "tag": "日本 Japan",
       "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"…\">…</svg>",
       "source": {"name": "The Defense Post", "title": "Article headline", "date": "2026-12-18",
@@ -46,7 +48,7 @@ See `data/days/2026-12-19.json` for a complete example.
         "A2": {"title": "…", "en": "Text with **government** marked.", "zh": "中文摘要",
                "words": [{"w": "government", "ipa": "/ˈɡʌvərnmənt/", "pos": "n.", "zh": "政府",
                           "en": "the people who run a country", "emoji": "🏛️", "note": "optional extra"}]},
-        "B1": {}, "B2": {}, "C1": {}
+        "B1": {}
       }
     }
   ],
@@ -72,6 +74,10 @@ See `data/days/2026-12-19.json` for a complete example.
 ```
 
 New films use `"release": "2026-12-25"` instead of `classic`/`year`.
+
+## Pronunciation
+
+🔊 uses the phone's or computer's own English voice (Web Speech API) when the browser has one. When it has none (many in-app browsers, some Android phones with only a Chinese voice) or the voice doesn't start within 1.5 s, the page plays the word or line from Youdao Dictionary's audio (`dict.youdao.com/dictvoice`) instead. Keep the script in `tools/template.html` unchanged.
 
 ## What is stored in the reader's browser
 
