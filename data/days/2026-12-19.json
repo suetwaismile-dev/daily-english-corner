@@ -1,0 +1,1323 @@
+{
+ "date": "2026-12-19",
+ "news_label": "12 月 17–18 日的國際消息",
+ "news": [
+  {
+   "id": "japan",
+   "tag": "日本 Japan",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"富士山與紅日的插圖\"><rect width=\"320\" height=\"110\" fill=\"#cfe5f3\"/><circle cx=\"240\" cy=\"38\" r=\"22\" fill=\"#d9352b\"/><polygon points=\"40,110 130,30 220,110\" fill=\"#5b6f8f\"/><polygon points=\"108,50 130,30 152,50 140,46 130,52 120,46\" fill=\"#fff\"/><rect y=\"96\" width=\"320\" height=\"14\" fill=\"#7aa36a\"/><path d=\"M262 64 l20 6 v14 c0 12 -9 19 -20 24 c-11 -5 -20 -12 -20 -24 v-14 z\" fill=\"#2f4a6e\" stroke=\"#fff\" stroke-width=\"2\"/></svg>",
+   "source": {
+    "name": "The Defense Post",
+    "title": "Japan Adopts New Defense Strategy With $411B Five-Year Spending Plan",
+    "date": "2026-12-18",
+    "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"
+   },
+   "levels": {
+    "A2": {
+     "title": "Japan Has a New Plan to Stay Safe",
+     "en": "Japan's **government** has a new safety plan, or **strategy**. It will spend about 66 trillion yen on its **military** in the next five years. That is much more money than in the old plan. Japan will also think about new kinds of submarines.",
+     "zh": "日本政府通過新的安全戰略，未來五年要在軍事上花約 66 兆日圓，比舊計畫多很多，也會考慮新型潛艇。",
+     "words": [
+      {
+       "w": "government",
+       "ipa": "/ˈɡʌvərnmənt/",
+       "pos": "n.",
+       "zh": "政府",
+       "en": "the people who run a country",
+       "emoji": "🏛️"
+      },
+      {
+       "w": "strategy",
+       "ipa": "/ˈstrætədʒi/",
+       "pos": "n.",
+       "zh": "戰略、策略",
+       "en": "a plan to reach a goal",
+       "emoji": "🗺️"
+      },
+      {
+       "w": "military",
+       "ipa": "/ˈmɪləteri/",
+       "pos": "adj.",
+       "zh": "軍事的、軍隊的",
+       "en": "about the army, navy and air force",
+       "emoji": "🪖"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Japan Approves New Security Plans",
+     "en": "On Friday, Japan's government **approved** three new **security** documents. Japan will spend about 66.3 trillion yen on defence from 2027 to 2031, up from 43 trillion yen in the old plan. It will also study whether its **submarines** should use **nuclear** power.",
+     "zh": "日本政府週五通過三份新的安全保障文件，2027 到 2031 年度防衛支出約 66.3 兆日圓（舊計畫是 43 兆），也將研究潛艇是否改用核動力。",
+     "words": [
+      {
+       "w": "approve",
+       "ipa": "/əˈpruːv/",
+       "pos": "v.",
+       "zh": "批准、通過",
+       "en": "to officially agree to",
+       "emoji": "✅",
+       "forms": [
+        "approved"
+       ]
+      },
+      {
+       "w": "security",
+       "ipa": "/sɪˈkjʊrəti/",
+       "pos": "n.",
+       "zh": "安全、保安",
+       "en": "protection from danger",
+       "emoji": "🛡️"
+      },
+      {
+       "w": "submarine",
+       "ipa": "/ˈsʌbməriːn/",
+       "pos": "n.",
+       "zh": "潛艇",
+       "en": "a ship that can travel under water",
+       "emoji": "🚢",
+       "forms": [
+        "submarines"
+       ]
+      },
+      {
+       "w": "nuclear",
+       "ipa": "/ˈnuːkliər/",
+       "pos": "adj.",
+       "zh": "核能的、核子的",
+       "en": "using the energy from atoms",
+       "emoji": "⚛️"
+      }
+     ]
+    },
+    "B2": {
+     "title": "Takaichi's Cabinet Signs Off on a Major Defence Buildup",
+     "en": "Prime Minister Sanae Takaichi's **cabinet** approved revised versions of Japan's three key security documents, the first update since 2022. The ruling **coalition** had backed the drafts a day earlier. The government will also **assess** whether to build nuclear-powered submarines, though officials say the study will not decide the **outcome** in advance.",
+     "zh": "高市早苗內閣通過修訂後的三份安保文件，是 2022 年以來首次更新，執政聯盟前一天已表態支持。政府也將評估是否建造核動力潛艇，官方表示研究不預設結論。",
+     "words": [
+      {
+       "w": "cabinet",
+       "ipa": "/ˈkæbɪnət/",
+       "pos": "n.",
+       "zh": "內閣",
+       "en": "the group of top government ministers",
+       "emoji": "🏛️",
+       "note": "→ 平常也指「櫥櫃」"
+      },
+      {
+       "w": "coalition",
+       "ipa": "/ˌkoʊəˈlɪʃən/",
+       "pos": "n.",
+       "zh": "聯盟、聯合政府",
+       "en": "parties working together",
+       "emoji": "🤝"
+      },
+      {
+       "w": "assess",
+       "ipa": "/əˈses/",
+       "pos": "v.",
+       "zh": "評估",
+       "en": "to judge something after careful study",
+       "emoji": "🔍"
+      },
+      {
+       "w": "outcome",
+       "ipa": "/ˈaʊtkʌm/",
+       "pos": "n.",
+       "zh": "結果",
+       "en": "the final result",
+       "emoji": "🎯"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Japan Overhauls Its Defence Posture",
+     "en": "In a sweeping **overhaul**, Japan has adopted new security documents that reshape its defence **posture**, with roughly 66.3 trillion yen **earmarked** for fiscal 2027 to 2031. The government will also examine the **feasibility** of nuclear-powered submarines and aims to reach a conclusion during fiscal 2027.",
+     "zh": "日本全面翻修防衛態勢，通過新安保文件，2027 至 2031 年度預定投入約 66.3 兆日圓；也將檢視核動力潛艇的可行性，目標在 2027 年度內做出結論。",
+     "words": [
+      {
+       "w": "overhaul",
+       "ipa": "/ˈoʊvərhɔːl/",
+       "pos": "n.",
+       "zh": "全面翻修、徹底改革",
+       "en": "a complete change to make something work better",
+       "emoji": "🔧",
+       "est": true
+      },
+      {
+       "w": "posture",
+       "ipa": "/ˈpɑːstʃər/",
+       "pos": "n.",
+       "zh": "姿態、態勢",
+       "en": "a country's general position or attitude",
+       "emoji": "🧍"
+      },
+      {
+       "w": "earmark",
+       "ipa": "/ˈɪrmɑːrk/",
+       "pos": "v.",
+       "zh": "指定（款項）用途",
+       "en": "to keep money for a special purpose",
+       "emoji": "🏷️",
+       "forms": [
+        "earmarked"
+       ],
+       "est": true
+      },
+      {
+       "w": "feasibility",
+       "ipa": "/ˌfiːzəˈbɪləti/",
+       "pos": "n.",
+       "zh": "可行性",
+       "en": "how possible or practical something is",
+       "emoji": "📐",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "us",
+   "tag": "美國 United States",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"議會大廈與木槌的插圖\"><rect width=\"320\" height=\"110\" fill=\"#f3e6cf\"/><rect x=\"70\" y=\"70\" width=\"150\" height=\"30\" fill=\"#fff\" stroke=\"#b9a98c\"/><g fill=\"#e6dccb\"><rect x=\"80\" y=\"74\" width=\"8\" height=\"26\"/><rect x=\"100\" y=\"74\" width=\"8\" height=\"26\"/><rect x=\"120\" y=\"74\" width=\"8\" height=\"26\"/><rect x=\"162\" y=\"74\" width=\"8\" height=\"26\"/><rect x=\"182\" y=\"74\" width=\"8\" height=\"26\"/><rect x=\"202\" y=\"74\" width=\"8\" height=\"26\"/></g><rect x=\"120\" y=\"56\" width=\"50\" height=\"14\" fill=\"#fff\" stroke=\"#b9a98c\"/><path d=\"M122 56 a23 26 0 0 1 46 0 z\" fill=\"#fff\" stroke=\"#b9a98c\"/><rect x=\"143\" y=\"22\" width=\"4\" height=\"10\" fill=\"#b9a98c\"/><rect y=\"100\" width=\"320\" height=\"10\" fill=\"#c9b796\"/><g transform=\"rotate(-30 262 60)\"><rect x=\"236\" y=\"48\" width=\"44\" height=\"20\" rx=\"4\" fill=\"#8a5a33\"/><rect x=\"255\" y=\"66\" width=\"7\" height=\"34\" fill=\"#a8743f\"/></g></svg>",
+   "source": {
+    "name": "NPR（KPBS 轉載）",
+    "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+    "date": "2026-12-17",
+    "url": "https://www.kpbs.org/news/politics/2026/12/17/congress-overwhelmingly-overrides-trump-veto-and-passes-second-epstein-bill-into-law"
+   },
+   "levels": {
+    "A2": {
+     "title": "Congress Says Yes to the Epstein Files Law",
+     "en": "President Trump said no to a **bill**, but almost everyone in the US Congress voted for it again. Now it is a **law**. The law asks for the **release** of more government records about Jeffrey Epstein.",
+     "zh": "川普否決了一項法案，但美國國會幾乎全體再次投票支持，法案因此成為法律，要求政府公開更多艾普斯坦相關紀錄。",
+     "words": [
+      {
+       "w": "bill",
+       "ipa": "/bɪl/",
+       "pos": "n.",
+       "zh": "法案",
+       "en": "a plan for a new law",
+       "emoji": "📜",
+       "note": "→ 平常也指「帳單」"
+      },
+      {
+       "w": "law",
+       "ipa": "/lɔː/",
+       "pos": "n.",
+       "zh": "法律",
+       "en": "a rule that everyone must follow",
+       "emoji": "⚖️"
+      },
+      {
+       "w": "release",
+       "ipa": "/rɪˈliːs/",
+       "pos": "n.",
+       "zh": "公開、發布",
+       "en": "making something public",
+       "emoji": "📤"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Congress Overturns Trump on Epstein Records",
+     "en": "Congress **voted** to cancel President Trump's veto, so a bill that makes the government release more Epstein **records** became law. A huge **majority** said yes: 415 to 5 in the House and 98 to 1 in the Senate. The last time Congress did this was in January 2021.",
+     "zh": "國會投票推翻川普的否決，要求公開更多艾普斯坦紀錄的法案成為法律。眾議院 415 比 5、參議院 98 比 1，上一次國會推翻總統否決是 2021 年 1 月。",
+     "words": [
+      {
+       "w": "vote",
+       "ipa": "/voʊt/",
+       "pos": "v.",
+       "zh": "投票",
+       "en": "to choose by raising a hand or marking a paper",
+       "emoji": "🗳️",
+       "forms": [
+        "voted"
+       ]
+      },
+      {
+       "w": "record",
+       "ipa": "/ˈrekərd/",
+       "pos": "n.",
+       "zh": "紀錄、檔案",
+       "en": "written information that is kept",
+       "emoji": "🗂️",
+       "note": "（動詞讀 /rɪˈkɔːrd/）",
+       "forms": [
+        "records"
+       ]
+      },
+      {
+       "w": "majority",
+       "ipa": "/məˈdʒɔːrəti/",
+       "pos": "n.",
+       "zh": "多數",
+       "en": "more than half",
+       "emoji": "📊"
+      }
+     ]
+    },
+    "B2": {
+     "title": "Lawmakers Force the Release of More Epstein Files",
+     "en": "**Lawmakers** from both parties overrode President Trump's veto of a second Epstein bill, which will **force** the government to release more records. The House voted 415-5 and the Senate 98-1, an **overwhelmingly** one-sided result. It was Congress's first veto override since January 2021.",
+     "zh": "兩黨議員推翻川普對第二項艾普斯坦法案的否決，迫使政府公開更多紀錄。眾議院 415 比 5、參議院 98 比 1，結果壓倒性一面倒，是 2021 年 1 月以來國會首次推翻否決。",
+     "words": [
+      {
+       "w": "lawmaker",
+       "ipa": "/ˈlɔːmeɪkər/",
+       "pos": "n.",
+       "zh": "立法者、國會議員",
+       "en": "a person who makes laws",
+       "emoji": "👩‍⚖️",
+       "forms": [
+        "lawmakers"
+       ]
+      },
+      {
+       "w": "force",
+       "ipa": "/fɔːrs/",
+       "pos": "v.",
+       "zh": "強迫、迫使",
+       "en": "to make someone do something",
+       "emoji": "💪",
+       "note": "（force sb to do）"
+      },
+      {
+       "w": "overwhelmingly",
+       "ipa": "/ˌoʊvərˈwelmɪŋli/",
+       "pos": "adv.",
+       "zh": "壓倒性地",
+       "en": "by a very large amount",
+       "emoji": "🌊",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "A United Congress Overrides Trump's Veto",
+     "en": "In a rare show of unity, Congress acted almost **in unison** to **override** President Trump's **veto**, turning a second Epstein **transparency** bill into law. The Senate's 98-1 vote followed the House's 415-5 tally.",
+     "zh": "國會罕見地幾乎一致推翻川普的否決，第二項艾普斯坦透明法案正式成為法律；參議院 98 比 1，眾議院 415 比 5。",
+     "words": [
+      {
+       "w": "in unison",
+       "ipa": "/ɪn ˈjuːnɪsən/",
+       "pos": "phr.",
+       "zh": "一致地、齊聲地",
+       "en": "together, at the same time",
+       "emoji": "🤝",
+       "head": "unison"
+      },
+      {
+       "w": "override",
+       "ipa": "/ˌoʊvərˈraɪd/",
+       "pos": "v.",
+       "zh": "推翻、凌駕",
+       "en": "to cancel a decision using greater power",
+       "emoji": "↩️",
+       "note": "（過去式 overrode）",
+       "est": true
+      },
+      {
+       "w": "veto",
+       "ipa": "/ˈviːtoʊ/",
+       "pos": "n.",
+       "zh": "否決（權）",
+       "en": "an official refusal to allow a law",
+       "emoji": "✋",
+       "est": true
+      },
+      {
+       "w": "transparency",
+       "ipa": "/trænsˈpærənsi/",
+       "pos": "n.",
+       "zh": "透明度",
+       "en": "being open so people can see what happens",
+       "emoji": "🔎",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mozambique",
+   "tag": "莫三比克 Mozambique",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"水滴與細菌的插圖\"><rect width=\"320\" height=\"110\" fill=\"#dff1ee\"/><path d=\"M90 18 c18 26 30 42 30 58 a30 30 0 0 1 -60 0 c0 -16 12 -32 30 -58z\" fill=\"#7cc3d6\"/><circle cx=\"80\" cy=\"74\" r=\"6\" fill=\"#fff\" opacity=\".7\"/><g fill=\"#6b9f4a\"><rect x=\"170\" y=\"30\" width=\"34\" height=\"14\" rx=\"7\" transform=\"rotate(20 187 37)\"/><rect x=\"215\" y=\"62\" width=\"34\" height=\"14\" rx=\"7\" transform=\"rotate(-15 232 69)\"/><rect x=\"250\" y=\"26\" width=\"34\" height=\"14\" rx=\"7\" transform=\"rotate(35 267 33)\"/></g><g stroke=\"#6b9f4a\" stroke-width=\"2\" fill=\"none\"><path d=\"M204 44 q8 6 14 2\"/><path d=\"M249 70 q8 -4 14 2\"/><path d=\"M282 46 q6 8 12 6\"/></g><path d=\"M150 90 h150\" stroke=\"#2f7a6d\" stroke-width=\"3\" stroke-dasharray=\"6 6\"/></svg>",
+   "source": {
+    "name": "AP（KIRO 7 轉載）",
+    "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized as WHO warns of wider Africa surge",
+    "date": "2026-12-18",
+    "url": "https://www.kiro7.com/news/health/cholera-outbreak/JVSOUZPE3M3YJNGDNZVLSB2SVU/"
+   },
+   "levels": {
+    "A2": {
+     "title": "Many People Are Ill With Cholera in Mozambique",
+     "en": "Many people in Manica, a part of Mozambique, are **ill** with cholera, a sickness that often comes from dirty water. There have been 222 cases in three months, and 150 **patients** are still in hospital. Health workers are trying to stop the **spread**.",
+     "zh": "莫三比克馬尼卡省很多人感染霍亂，三個月內有 222 例，150 名病人仍在住院，醫護人員正努力阻止擴散。",
+     "words": [
+      {
+       "w": "ill",
+       "ipa": "/ɪl/",
+       "pos": "adj.",
+       "zh": "生病的",
+       "en": "sick",
+       "emoji": "🤒"
+      },
+      {
+       "w": "patient",
+       "ipa": "/ˈpeɪʃənt/",
+       "pos": "n.",
+       "zh": "病人",
+       "en": "a person getting medical care",
+       "emoji": "🛏️",
+       "note": "→ 形容詞是「有耐心的」",
+       "forms": [
+        "patients"
+       ]
+      },
+      {
+       "w": "spread",
+       "ipa": "/spred/",
+       "pos": "n.",
+       "zh": "擴散、蔓延",
+       "en": "moving to more people or places",
+       "emoji": "🌬️"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Cholera Puts 150 People in Hospital in Mozambique",
+     "en": "Mozambique has **confirmed** 222 cases of the **disease** cholera in Manica province over the last three months, and 150 people are still in hospital. Cases have been found in the Sussundenga and Mossurize **districts**. The World Health Organization **warns** that cholera is rising across Africa.",
+     "zh": "莫三比克馬尼卡省三個月內確診 222 例霍亂，150 人仍在住院，病例出現在蘇松德加和莫蘇里澤兩區。世界衛生組織警告霍亂正在非洲擴散。",
+     "words": [
+      {
+       "w": "confirm",
+       "ipa": "/kənˈfɜːrm/",
+       "pos": "v.",
+       "zh": "確認、證實",
+       "en": "to say something is definitely true",
+       "emoji": "✔️",
+       "forms": [
+        "confirmed"
+       ]
+      },
+      {
+       "w": "disease",
+       "ipa": "/dɪˈziːz/",
+       "pos": "n.",
+       "zh": "疾病",
+       "en": "an illness",
+       "emoji": "🦠"
+      },
+      {
+       "w": "district",
+       "ipa": "/ˈdɪstrɪkt/",
+       "pos": "n.",
+       "zh": "區、地區",
+       "en": "an area of a country or city",
+       "emoji": "📍",
+       "forms": [
+        "districts"
+       ]
+      },
+      {
+       "w": "warn",
+       "ipa": "/wɔːrn/",
+       "pos": "v.",
+       "zh": "警告",
+       "en": "to tell someone about a danger",
+       "emoji": "⚠️",
+       "forms": [
+        "warns"
+       ]
+      }
+     ]
+    },
+    "B2": {
+     "title": "Health Officials Battle a Cholera Outbreak",
+     "en": "Health officials in Mozambique's Manica **province** are battling a cholera **outbreak** that has left 150 people **hospitalised**. In the northern province of Cabo Delgado, authorities declared an outbreak in late November after 28 cases of **acute** watery diarrhoea.",
+     "zh": "莫三比克馬尼卡省衛生官員正對抗霍亂疫情，已有 150 人住院；北部德爾加杜角省 11 月底也因 28 例急性水瀉宣布疫情爆發。",
+     "words": [
+      {
+       "w": "province",
+       "ipa": "/ˈprɑːvɪns/",
+       "pos": "n.",
+       "zh": "省",
+       "en": "a large area of a country with its own government",
+       "emoji": "🗺️"
+      },
+      {
+       "w": "outbreak",
+       "ipa": "/ˈaʊtbreɪk/",
+       "pos": "n.",
+       "zh": "（疾病）爆發",
+       "en": "a sudden start of a disease",
+       "emoji": "💥"
+      },
+      {
+       "w": "hospitalise",
+       "ipa": "/ˈhɑːspɪtəlaɪz/",
+       "pos": "v.",
+       "zh": "使住院",
+       "en": "to send someone to stay in hospital",
+       "emoji": "🏥",
+       "note": "（美式拼法 hospitalize）",
+       "forms": [
+        "hospitalised"
+       ]
+      },
+      {
+       "w": "acute",
+       "ipa": "/əˈkjuːt/",
+       "pos": "adj.",
+       "zh": "急性的、嚴重的",
+       "en": "very serious and sudden",
+       "emoji": "🚨"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Mozambique Races to Curb a Waterborne Disease",
+     "en": "Mozambique is racing to **curb** a **cholera** outbreak in Manica, where 222 cases have been confirmed in three months, as the WHO warns of a wider surge across Africa. Cholera is a **waterborne** infection, so clean water and sanitation are central to containing it.",
+     "zh": "莫三比克正努力遏制馬尼卡省的霍亂疫情（三個月確診 222 例），世衛警告非洲疫情更廣泛升溫。霍亂經由水傳播，乾淨的水和衛生設施是控制疫情的關鍵。",
+     "words": [
+      {
+       "w": "curb",
+       "ipa": "/kɜːrb/",
+       "pos": "v.",
+       "zh": "遏制、抑制",
+       "en": "to control or limit something bad",
+       "emoji": "🛑",
+       "est": true
+      },
+      {
+       "w": "cholera",
+       "ipa": "/ˈkɑːlərə/",
+       "pos": "n.",
+       "zh": "霍亂",
+       "en": "a serious disease caught from dirty water or food",
+       "emoji": "🦠",
+       "est": true
+      },
+      {
+       "w": "waterborne",
+       "ipa": "/ˈwɔːtərbɔːrn/",
+       "pos": "adj.",
+       "zh": "經水傳播的",
+       "en": "spread by water",
+       "emoji": "💧",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "un",
+   "tag": "聯合國 United Nations",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"藍色頭盔與邊界線的插圖\"><rect width=\"320\" height=\"110\" fill=\"#e4ecf7\"/><path d=\"M0 92 h320\" stroke=\"#8b8b8b\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><path d=\"M110 78 a50 46 0 0 1 100 0 z\" fill=\"#4a90d9\"/><rect x=\"98\" y=\"76\" width=\"124\" height=\"10\" rx=\"5\" fill=\"#3a78bd\"/><path d=\"M146 50 h28 M160 36 v28\" stroke=\"#fff\" stroke-width=\"0\"/><circle cx=\"160\" cy=\"56\" r=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M262 30 c-14 -4 -26 6 -24 16 c10 -6 18 -4 24 2 c4 -8 10 -12 18 -12 c-6 -6 -12 -8 -18 -6z\" fill=\"#fff\" stroke=\"#9fb3cc\"/></svg>",
+   "source": {
+    "name": "Al-Monitor",
+    "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
+    "date": "2026-12-18",
+    "url": "https://www.al-monitor.com/originals/2026/12/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council"
+   },
+   "levels": {
+    "A2": {
+     "title": "UN Soldiers Will Help in Lebanon for One More Year",
+     "en": "UN **soldiers** have kept the peace between Israel and Lebanon since 1978. Their job ends on December 31, but the UN **decided** to **allow** them to keep helping while they leave during 2027. About 7,500 people from 45 countries work there.",
+     "zh": "聯合國部隊自 1978 年起在以色列與黎巴嫩之間維持和平，任務 12 月 31 日結束，但聯合國決定讓他們在 2027 年撤離期間繼續協助。約 7,500 人來自 45 國。",
+     "words": [
+      {
+       "w": "soldier",
+       "ipa": "/ˈsoʊldʒər/",
+       "pos": "n.",
+       "zh": "士兵",
+       "en": "a person in an army",
+       "emoji": "🪖",
+       "forms": [
+        "soldiers"
+       ]
+      },
+      {
+       "w": "decide",
+       "ipa": "/dɪˈsaɪd/",
+       "pos": "v.",
+       "zh": "決定",
+       "en": "to choose what to do",
+       "emoji": "🤔",
+       "forms": [
+        "decided"
+       ]
+      },
+      {
+       "w": "allow",
+       "ipa": "/əˈlaʊ/",
+       "pos": "v.",
+       "zh": "允許",
+       "en": "to let someone do something",
+       "emoji": "🟢",
+       "note": "（allow sb to do）"
+      }
+     ]
+    },
+    "B1": {
+     "title": "UN Council Lets Its Lebanon Force Keep Some Jobs",
+     "en": "The UN Security **Council** agreed that its force on the Israel–Lebanon **border** can keep some jobs during its year-long exit, which will **extend** to the end of 2027. The troops will help clear mines, support Lebanon's navy and **inform** the council.",
+     "zh": "聯合國安理會同意，以黎邊界的維和部隊在為期一年的撤離期間可保留部分任務，延續到 2027 年底；他們將協助排雷、支援黎巴嫩海軍並向安理會報告。",
+     "words": [
+      {
+       "w": "council",
+       "ipa": "/ˈkaʊnsəl/",
+       "pos": "n.",
+       "zh": "理事會、委員會",
+       "en": "a group chosen to make decisions",
+       "emoji": "🏛️"
+      },
+      {
+       "w": "border",
+       "ipa": "/ˈbɔːrdər/",
+       "pos": "n.",
+       "zh": "邊界、國界",
+       "en": "the line between two countries",
+       "emoji": "🗺️"
+      },
+      {
+       "w": "extend",
+       "ipa": "/ɪkˈstend/",
+       "pos": "v.",
+       "zh": "延長、延伸",
+       "en": "to make something last longer",
+       "emoji": "➡️"
+      },
+      {
+       "w": "inform",
+       "ipa": "/ɪnˈfɔːrm/",
+       "pos": "v.",
+       "zh": "通知、報告",
+       "en": "to tell someone facts",
+       "emoji": "📢"
+      }
+     ]
+    },
+    "B2": {
+     "title": "UN Approves a Gradual Exit From Lebanon",
+     "en": "The UN Security Council approved a French-drafted **resolution** that lets its **troops** in southern Lebanon keep some tasks during a phased **withdrawal** ending in late 2027. They may help with demining and support the Lebanese **navy**. The council set March 31 as the deadline to decide what support Lebanon gets afterwards.",
+     "zh": "安理會通過法國起草的決議，讓黎巴嫩南部的聯合國部隊在分階段撤離期間（到 2027 年底）保留部分任務，例如排雷和支援黎巴嫩海軍，並訂 3 月 31 日為決定後續支援的期限。",
+     "words": [
+      {
+       "w": "resolution",
+       "ipa": "/ˌrezəˈluːʃən/",
+       "pos": "n.",
+       "zh": "決議（案）",
+       "en": "an official decision voted on by a group",
+       "emoji": "📄",
+       "note": "→ 也有「決心」的意思"
+      },
+      {
+       "w": "troop",
+       "ipa": "/truːp/",
+       "pos": "n.",
+       "zh": "部隊、軍隊",
+       "en": "soldiers (usually troops)",
+       "emoji": "🪖",
+       "forms": [
+        "troops"
+       ]
+      },
+      {
+       "w": "withdrawal",
+       "ipa": "/wɪðˈdrɔːəl/",
+       "pos": "n.",
+       "zh": "撤離、撤軍",
+       "en": "moving soldiers out of an area",
+       "emoji": "🚶"
+      },
+      {
+       "w": "navy",
+       "ipa": "/ˈneɪvi/",
+       "pos": "n.",
+       "zh": "海軍",
+       "en": "the part of the military that fights at sea",
+       "emoji": "⚓"
+      }
+     ]
+    },
+    "C1": {
+     "title": "UNIFIL's Mandate Ends, but Its Peacekeepers Stay On for Now",
+     "en": "Although UNIFIL's **mandate** expires on December 31, the Security Council has allowed its **peacekeepers**, a **buffer** between Israel and Lebanon since 1978, to retain limited roles during the 2027 drawdown, including demining and **liaison** with the Lebanese and Israeli militaries.",
+     "zh": "聯合國駐黎巴嫩臨時部隊（UNIFIL）的授權 12 月 31 日到期，但安理會允許這支自 1978 年起就在以黎之間充當緩衝的維和部隊，在 2027 年撤離期間保留排雷、與以黎雙方軍隊聯絡等有限任務。",
+     "words": [
+      {
+       "w": "mandate",
+       "ipa": "/ˈmændeɪt/",
+       "pos": "n.",
+       "zh": "（授權的）任務、授權",
+       "en": "official permission to do a job",
+       "emoji": "📜",
+       "est": true
+      },
+      {
+       "w": "peacekeeper",
+       "ipa": "/ˈpiːskiːpər/",
+       "pos": "n.",
+       "zh": "維和人員",
+       "en": "a soldier sent to keep peace",
+       "emoji": "🕊️",
+       "forms": [
+        "peacekeepers"
+       ],
+       "est": true
+      },
+      {
+       "w": "buffer",
+       "ipa": "/ˈbʌfər/",
+       "pos": "n.",
+       "zh": "緩衝（區）",
+       "en": "something that keeps two sides apart",
+       "emoji": "🧱"
+      },
+      {
+       "w": "liaison",
+       "ipa": "/liˈeɪzɑːn/",
+       "pos": "n.",
+       "zh": "聯絡、聯繫",
+       "en": "communication between groups",
+       "emoji": "📞"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "Dune: Part Three",
+   "zh_title": "沙丘：第三部",
+   "genre": "科幻 Sci-fi",
+   "release": "2026-12-18",
+   "meta": "導演 Denis Villeneuve・提摩西．夏勒梅、千黛亞",
+   "plot_zh": "保羅成為帝國皇帝後，不斷看見帝國崩潰的預象，並被捲入一場陰謀。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"沙漠與夕陽插圖\"><defs><linearGradient id=\"g1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f3b562\"/><stop offset=\"1\" stop-color=\"#e07b39\"/></linearGradient></defs><rect width=\"96\" height=\"132\" fill=\"url(#g1)\"/><circle cx=\"62\" cy=\"40\" r=\"14\" fill=\"#fff1c9\"/><path d=\"M0 92 q30 -24 60 -4 t36 -6 v50 h-96z\" fill=\"#c9783a\"/><path d=\"M0 110 q34 -18 70 0 t26 -4 v26 h-96z\" fill=\"#a85a2a\"/></svg>",
+   "lines": [
+    {
+     "en": "I'm not afraid to die. But I must not die yet.",
+     "zh": "我不怕死，但我現在還不能死。",
+     "speaker": "保羅（提摩西．夏勒梅）"
+    },
+    {
+     "en": "I would name him Leto, so he would have the wisdom of his grandfather.",
+     "zh": "我會叫他雷托，讓他擁有祖父的智慧。",
+     "speaker": "姜妮（千黛亞）"
+    }
+   ],
+   "source": "官方預告片，引自 Gulf News 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "die",
+      "ipa": "/daɪ/",
+      "pos": "v.",
+      "zh": "死、死亡"
+     },
+     {
+      "w": "wisdom",
+      "ipa": "/ˈwɪzdəm/",
+      "pos": "n.",
+      "zh": "智慧",
+      "note": "（wise 有智慧的）"
+     }
+    ],
+    "B1": [
+     {
+      "w": "name",
+      "ipa": "/neɪm/",
+      "pos": "v.",
+      "zh": "給…取名",
+      "note": "（name him Leto 給他取名雷托；名詞 name 是 A1）"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "zh_title": "復仇者聯盟：末日",
+   "genre": "超級英雄 Superhero",
+   "release": "2026-12-18",
+   "meta": "導演 羅素兄弟・小勞勃．道尼、克里斯．伊凡、克里斯．漢斯沃",
+   "plot_zh": "多重宇宙正在崩塌，各個宇宙的英雄聯手對抗毀滅博士。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"宇宙漩渦插圖\"><rect width=\"96\" height=\"132\" fill=\"#211a3d\"/><g fill=\"none\" stroke-width=\"3\"><circle cx=\"48\" cy=\"62\" r=\"34\" stroke=\"#6b4fc9\"/><circle cx=\"48\" cy=\"62\" r=\"24\" stroke=\"#9b7bf0\"/><circle cx=\"48\" cy=\"62\" r=\"13\" stroke=\"#c9b6ff\"/></g><circle cx=\"48\" cy=\"62\" r=\"5\" fill=\"#fff\"/><path d=\"M10 120 l14 -18 l6 8 l12 -16\" stroke=\"#ff8a5c\" stroke-width=\"2\" fill=\"none\"/><g fill=\"#fff\"><circle cx=\"14\" cy=\"16\" r=\"1.5\"/><circle cx=\"80\" cy=\"22\" r=\"1.5\"/><circle cx=\"84\" cy=\"108\" r=\"1.5\"/><circle cx=\"20\" cy=\"88\" r=\"1\"/></g></svg>",
+   "lines": [
+    {
+     "en": "Every choice has consequences.",
+     "zh": "每個選擇都有後果。",
+     "speaker": "毀滅博士（小勞勃．道尼）"
+    },
+    {
+     "en": "Something's coming. Something we may not be able to deter.",
+     "zh": "有東西要來了，一個我們可能無法阻止的東西。",
+     "speaker": "毀滅博士（旁白）"
+    }
+   ],
+   "source": "Disney+ 預告短片（The Disney Scoop 報導）與 7 月官方預告（9to5Marvel 整理）。",
+   "words": {
+    "A2": [
+     {
+      "w": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n.",
+      "zh": "選擇",
+      "note": "（動詞 choose）"
+     },
+     {
+      "w": "consequence",
+      "ipa": "/ˈkɑːnsəkwens/",
+      "pos": "n.",
+      "zh": "後果、結果",
+      "match": "consequences"
+     }
+    ],
+    "B1": [
+     {
+      "w": "able",
+      "ipa": "/ˈeɪbəl/",
+      "pos": "adj.",
+      "zh": "能夠的",
+      "note": "（be able to do = can）"
+     }
+    ],
+    "C1": [
+     {
+      "w": "deter",
+      "ipa": "/dɪˈtɜːr/",
+      "pos": "v.",
+      "zh": "嚇阻、阻止",
+      "note": "（deterrence 嚇阻力）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Debut",
+   "zh_title": "",
+   "genre": "音樂喜劇 Musical",
+   "release": "2026-12-11",
+   "meta": "導演 Jesse Eisenberg・茱莉安．摩爾、保羅．吉亞麥提、荷莉．貝利",
+   "plot_zh": "一位害羞的新澤西家庭主婦拿到音樂劇配角，被嚴厲的導演逼到極限。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"舞台布幕與聚光燈插圖\"><rect width=\"96\" height=\"132\" fill=\"#2a1a22\"/><polygon points=\"48,0 20,118 76,118\" fill=\"#fff3c4\" opacity=\".35\"/><ellipse cx=\"48\" cy=\"118\" rx=\"30\" ry=\"6\" fill=\"#fff3c4\" opacity=\".6\"/><path d=\"M0 0 h30 c-6 40 -2 80 -8 132 h-22z\" fill=\"#b8243a\"/><path d=\"M96 0 h-30 c6 40 2 80 8 132 h22z\" fill=\"#b8243a\"/><rect width=\"96\" height=\"12\" fill=\"#8e1a2c\"/><rect y=\"118\" width=\"96\" height=\"14\" fill=\"#5a3a2a\"/></svg>",
+   "lines": [
+    {
+     "en": "Rent's due.",
+     "zh": "該交房租了。（Rent 也是一齣著名音樂劇的名字，這是雙關）",
+     "speaker": "茱莉安．摩爾（飾 Mona）"
+    },
+    {
+     "en": "Can I make a confession? I hate musicals.",
+     "zh": "我可以坦白一件事嗎？我討厭音樂劇。",
+     "speaker": "預告中的一句（報導沒說是誰）"
+    }
+   ],
+   "source": "官方預告片，引自 Slant Magazine 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "rent",
+      "ipa": "/rent/",
+      "pos": "n.",
+      "zh": "房租"
+     },
+     {
+      "w": "hate",
+      "ipa": "/heɪt/",
+      "pos": "v.",
+      "zh": "討厭、恨"
+     }
+    ],
+    "B2": [
+     {
+      "w": "confession",
+      "ipa": "/kənˈfeʃən/",
+      "pos": "n.",
+      "zh": "坦白、告白",
+      "note": "（make a confession 坦白）"
+     },
+     {
+      "w": "musical",
+      "ipa": "/ˈmjuːzɪkəl/",
+      "pos": "n.",
+      "zh": "音樂劇",
+      "note": "（形容詞是「音樂的」）",
+      "match": "musicals"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Jumanji: Open World",
+   "zh_title": "野蠻遊戲：開放世界",
+   "genre": "奇幻冒險 Adventure",
+   "release": "2026-12-25",
+   "meta": "導演 Jake Kasdan・巨石強森、傑克．布萊克、凱文．哈特",
+   "plot_zh": "一名修理工意外重啟野蠻遊戲，遊戲角色跑進真實世界，還卡在試玩模式。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"叢林與骰子插圖\"><rect width=\"96\" height=\"132\" fill=\"#2f6b3a\"/><g fill=\"#4f9a4f\"><ellipse cx=\"14\" cy=\"20\" rx=\"22\" ry=\"12\"/><ellipse cx=\"80\" cy=\"14\" rx=\"24\" ry=\"12\"/><ellipse cx=\"88\" cy=\"110\" rx=\"20\" ry=\"12\"/><ellipse cx=\"6\" cy=\"118\" rx=\"18\" ry=\"10\"/></g><g transform=\"rotate(-12 48 66)\"><rect x=\"26\" y=\"44\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#fff\"/><g fill=\"#2b2622\"><circle cx=\"38\" cy=\"56\" r=\"4\"/><circle cx=\"48\" cy=\"66\" r=\"4\"/><circle cx=\"58\" cy=\"76\" r=\"4\"/></g></g></svg>",
+   "lines": [
+    {
+     "en": "Oh my God! I got this.",
+     "zh": "天啊！交給我，我搞得定。",
+     "speaker": "凱文．哈特（飾 Mouse）"
+    }
+   ],
+   "source": "最終版預告片，引自 Yahoo Entertainment 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "I got this",
+      "ipa": "/aɪ ˈɡɑːt ðɪs/",
+      "pos": "phr.",
+      "zh": "交給我、我搞得定",
+      "note": "（口語，= I can handle it）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Forrest Gump",
+   "zh_title": "阿甘正傳",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1994,
+   "meta": "導演 Robert Zemeckis・湯姆．漢克斯、莎莉．菲爾德",
+   "plot_zh": "一個單純善良的男人，意外走過美國幾十年的大事。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"一盒巧克力插圖\"><rect width=\"96\" height=\"132\" fill=\"#f6e3d3\"/><rect x=\"10\" y=\"38\" width=\"76\" height=\"58\" rx=\"6\" fill=\"#8a4b2a\"/><rect x=\"16\" y=\"44\" width=\"64\" height=\"46\" rx=\"4\" fill=\"#f2d9b8\"/><g fill=\"#5a2e16\"><circle cx=\"28\" cy=\"56\" r=\"7\"/><circle cx=\"48\" cy=\"56\" r=\"7\"/><circle cx=\"68\" cy=\"56\" r=\"7\"/><circle cx=\"28\" cy=\"78\" r=\"7\"/><circle cx=\"48\" cy=\"78\" r=\"7\"/></g><rect x=\"61\" y=\"71\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#7a3f1e\"/><path d=\"M30 24 q18 -14 36 0\" stroke=\"#d9572b\" stroke-width=\"4\" fill=\"none\"/></svg>",
+   "lines": [
+    {
+     "en": "My momma always said, ‘Life was like a box of chocolates. You never know what you're gonna get.’",
+     "zh": "我媽媽常說：『人生就像一盒巧克力，你永遠不知道下一顆是什麼味道。』",
+     "speaker": "阿甘（湯姆．漢克斯）"
+    }
+   ],
+   "source": "電影原句，引自 No Film School 專文。",
+   "words": {
+    "A2": [
+     {
+      "w": "gonna",
+      "ipa": "/ˈɡʌnə/",
+      "pos": "口語",
+      "zh": "= going to（將要）",
+      "note": "只用在說話或很隨意的文字裡，正式寫作要寫 going to。這句的 you're gonna get 就是 you are going to get（你會拿到）",
+      "est": true
+     },
+     {
+      "w": "momma",
+      "ipa": "/ˈmɑːmə/",
+      "pos": "n.",
+      "zh": "媽媽",
+      "note": "（美國南方口語，一般寫 mom 或 mama）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Godfather",
+   "zh_title": "教父",
+   "genre": "犯罪 Crime",
+   "classic": true,
+   "year": 1972,
+   "meta": "導演 Francis Ford Coppola・馬龍．白蘭度、艾爾．帕西諾",
+   "plot_zh": "黑手黨家族首領維托．柯里昂老去，小兒子麥可一步步接掌家族。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"一朵紅玫瑰插圖\"><rect width=\"96\" height=\"132\" fill=\"#1b1615\"/><path d=\"M48 70 C46 92 50 108 47 126\" stroke=\"#3f7a3a\" stroke-width=\"4\" fill=\"none\"/><path d=\"M48 96 c-14 -10 -22 -4 -24 2 c10 2 18 2 24 -2z\" fill=\"#4f9a4f\"/><circle cx=\"48\" cy=\"52\" r=\"20\" fill=\"#b3192f\"/><path d=\"M36 50 q12 -16 24 0 q-12 8 -24 0z\" fill=\"#8e1226\"/><path d=\"M40 56 q8 -10 16 0\" stroke=\"#d9405a\" stroke-width=\"3\" fill=\"none\"/></svg>",
+   "lines": [
+    {
+     "en": "I'm gonna make him an offer he can't refuse.",
+     "zh": "我會給他一個他無法拒絕的條件。",
+     "speaker": "維托．柯里昂（馬龍．白蘭度）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 2 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "offer",
+      "ipa": "/ˈɔːfər/",
+      "pos": "n.",
+      "zh": "提議、條件",
+      "note": "（make sb an offer 向某人提出條件）"
+     }
+    ],
+    "B1": [
+     {
+      "w": "refuse",
+      "ipa": "/rɪˈfjuːz/",
+      "pos": "v.",
+      "zh": "拒絕"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Cool Hand Luke",
+   "zh_title": "鐵窗喋血",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1967,
+   "meta": "導演 Stuart Rosenberg・保羅．紐曼",
+   "plot_zh": "一個不肯屈服的囚犯，在美國南方的勞改營裡一再反抗。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"烈日與鐵絲網插圖\"><rect width=\"96\" height=\"132\" fill=\"#f4d58d\"/><circle cx=\"70\" cy=\"28\" r=\"16\" fill=\"#f08a24\"/><rect y=\"92\" width=\"96\" height=\"40\" fill=\"#c99a5b\"/><g stroke=\"#5b5550\" stroke-width=\"1.5\"><path d=\"M0 50 l42 42 M14 50 l42 42 M28 50 l42 42 M42 50 l42 42 M56 50 l40 40 M70 50 l26 26\"/><path d=\"M96 50 l-42 42 M82 50 l-42 42 M68 50 l-42 42 M54 50 l-42 42 M40 50 l-40 40 M26 50 l-26 26\"/></g><rect x=\"0\" y=\"46\" width=\"96\" height=\"4\" fill=\"#5b5550\"/></svg>",
+   "lines": [
+    {
+     "en": "What we've got here is failure to communicate.",
+     "zh": "我們這裡的問題，就是無法溝通。",
+     "speaker": "典獄長（史特洛瑟．馬丁）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 11 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "communicate",
+      "ipa": "/kəˈmjuːnɪkeɪt/",
+      "pos": "v.",
+      "zh": "溝通"
+     }
+    ],
+    "B1": [
+     {
+      "w": "failure",
+      "ipa": "/ˈfeɪljər/",
+      "pos": "n.",
+      "zh": "失敗、未能做到",
+      "note": "（failure to do 沒能做到某事）"
+     }
+    ]
+   }
+  },
+  {
+   "title": "All About Eve",
+   "zh_title": "彗星美人",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1950,
+   "meta": "導演 Joseph L. Mankiewicz・貝蒂．戴維斯、安．巴克斯特",
+   "plot_zh": "一位年輕影迷接近百老匯大明星，背後其實另有野心。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"夜空與安全帶扣插圖\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><circle cx=\"70\" cy=\"24\" r=\"10\" fill=\"#f5e7b0\"/><circle cx=\"74\" cy=\"21\" r=\"9\" fill=\"#1f2747\"/><g fill=\"#fff\"><circle cx=\"16\" cy=\"18\" r=\"1.5\"/><circle cx=\"40\" cy=\"30\" r=\"1.2\"/><circle cx=\"26\" cy=\"44\" r=\"1\"/></g><path d=\"M0 104 q12 -14 24 0 t24 0 t24 0 t24 0 v28 h-96z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"64\" width=\"80\" height=\"12\" rx=\"4\" fill=\"#8a8fa3\"/><rect x=\"38\" y=\"58\" width=\"22\" height=\"24\" rx=\"4\" fill=\"#d9d9df\" stroke=\"#5b5f73\" stroke-width=\"2\"/><rect x=\"44\" y=\"66\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#5b5f73\"/></svg>",
+   "lines": [
+    {
+     "en": "Fasten your seatbelts. It's going to be a bumpy night.",
+     "zh": "繫好安全帶，今晚會很顛簸。",
+     "speaker": "瑪歌（貝蒂．戴維斯）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 9 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B1": [
+     {
+      "w": "fasten",
+      "ipa": "/ˈfæsən/",
+      "pos": "v.",
+      "zh": "繫緊、扣上",
+      "note": "（t 不發音）"
+     },
+     {
+      "w": "seatbelt",
+      "ipa": "/ˈsiːtbelt/",
+      "pos": "n.",
+      "zh": "安全帶",
+      "note": "（也寫作 seat belt）",
+      "est": true,
+      "match": "seatbelts"
+     }
+    ],
+    "B2": [
+     {
+      "w": "bumpy",
+      "ipa": "/ˈbʌmpi/",
+      "pos": "adj.",
+      "zh": "顛簸的",
+      "note": "（這裡是比喻：今晚不會平靜）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "On the Waterfront",
+   "zh_title": "岸上風雲",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1954,
+   "meta": "導演 Elia Kazan・馬龍．白蘭度",
+   "plot_zh": "前拳擊手在被黑道把持的碼頭工作，最後決定站出來作證。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"碼頭與起重機插圖\"><rect width=\"96\" height=\"132\" fill=\"#c9d3d9\"/><rect y=\"92\" width=\"96\" height=\"40\" fill=\"#5c7380\"/><path d=\"M0 100 q8 -4 16 0 t16 0 t16 0 t16 0 t16 0 t16 0\" stroke=\"#8fa6b2\" stroke-width=\"2\" fill=\"none\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"8\" fill=\"#6b5440\"/><g fill=\"#3a3a3a\"><rect x=\"60\" y=\"30\" width=\"6\" height=\"62\"/><rect x=\"30\" y=\"30\" width=\"60\" height=\"5\"/><rect x=\"34\" y=\"35\" width=\"2\" height=\"22\"/></g><rect x=\"30\" y=\"57\" width=\"10\" height=\"8\" fill=\"#b5651d\"/><g fill=\"#a14f2a\"><rect x=\"8\" y=\"70\" width=\"18\" height=\"14\"/><rect x=\"28\" y=\"74\" width=\"16\" height=\"10\" fill=\"#2f6b8a\"/></g></svg>",
+   "lines": [
+    {
+     "en": "You don't understand! I coulda had class. I coulda been a contender. I could've been somebody, instead of a bum…",
+     "zh": "你不懂！我本來可以有格調，本來可以當個爭冠者，本來可以出人頭地，而不是當個沒出息的人……",
+     "speaker": "泰瑞（馬龍．白蘭度）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 3 名（這裡節錄前半段）",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "understand",
+      "ipa": "/ˌʌndərˈstænd/",
+      "pos": "v.",
+      "zh": "懂、理解"
+     },
+     {
+      "w": "instead",
+      "ipa": "/ɪnˈsted/",
+      "pos": "adv.",
+      "zh": "代替、反而",
+      "note": "（instead of 而不是）"
+     },
+     {
+      "w": "somebody",
+      "ipa": "/ˈsʌmbədi/",
+      "pos": "pron.",
+      "zh": "某人；（口語）重要人物",
+      "note": "（be somebody 出人頭地）"
+     }
+    ],
+    "B2": [
+     {
+      "w": "bum",
+      "ipa": "/bʌm/",
+      "pos": "n.",
+      "zh": "遊民、沒出息的人",
+      "note": "（美式口語，不禮貌）"
+     },
+     {
+      "w": "coulda",
+      "ipa": "/ˈkʊdə/",
+      "pos": "口語",
+      "zh": "= could have（本來可以）",
+      "note": "只在說話裡這樣唸，寫作要寫 could have",
+      "est": true
+     }
+    ],
+    "C1": [
+     {
+      "w": "contender",
+      "ipa": "/kənˈtendər/",
+      "pos": "n.",
+      "zh": "競爭者、有望奪冠的人",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Gone with the Wind",
+   "zh_title": "亂世佳人",
+   "genre": "愛情 Romance",
+   "classic": true,
+   "year": 1939,
+   "meta": "導演 Victor Fleming・克拉克．蓋博、費雯．麗",
+   "plot_zh": "美國南北戰爭前後，郝思嘉在戰火、失去與愛情中努力活下去。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"夕陽與山丘上的樹插圖\"><defs><linearGradient id=\"gw1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6b26b\"/><stop offset=\"1\" stop-color=\"#c0392b\"/></linearGradient></defs><rect width=\"96\" height=\"132\" fill=\"url(#gw1)\"/><circle cx=\"30\" cy=\"74\" r=\"18\" fill=\"#fde3a7\"/><path d=\"M0 100 q48 -30 96 0 v32 h-96z\" fill=\"#3b1f1a\"/><path d=\"M66 84 v-24\" stroke=\"#3b1f1a\" stroke-width=\"4\"/><g fill=\"#3b1f1a\"><circle cx=\"66\" cy=\"54\" r=\"10\"/><circle cx=\"57\" cy=\"60\" r=\"8\"/><circle cx=\"75\" cy=\"60\" r=\"8\"/></g></svg>",
+   "lines": [
+    {
+     "en": "Frankly, my dear, I don't give a damn.",
+     "zh": "坦白說，親愛的，我一點也不在乎。",
+     "speaker": "白瑞德（克拉克．蓋博）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 1 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B2": [
+     {
+      "w": "frankly",
+      "ipa": "/ˈfræŋkli/",
+      "pos": "adv.",
+      "zh": "坦白說"
+     },
+     {
+      "w": "dear",
+      "ipa": "/dɪr/",
+      "pos": "n.",
+      "zh": "親愛的（稱呼）",
+      "note": "（my dear；形容詞 dear 是 A1）"
+     }
+    ],
+    "C1": [
+     {
+      "w": "don't give a damn",
+      "ipa": "/doʊnt ɡɪv ə ˈdæm/",
+      "pos": "phr.",
+      "zh": "一點都不在乎",
+      "note": "（口語，帶一點粗話，正式場合別用）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Wizard of Oz",
+   "zh_title": "綠野仙蹤",
+   "genre": "奇幻 Fantasy",
+   "classic": true,
+   "year": 1939,
+   "meta": "導演 Victor Fleming・茱蒂．嘉蘭",
+   "plot_zh": "堪薩斯農場女孩桃樂絲被龍捲風捲到奇幻國度，一路想辦法回家。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"龍捲風與農舍插圖\"><rect width=\"96\" height=\"132\" fill=\"#b9c4c9\"/><path d=\"M18 10 h60 l-12 18 h-36z M30 28 h36 l-9 16 h-18z M39 44 h18 l-6 16 h-6z M45 60 h6 l-2 18 h-2z\" fill=\"#6f7b80\"/><rect y=\"96\" width=\"96\" height=\"36\" fill=\"#c9b25a\"/><g stroke=\"#a8923f\" stroke-width=\"2\"><path d=\"M0 106 h96 M0 116 h96 M0 126 h96\"/></g><rect x=\"62\" y=\"80\" width=\"22\" height=\"16\" fill=\"#a94438\"/><path d=\"M59 80 l14 -10 l14 10z\" fill=\"#6b2b24\"/><rect x=\"70\" y=\"86\" width=\"6\" height=\"10\" fill=\"#3a2a20\"/></svg>",
+   "lines": [
+    {
+     "en": "Toto, I've a feeling we're not in Kansas anymore.",
+     "zh": "托托，我有種感覺，我們已經不在堪薩斯了。",
+     "speaker": "桃樂絲（茱蒂．嘉蘭）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 4 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "anymore",
+      "ipa": "/ˌeniˈmɔːr/",
+      "pos": "adv.",
+      "zh": "不再",
+      "note": "（not … anymore 已經不再…）"
+     }
+    ],
+    "B1": [
+     {
+      "w": "I've a feeling",
+      "ipa": "/aɪv ə ˈfiːlɪŋ/",
+      "pos": "phr.",
+      "zh": "我有種感覺",
+      "note": "（較老式的說法，現在多說 I have a feeling / I've got a feeling）",
+      "est": true
+     }
+    ]
+   }
+  }
+ ],
+ "quiz": {
+  "A2": [
+   {
+    "q": "Doctors are working to stop the **spread** of the disease.",
+    "opts": [
+     "擴散",
+     "治療",
+     "原因"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The **government** will spend more money on schools.",
+    "opts": [
+     "公司",
+     "政府",
+     "學校"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Every choice has **consequences**.",
+    "opts": [
+     "好處",
+     "理由",
+     "後果"
+    ],
+    "ok": 2
+   }
+  ],
+  "B1": [
+   {
+    "q": "The city council **approved** the new plan.",
+    "opts": [
+     "批准",
+     "拒絕",
+     "討論"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "He **refused** to answer the question.",
+    "opts": [
+     "忘記",
+     "拒絕",
+     "急著"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "A **majority** of students voted yes.",
+    "opts": [
+     "少數",
+     "多數",
+     "全體"
+    ],
+    "ok": 1
+   }
+  ],
+  "B2": [
+   {
+    "q": "The two parties formed a **coalition**.",
+    "opts": [
+     "聯盟",
+     "爭吵",
+     "協議書"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The storm left 30 people **hospitalised**.",
+    "opts": [
+     "受傷",
+     "住院",
+     "失蹤"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "**Frankly**, I don't like the plan.",
+    "opts": [
+     "幸好",
+     "最後",
+     "坦白說"
+    ],
+    "ok": 2
+   }
+  ],
+  "C1": [
+   {
+    "q": "Congress voted to **override** the veto.",
+    "opts": [
+     "推翻",
+     "支持",
+     "延後"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The study will examine the **feasibility** of the project.",
+    "opts": [
+     "成本",
+     "可行性",
+     "歷史"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The two parties acted **in unison**.",
+    "opts": [
+     "輪流",
+     "秘密地",
+     "一致地"
+    ],
+    "ok": 2
+   }
+  ]
+ },
+ "movie_note": "新片日期是美國上映日（Slashfilm 12 月上映表）。新片台詞都來自官方預告片；經典老片的台詞來自美國電影學會（AFI）的百大台詞名單。"
+}

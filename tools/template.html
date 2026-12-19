@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-level="B1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<script>
+(function(){var d=document.documentElement;try{var t=localStorage.getItem('dec-theme');if(t==='dark'||t==='light')d.setAttribute('data-theme',t);var l=localStorage.getItem('dec-level');if(/^(A2|B1|B2|C1)$/.test(l))d.setAttribute('data-level',l);}catch(e){}var m=location.search.match(/[?&]lv=(A2|B1|B2|C1)/i);if(m)d.setAttribute('data-level',m[1].toUpperCase());})();
+</script>
+<style>
+:root{--bg:#fbf7f0;--card:#ffffff;--ink:#2b2622;--muted:#6f665d;--accent:#d9572b;--accent2:#2f7a6d;--line:#eadfce;--chip:#fdeee6;--chip2:#e3f2ef;--ok-bg:#d8f0dc;--ok-bd:#3f9a52;--ok-ink:#1f5a2c;--no-bg:#f8dcd6;--no-bd:#c9503a;--no-ink:#7a2617;--star:#ffe7a3;--bar:rgba(251,247,240,.92);color-scheme:light;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1d1a17;--card:#272320;--ink:#f1ebe3;--muted:#b3a99d;--accent:#f08a5d;--accent2:#6cc3b2;--line:#3a342e;--chip:#3a2a22;--chip2:#203330;--ok-bg:#1f3a26;--ok-bd:#5fbf74;--ok-ink:#bfe8c8;--no-bg:#3d211b;--no-bd:#e07a62;--no-ink:#f3c3b8;--star:#5a4a1a;--bar:rgba(29,26,23,.92);color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#1d1a17;--card:#272320;--ink:#f1ebe3;--muted:#b3a99d;--accent:#f08a5d;--accent2:#6cc3b2;--line:#3a342e;--chip:#3a2a22;--chip2:#203330;--ok-bg:#1f3a26;--ok-bd:#5fbf74;--ok-ink:#bfe8c8;--no-bg:#3d211b;--no-bd:#e07a62;--no-ink:#f3c3b8;--star:#5a4a1a;--bar:rgba(29,26,23,.92);color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.65;overflow-x:hidden;}
+a{color:var(--accent2);}
+.topbar{position:sticky;top:0;z-index:10;background:var(--bar);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--line);}
+.topbar-in{max-width:760px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:8px;}
+.brand{font-weight:700;color:var(--accent);font-size:.9rem;text-decoration:none;margin-right:auto;white-space:nowrap;}
+.lvpick{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.lvpick button{font:inherit;font-size:.82rem;font-weight:700;padding:5px 9px;border:0;background:var(--card);color:var(--muted);cursor:pointer;}
+.lvpick button+button{border-left:1px solid var(--line);}
+.lvpick button.on{background:var(--accent);color:#fff;}
+.tbtn{font:inherit;font-size:.85rem;padding:5px 9px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;white-space:nowrap;}
+.tbtn.due{background:var(--star);border-color:#e0b43c;font-weight:700;}
+.lvhint{font-size:.78rem;color:var(--muted);}
+header .in{max-width:760px;margin:0 auto;padding:22px 16px 6px;}
+.kicker{margin:0;color:var(--accent);font-weight:700;letter-spacing:.08em;font-size:.85rem;}
+h1{margin:4px 0 6px;font-size:2rem;line-height:1.2;}
+.sub{margin:0;color:var(--muted);}
+.howto{margin:12px 0 0;padding:10px 14px;border-radius:12px;background:var(--chip);font-size:.92rem;}
+.duebar{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:var(--star);font-size:.92rem;}
+.duebar a{color:inherit;font-weight:700;}
+.oldday{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:var(--chip2);font-size:.92rem;}
+.lv{display:none;}
+html[data-level="A2"] .lv[data-lv="A2"],html[data-level="B1"] .lv[data-lv="B1"],html[data-level="B2"] .lv[data-lv="B2"],html[data-level="C1"] .lv[data-lv="C1"]{display:block;}
+.wrap{max-width:760px;margin:0 auto;padding:8px 16px;}
+.sec-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:28px 0 12px;}
+.sec-title h2{margin:0;font-size:1.4rem;}
+.sec-title span{color:var(--muted);font-size:.9rem;}
+.subhead{margin:18px 0 10px;font-size:1.05rem;color:var(--muted);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px;}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--chip);color:var(--accent);margin:0 4px 6px 0;}
+.tag.soon{background:var(--star);color:var(--ink);}
+.card h3{margin:2px 0 8px;font-size:1.12rem;line-height:1.35;}
+.en{margin:0 0 6px;}
+.en b{color:var(--accent);}
+.zh{margin:0 0 10px;color:var(--muted);font-size:.92rem;}
+details{border-top:1px dashed var(--line);padding-top:8px;}
+summary{cursor:pointer;font-weight:700;color:var(--accent2);font-size:.92rem;}
+.words{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px;}
+.wd{background:var(--chip2);border-radius:10px;padding:8px 12px;font-size:.93rem;}
+.wd .w{font-weight:700;}
+.wd .p{color:var(--muted);font-size:.82rem;margin-left:4px;}
+.wd .mean{display:block;}
+.lvb{display:inline-block;font-size:.7rem;font-weight:700;padding:0 6px;border-radius:6px;border:1px solid var(--accent2);color:var(--accent2);margin-left:6px;vertical-align:middle;line-height:1.5;}
+.ipa{color:var(--muted);font-size:.82rem;margin:0 2px 0 6px;font-family:"Lucida Sans Unicode","Arial Unicode MS",sans-serif;}
+.srclink{display:inline-block;margin-top:8px;font-size:.85rem;color:var(--accent2);font-weight:700;}
+.src{font-size:.8rem;color:var(--muted);margin:8px 0 0;}
+.art{display:block;width:100%;height:auto;border-radius:12px;margin:4px 0 10px;}
+.movie{display:grid;grid-template-columns:96px 1fr;gap:14px;}
+.poster{width:96px;height:132px;border-radius:12px;overflow:hidden;}
+.poster svg{display:block;width:100%;height:100%;}
+.meta{font-size:.84rem;color:var(--muted);margin:0 0 8px;}
+.line{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--accent);background:var(--chip);border-radius:0 10px 10px 0;}
+.line p{margin:0;}
+.line .zh{margin:4px 0 0;}
+.line .en b{color:var(--accent);}
+@media (max-width:420px){.movie{grid-template-columns:1fr;}.poster{width:100%;height:120px;}.lvhint{display:none;}.brand{font-size:.8rem;}}
+.quiz{margin:0;padding-left:20px;}
+.quiz li{margin-bottom:14px;}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+.opt{font:inherit;font-size:.9rem;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;}
+.opt.ok{background:var(--ok-bg);border-color:var(--ok-bd);color:var(--ok-ink);}
+.opt.no{background:var(--no-bg);border-color:var(--no-bd);color:var(--no-ink);}
+.qscore{font-weight:700;color:var(--accent2);margin:6px 0 0;}
+.mini{font:inherit;font-size:.8rem;line-height:1;padding:4px 7px;margin-left:6px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;vertical-align:middle;}
+.mini.on{background:var(--star);border-color:#e0b43c;}
+.flash{min-height:140px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:14px;background:var(--chip2);cursor:pointer;padding:16px;user-select:none;}
+.flash .fw{font-size:1.6rem;font-weight:700;}
+.flash .fi{color:var(--muted);font-size:.9rem;}
+.flash .fm{margin-top:6px;}
+.flash .hint{color:var(--muted);font-size:.8rem;margin-top:8px;}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px;}
+.btn{font:inherit;font-size:.9rem;padding:7px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff;}
+.btn.good{background:var(--ok-bg);border-color:var(--ok-bd);color:var(--ok-ink);}
+.btn.bad{background:var(--no-bg);border-color:var(--no-bd);color:var(--no-ink);}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;}
+.tabs button{font:inherit;font-size:.88rem;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;}
+.tabs button.on{background:var(--accent2);border-color:var(--accent2);color:#fff;}
+.mwlist{list-style:none;margin:0;padding:0;}
+.mwlist li{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:.92rem;}
+.mwlist li .grow{flex:1;min-width:0;}
+.mwlist .nd{color:var(--muted);font-size:.8rem;white-space:nowrap;}
+.muted{color:var(--muted);}
+.toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 8px;font-size:.85rem;}
+.toc span{color:var(--muted);}
+.toc a{text-decoration:none;padding:3px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);}
+.toc b{padding:3px 10px;border-radius:99px;background:var(--chip);color:var(--accent);font-weight:700;}
+.daylist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+.daylist a,.daylist b{display:inline-block;padding:6px 12px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card);font-size:.9rem;}
+.daylist b{background:var(--accent);border-color:var(--accent);color:#fff;}
+.month{margin:12px 0 6px;font-weight:700;font-size:.92rem;color:var(--muted);}
+.search{width:100%;font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin-top:14px;}
+.results{list-style:none;margin:8px 0 0;padding:0;font-size:.9rem;}
+.results li{padding:5px 0;border-bottom:1px dashed var(--line);}
+footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);font-size:.8rem;}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-in">
+<a class="brand" href="#top">每日英文角</a>
+<span class="lvhint">程度</span>
+<div class="lvpick" role="group" aria-label="選擇生詞程度">{{LEVEL_BUTTONS}}</div>
+<a class="tbtn due" id="due-btn" href="#mywords" hidden>🔁 <span id="due-n">0</span></a>
+<button class="tbtn" id="theme-btn" type="button" aria-label="切換深色模式">🌗</button>
+</div></div>
+
+<header id="top"><div class="in">
+<p class="kicker">DAILY ENGLISH CORNER</p>
+<h1>每日英文角</h1>
+<p class="sub">{{DATE_LABEL}}・<span id="count-line">{{COUNT_FALLBACK}}</span></p>
+{{OLD_DAY_NOTE}}
+<p class="duebar" id="duebar" hidden>🔁 今天有 <b id="duebar-n">0</b> 個收藏的生詞該複習了，<a href="#mywords">到生詞本複習 →</a></p>
+<p class="howto">玩法：右上角選你的程度（A2 最簡單，C1 最難），整頁新聞、電影和測驗都會換成那個程度的生詞。先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」。按 🔊 聽發音，按 ☆ 把生詞收進「我的生詞本」，它會按遺忘曲線提醒你複習。新聞是我照原報導用該程度的英文改寫的；電影句子都是原台詞。</p>
+</div></header>
+
+{{LEVEL_BLOCKS}}
+
+<section class="wrap" id="mywords">
+<div class="sec-title"><h2>⭐ 我的生詞本</h2><span>收藏後按遺忘曲線複習</span></div>
+<div class="card">
+<p id="mw-empty" style="margin:0;" class="muted">還沒有收藏的生詞。點生詞旁邊的 ☆ 就會存到這裡（只存在你這台裝置的瀏覽器裡）。</p>
+<div id="mw-box" hidden>
+<p id="mw-summary" style="margin:0 0 10px;font-size:.92rem;"></p>
+<div class="tabs" role="tablist"><button type="button" data-tab="review">今天的複習</button><button type="button" data-tab="cards">全部字卡</button><button type="button" data-tab="list">生詞清單</button></div>
+<div data-pane="review">
+<div id="rv-done" hidden><p style="margin:0;">✅ <span id="rv-done-text"></span></p></div>
+<div id="rv-box">
+<div class="flash" id="rv-card" role="button" tabindex="0"><div class="fw" id="rv-word"></div><div class="fi" id="rv-ipa"></div><div class="fm" id="rv-mean" hidden></div><div class="hint" id="rv-hint">先想想意思，再點一下翻面</div></div>
+<div class="row"><button class="btn" id="rv-say" type="button">🔊 發音</button></div>
+<div class="row" id="rv-grade" hidden><button class="btn bad" id="rv-no" type="button">✗ 忘了（明天再來）</button><button class="btn good" id="rv-yes" type="button">✓ 記得</button></div>
+</div>
+</div>
+<div data-pane="cards" hidden>
+<div class="flash" id="mw-card" role="button" tabindex="0"><div class="fw" id="mw-word"></div><div class="fi" id="mw-ipa"></div><div class="fm" id="mw-mean" hidden></div></div>
+<div class="row"><button class="btn" id="mw-prev" type="button">← 上一張</button><button class="btn" id="mw-say" type="button">🔊 發音</button><button class="btn main" id="mw-next" type="button">下一張 →</button></div>
+<div class="row"><button class="btn" id="mw-shuffle" type="button">🔀 打亂順序</button></div>
+</div>
+<div data-pane="list" hidden><ul class="mwlist" id="mw-list"></ul></div>
+<p class="muted" style="margin:12px 0 0;font-size:.82rem;">複習間隔：收藏後隔天第一次複習；按「記得」就拉長成 3 天、7 天、14 天、30 天後再出現，按「忘了」就從隔天重來。打開網站時右上角的 🔁 會顯示今天要複習幾個。</p>
+</div>
+</div>
+{{TOC_MYWORDS}}
+</section>
+
+<section class="wrap" id="archive">
+<div class="sec-title"><h2>📅 往日內容</h2><span>按日期翻回去看，或搜尋以前學過的生詞</span></div>
+<div class="card">
+{{ARCHIVE_LIST}}
+<input class="search" id="arc-search" type="search" placeholder="搜尋往日生詞（英文或中文）" aria-label="搜尋往日生詞">
+<ul class="results" id="arc-results"></ul>
+</div>
+{{TOC_ARCHIVE}}
+</section>
+
+<footer>
+<p>生詞等級參考 CEFR-J Wordlist 1.5（東京外國語大學投野由紀夫研究室編）與 Octanove Vocabulary Profile C1/C2（Octanove Labs，CC BY-SA 4.0）。標 * 的詞不在這兩份詞表裡，等級是估計的。插圖都是自己畫的主題圖，不是電影海報或劇照。</p>
+</footer>
+
+<script type="application/json" id="word-index">{{WORD_INDEX}}</script>
+<script>
+(function(){
+var LV=['A2','B1','B2','C1'],root=document.documentElement,PAGE_DATE='{{DATE}}';
+var store=null;try{store=window.localStorage;store.getItem('x');}catch(e){store=null;}
+function get(k,d){try{var v=store?store.getItem(k):null;return v==null?d:v;}catch(e){return d;}}
+function set(k,v){try{if(store)store.setItem(k,v);}catch(e){}}
+function $(id){return document.getElementById(id);}
+function pad(n){return (n<10?'0':'')+n;}
+function fmt(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+function today(){return fmt(new Date());}
+function addDays(s,n){var p=s.split('-');return fmt(new Date(+p[0],+p[1]-1,+p[2]+n));}
+function md(s){var p=s.split('-');return (+p[1])+'/'+(+p[2]);}
+
+/* theme */
+var themes=['auto','dark','light'],icons={auto:'🌗',dark:'🌙',light:'☀️'},names={auto:'跟隨系統',dark:'深色',light:'淺色'};
+var th=get('dec-theme','auto');if(themes.indexOf(th)<0)th='auto';
+function applyTheme(){if(th==='auto')root.removeAttribute('data-theme');else root.setAttribute('data-theme',th);var b=$('theme-btn');b.textContent=icons[th];b.title='外觀：'+names[th]+'（點一下切換）';}
+$('theme-btn').onclick=function(){th=themes[(themes.indexOf(th)+1)%3];set('dec-theme',th);applyTheme();};
+applyTheme();
+
+/* level */
+function curLevel(){var l=root.getAttribute('data-level');return LV.indexOf(l)>=0?l:'B1';}
+function updateCount(){
+ var l=curLevel(),box=document.querySelector('.lv[data-lv="'+l+'"]');if(!box)return;
+ var ws={};box.querySelectorAll('.wd').forEach(function(li){ws[li.getAttribute('data-w').toLowerCase()]=1;});
+ var parts=[l+' 程度',box.querySelectorAll('.news-card').length+' 則新聞',box.querySelectorAll('.movie').length+' 部電影',Object.keys(ws).length+' 個生詞'];
+ $('count-line').textContent=parts.join('・');
+}
+function setLevel(l,save){
+ root.setAttribute('data-level',l);if(save)set('dec-level',l);
+ document.querySelectorAll('.lvpick button').forEach(function(b){var on=b.getAttribute('data-lv')===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});
+ updateCount();
+}
+document.querySelectorAll('.lvpick button').forEach(function(b){b.onclick=function(){setLevel(b.getAttribute('data-lv'),true);};});
+setLevel(curLevel(),false);
+
+/* speech */
+var canSpeak='speechSynthesis' in window;
+function speak(t){if(!canSpeak)return;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=0.9;speechSynthesis.speak(u);}
+
+/* word book with spaced repetition */
+var KEY='dec-wordbook-v2',OLD='dec-mywords-v1',IV=[1,3,7,14,30],mem=null;
+function load(){
+ if(!store){return mem||(mem=[]);}
+ var raw=get(KEY,null);
+ if(raw==null){var old=[];try{old=JSON.parse(get(OLD,'[]'))||[];}catch(e){old=[];}
+  var t=today(),a=old.map(function(x){return {w:x.w,zh:x.m||'',ipa:'',lv:'',stage:0,added:t,due:t};});save(a);return a;}
+ try{return JSON.parse(raw)||[];}catch(e){return [];}
+}
+function save(a){if(!store){mem=a;return;}set(KEY,JSON.stringify(a));}
+function find(a,w){for(var i=0;i<a.length;i++)if(a[i].w.toLowerCase()===w.toLowerCase())return i;return -1;}
+function dueList(a){var t=today();return a.filter(function(x){return x.due<=t;});}
+var stars=[];
+function refreshStars(){var a=load();stars.forEach(function(s){var on=find(a,s.d.w)>=0;s.b.textContent=on?'★':'☆';s.b.classList.toggle('on',on);s.b.setAttribute('aria-label',(on?'取消收藏 ':'收藏 ')+s.d.w);});}
+function toggleWord(d){var a=load(),i=find(a,d.w);if(i>=0)a.splice(i,1);else{var t=today();a.push({w:d.w,zh:d.zh,ipa:d.ipa,lv:d.lv,stage:0,added:t,due:addDays(t,1)});}save(a);refreshStars();renderBook();}
+document.querySelectorAll('.wd').forEach(function(li){
+ var d={w:li.getAttribute('data-w'),zh:li.getAttribute('data-zh'),ipa:li.getAttribute('data-ipa'),lv:li.getAttribute('data-lvl')};
+ var head=li.querySelector('.head');
+ var st=document.createElement('button');st.className='mini';st.type='button';st.onclick=function(e){e.preventDefault();toggleWord(d);};head.appendChild(st);stars.push({d:d,b:st});
+ if(canSpeak){var sb=document.createElement('button');sb.className='mini';sb.type='button';sb.textContent='🔊';sb.setAttribute('aria-label','唸出 '+d.w);sb.onclick=function(e){e.preventDefault();speak(d.w);};head.appendChild(sb);}
+});
+if(canSpeak)document.querySelectorAll('.line .en').forEach(function(p){
+ var t=p.textContent.replace(/[“”]/g,'').replace(/[‘’]/g,"'");
+ var sb=document.createElement('button');sb.className='mini';sb.type='button';sb.textContent='🔊';sb.setAttribute('aria-label','唸出這句台詞');sb.onclick=function(){speak(t);};p.appendChild(sb);
+});
+
+var tab='review',ci=0,cflip=false,rflip=false;
+function showTab(t){tab=t;document.querySelectorAll('#mywords .tabs button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-tab')===t);});document.querySelectorAll('#mywords [data-pane]').forEach(function(p){p.hidden=p.getAttribute('data-pane')!==t;});renderBook();}
+document.querySelectorAll('#mywords .tabs button').forEach(function(b){b.onclick=function(){showTab(b.getAttribute('data-tab'));};});
+function lvTxt(x){return x.lv?' ('+x.lv+')':'';}
+function renderBook(){
+ var a=load(),due=dueList(a);
+ $('mw-empty').hidden=a.length>0;$('mw-box').hidden=a.length===0;
+ var n=due.length;$('due-n').textContent=n;$('due-btn').hidden=n===0;$('duebar-n').textContent=n;$('duebar').hidden=n===0;
+ document.querySelector('#mywords .tabs [data-tab="review"]').textContent='今天的複習（'+n+'）';
+ if(!a.length)return;
+ var t=today(),next=null;a.forEach(function(x){if(x.due>t&&(!next||x.due<next))next=x.due;});
+ var tom=a.filter(function(x){return x.due===addDays(t,1);}).length;
+ $('mw-summary').innerHTML='共 <b>'+a.length+'</b> 個生詞・今天要複習 <b>'+n+'</b> 個'+(tom?'・明天 '+tom+' 個':'');
+ /* review */
+ if(n===0){$('rv-box').hidden=true;$('rv-done').hidden=false;$('rv-done-text').textContent='今天的複習完成了！'+(next?'下一批在 '+md(next)+'。':'');}
+ else{$('rv-box').hidden=false;$('rv-done').hidden=true;var x=due[0];$('rv-word').textContent=x.w;$('rv-ipa').textContent=x.ipa||'';$('rv-mean').textContent=x.zh+lvTxt(x);$('rv-mean').hidden=!rflip;$('rv-hint').hidden=rflip;$('rv-grade').hidden=!rflip;}
+ /* cards */
+ if(ci>=a.length)ci=0;if(ci<0)ci=a.length-1;var c=a[ci];
+ $('mw-word').textContent=c.w;$('mw-ipa').textContent=c.ipa||'';$('mw-mean').textContent=c.zh+lvTxt(c);$('mw-mean').hidden=!cflip;
+ /* list */
+ var ul=$('mw-list');ul.innerHTML='';
+ a.slice().sort(function(p,q){return p.due<q.due?-1:p.due>q.due?1:0;}).forEach(function(x){
+  var li=document.createElement('li');var g=document.createElement('span');g.className='grow';
+  var b=document.createElement('b');b.textContent=x.w;g.appendChild(b);g.appendChild(document.createTextNode(lvTxt(x)+'　'+x.zh));
+  var nd=document.createElement('span');nd.className='nd';nd.textContent=x.due<=t?'今天複習':(x.stage>=IV.length?'已熟記・':'')+md(x.due)+' 複習';
+  var rm=document.createElement('button');rm.className='mini';rm.type='button';rm.textContent='移除';rm.onclick=function(){var arr=load(),i=find(arr,x.w);if(i>=0){arr.splice(i,1);save(arr);refreshStars();renderBook();}};
+  li.appendChild(g);li.appendChild(nd);li.appendChild(rm);ul.appendChild(li);
+ });
+}
+function grade(ok){var a=load(),due=dueList(a);if(!due.length)return;var i=find(a,due[0].w),x=a[i],t=today();
+ if(ok){x.stage=Math.min((x.stage||0)+1,IV.length);x.due=addDays(t,x.stage>=IV.length?60:IV[x.stage]);}else{x.stage=0;x.due=addDays(t,1);}
+ a[i]=x;save(a);rflip=false;renderBook();}
+function flipR(){if(!dueList(load()).length)return;rflip=!rflip;renderBook();}
+$('rv-card').onclick=flipR;$('rv-card').onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();flipR();}};
+$('rv-yes').onclick=function(){grade(true);};$('rv-no').onclick=function(){grade(false);};
+$('rv-say').onclick=function(){var d=dueList(load());if(d[0])speak(d[0].w);};
+$('mw-card').onclick=function(){cflip=!cflip;renderBook();};
+$('mw-card').onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();cflip=!cflip;renderBook();}};
+$('mw-next').onclick=function(){ci++;cflip=false;renderBook();};
+$('mw-prev').onclick=function(){ci--;cflip=false;renderBook();};
+$('mw-say').onclick=function(){var a=load();if(a[ci])speak(a[ci].w);};
+if(!canSpeak){$('mw-say').hidden=true;$('rv-say').hidden=true;}
+$('mw-shuffle').onclick=function(){var a=load();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var tmp=a[i];a[i]=a[j];a[j]=tmp;}save(a);ci=0;cflip=false;renderBook();};
+refreshStars();showTab(dueList(load()).length?'review':'cards');
+
+/* quizzes */
+document.querySelectorAll('.quiz').forEach(function(q){
+ var right=0,done=0,total=q.querySelectorAll('li').length,score=q.parentNode.querySelector('.qscore');
+ q.querySelectorAll('li').forEach(function(li){li.querySelectorAll('.opt').forEach(function(o){o.onclick=function(){
+  if(li.getAttribute('data-done'))return;li.setAttribute('data-done','1');done++;
+  if(o.hasAttribute('data-ok')){o.classList.add('ok');right++;}else{o.classList.add('no');var c=li.querySelector('[data-ok]');if(c)c.classList.add('ok');}
+  score.hidden=false;score.textContent='答對 '+right+' / '+done+(done===total?(right===total?'　全對，太棒了！':'　再看一次生詞就記住了'):'');
+ };});});
+});
+
+/* archive word search */
+var idx=[];try{idx=JSON.parse($('word-index').textContent)||[];}catch(e){idx=[];}
+var base=$('arc-search').getAttribute('data-base')||'';
+$('arc-search').setAttribute('data-ready','1');
+$('arc-search').oninput=function(){
+ var q=this.value.trim().toLowerCase(),ul=$('arc-results');ul.innerHTML='';if(!q)return;
+ var hits=idx.filter(function(x){return x.w.toLowerCase().indexOf(q)>=0||x.zh.indexOf(q)>=0;}).slice(0,40);
+ if(!hits.length){var li=document.createElement('li');li.className='muted';li.textContent='找不到這個生詞。';ul.appendChild(li);return;}
+ hits.forEach(function(x){var li=document.createElement('li');var b=document.createElement('b');b.textContent=x.w;li.appendChild(b);li.appendChild(document.createTextNode(' ('+x.lv+')　'+x.zh+'　'));
+  x.d.forEach(function(d,k){var a=document.createElement('a');a.href=(window.DEC_LINKS&&DEC_LINKS[d]?DEC_LINKS[d]:d)+'?lv='+x.lv;a.textContent=md(d);if(k)li.appendChild(document.createTextNode('、'));li.appendChild(a);});ul.appendChild(li);});
+};
+})();
+</script>
+<script>window.DEC_LINKS={{DAY_LINKS}};</script>
+</body>
+</html>
