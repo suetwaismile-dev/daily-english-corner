@@ -1372,5 +1372,183 @@
    }
   ]
  },
- "movie_note": "新片日期是美國上映日（Slashfilm 12 月上映表）。新片台詞都來自官方預告片；經典老片的台詞來自美國電影學會（AFI）的百大台詞名單。"
+ "movie_note": "新片日期是美國上映日（Slashfilm 12 月上映表）。新片台詞都來自官方預告片；經典老片的台詞來自美國電影學會（AFI）的百大台詞名單。",
+ "pattern": {
+  "A2": {
+   "sentence": "UN soldiers have kept the peace between Israel and Lebanon since 1978.",
+   "name": "have / has + 過去分詞 + since …",
+   "name_zh": "現在完成式：從過去某個時間一直到現在",
+   "parts": [
+    {
+     "t": "UN soldiers",
+     "r": "主語"
+    },
+    {
+     "t": "have kept",
+     "r": "動詞・現在完成式",
+     "n": "have + 過去分詞（keep → kept），表示從以前一直做到現在。"
+    },
+    {
+     "t": "the peace",
+     "r": "受詞",
+     "n": "keep the peace 是固定說法：維持和平。"
+    },
+    {
+     "t": "between Israel and Lebanon",
+     "r": "地點",
+     "n": "between A and B：在 A 和 B 之間。"
+    },
+    {
+     "t": "since 1978.",
+     "r": "時間",
+     "n": "since + 開始的時間點：從那時到現在。"
+    }
+   ],
+   "explain": "維和部隊從 1978 年開始做這件事，到現在還在做，所以用 have kept（現在完成式），不用過去式 kept。since 後面接「開始的那一天或那一年」。",
+   "examples": [
+    {
+     "en": "I have lived in this dorm since September.",
+     "zh": "我從九月起就住在這間宿舍。"
+    },
+    {
+     "en": "She has studied English since 2020.",
+     "zh": "她從 2020 年開始學英文，到現在還在學。"
+    }
+   ],
+   "tip": "since 接時間點（since 1978、since Monday），for 接一段時間（for three years）。"
+  },
+  "B1": {
+   "sentence": "Researchers used over 23,000 photos that volunteers posted on the iNaturalist platform.",
+   "name": "名詞 + that + 主語 + 動詞",
+   "name_zh": "關係子句：用一整句話說明是「哪一個」",
+   "parts": [
+    {
+     "t": "Researchers",
+     "r": "主語"
+    },
+    {
+     "t": "used",
+     "r": "動詞"
+    },
+    {
+     "t": "over 23,000 photos",
+     "r": "受詞",
+     "n": "over 在數字前面是「超過」的意思。"
+    },
+    {
+     "t": "that volunteers posted on the iNaturalist platform.",
+     "r": "關係子句・修飾 photos",
+     "n": "說明是哪些照片：志工發到平台上的那些。"
+    }
+   ],
+   "explain": "that volunteers posted … 整段都在說明前面的 photos。that 代替 photos，同時是 posted 的受詞，所以這個 that 可以省略：photos volunteers posted 也對。",
+   "examples": [
+    {
+     "en": "This is the book that my teacher recommended.",
+     "zh": "這是老師推薦的那本書。"
+    },
+    {
+     "en": "The song we heard yesterday is still in my head.",
+     "zh": "我們昨天聽到的那首歌還在我腦中轉。（省略了 that）"
+    }
+   ],
+   "tip": "that 後面已經有主語時（that volunteers posted）可以省略 that；如果 that 自己就是主語（photos that show spiders），就不能省略。"
+  },
+  "B2": {
+   "sentence": "The Bank of Japan raised its key interest rate by a quarter point to 1.5%, the highest level since 1995.",
+   "name": "raise / rise + by（幅度）+ to（結果）",
+   "name_zh": "說數字變化：變了多少、變成多少",
+   "parts": [
+    {
+     "t": "The Bank of Japan",
+     "r": "主語"
+    },
+    {
+     "t": "raised",
+     "r": "動詞",
+     "n": "raise 是「把某物調高」，後面要接受詞；自己上升用 rise。"
+    },
+    {
+     "t": "its key interest rate",
+     "r": "受詞"
+    },
+    {
+     "t": "by a quarter point",
+     "r": "by：變動的幅度",
+     "n": "a quarter point = 0.25 個百分點。"
+    },
+    {
+     "t": "to 1.5%,",
+     "r": "to：變動後的數值"
+    },
+    {
+     "t": "the highest level since 1995.",
+     "r": "同位語・補充說明 1.5%",
+     "n": "用逗號接在數字後面，告訴你這個數字有多特別。"
+    }
+   ],
+   "explain": "描述數字變化時，by 後面接「變了多少」，to 後面接「最後變成多少」，兩個可以一起用。句尾的 the highest level since 1995 是同位語，不需要再寫 which is。",
+   "examples": [
+    {
+     "en": "Sales rose by 20% to three million dollars.",
+     "zh": "銷售額增加了 20%，達到三百萬美元。"
+    },
+    {
+     "en": "The shop cut the price by five dollars to forty-five dollars.",
+     "zh": "店家降價 5 美元，變成 45 美元。"
+    }
+   ],
+   "tip": "rose 20% 和 rose by 20% 意思一樣，但 rose to 20% 是「升到 20%」，意思完全不同。"
+  },
+  "C1": {
+   "sentence": "Although UNIFIL's mandate expires on December 31, the Security Council has allowed its peacekeepers, a buffer between Israel and Lebanon since 1978, to retain limited roles during the 2027 drawdown, including demining and liaison with the Lebanese and Israeli militaries.",
+   "name": "Although …, S + allow + sb + to V",
+   "name_zh": "讓步子句加插入語的長句：先找主幹",
+   "parts": [
+    {
+     "t": "Although UNIFIL's mandate expires on December 31,",
+     "r": "讓步子句・雖然…",
+     "n": "Although 開頭的子句說出「照理會怎樣」的背景。"
+    },
+    {
+     "t": "the Security Council",
+     "r": "主語"
+    },
+    {
+     "t": "has allowed",
+     "r": "動詞・現在完成式"
+    },
+    {
+     "t": "its peacekeepers,",
+     "r": "受詞"
+    },
+    {
+     "t": "a buffer between Israel and Lebanon since 1978,",
+     "r": "插入的同位語",
+     "n": "兩個逗號之間的部分在說明 peacekeepers，拿掉句子照樣成立。"
+    },
+    {
+     "t": "to retain limited roles during the 2027 drawdown,",
+     "r": "不定詞・allow sb to V",
+     "n": "allow 的用法是 allow + 人 + to + 動詞原形。"
+    },
+    {
+     "t": "including demining and liaison with the Lebanese and Israeli militaries.",
+     "r": "including 片語・舉例"
+    }
+   ],
+   "explain": "這句的主幹其實很短：the Security Council has allowed its peacekeepers to retain limited roles。前面的 Although 子句是讓步（雖然任務到期），中間用兩個逗號插入同位語，句尾用 including 舉例。讀長句時先找主語和動詞，再把插進來的部分一層層加回去。",
+   "examples": [
+    {
+     "en": "Although the deadline has passed, the editor has allowed us to submit a revised draft.",
+     "zh": "雖然截止日已過，編輯還是讓我們交修改稿。"
+    },
+    {
+     "en": "The museum allows its visitors, mostly students and families, to enter for free on Sundays.",
+     "zh": "博物館讓訪客（多半是學生和家庭）週日免費入場。"
+    }
+   ],
+   "tip": "Although 和 but 不能同時用：寫 Although it rained, we went out，不寫 Although it rained, but we went out。"
+  }
+ }
 }

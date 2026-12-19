@@ -261,6 +261,93 @@ def check_day(path, day, errors, warnings):
                 errors.append(f"{name}: quiz {lv} question {q.get('q', '')!r} has bad opts/ok")
             if "**" not in q.get("q", ""):
                 errors.append(f"{name}: quiz {lv} question should bold the tested word with **…**")
+    check_pattern(name, day, errors, warnings)
+
+
+# ---------- sentences: daily pattern and dictation ----------
+
+SENT_SPLIT = re.compile(r'(?<=[.!?])\s+(?=[A-Z"“‘\'])')
+DICT_RANGE = {"A2": (5, 14), "B1": (6, 18), "B2": (8, 24), "C1": (8, 30)}
+
+
+def sentences(text):
+    return [x.strip() for x in SENT_SPLIT.split(text.replace("**", "")) if x.strip()]
+
+
+def dict_tokens(text):
+    """Same tokenising as the page's checker: case, punctuation and number commas don't count."""
+    t = text.lower().replace("’", "'").replace("‘", "'")
+    t = re.sub(r"(\d),(?=\d{3}\b)", r"\1", t)
+    return re.findall(r"[a-z0-9]+(?:['.][a-z0-9]+)*", t)
+
+
+def pattern_story(day, lv):
+    s = day.get("pattern", {}).get(lv, {}).get("sentence", "")
+    for n in day.get("news", []):
+        b = n.get("levels", {}).get(lv)
+        if b and s and s in sentences(b.get("en", "")):
+            return n
+    return None
+
+
+def dictation_items(day, lv):
+    """Up to 3 sentences from this level's news, one per story first, shorter and number-free ones preferred."""
+    skip = day.get("pattern", {}).get(lv, {}).get("sentence")
+    lo, hi = DICT_RANGE[lv]
+    ranked = []
+    si = 0
+    for n in day["news"]:
+        b = n["levels"].get(lv)
+        if not b:
+            continue
+        c = [x for x in sentences(b["en"]) if x != skip and lo <= len(dict_tokens(x)) <= hi]
+        c.sort(key=lambda x: bool(re.search(r"\d", x)))
+        for r, x in enumerate(c):
+            ranked.append((bool(re.search(r"\d", x)), r, si, x))
+        si += 1
+    ranked.sort(key=lambda t: t[:3])
+    picks = [t[3] for t in ranked[:3]]
+    order = {t[3]: (t[2], t[1]) for t in ranked}
+    return sorted(picks, key=lambda x: order[x])
+
+
+def check_pattern(name, day, errors, warnings):
+    pats = day.get("pattern", {})
+    for lv in LEVELS:
+        p = pats.get(lv)
+        where = f"{name} pattern {lv}"
+        if not p:
+            errors.append(f"{where}: missing (one sentence per level; see README, Daily sentence pattern)")
+            continue
+        for key in ("sentence", "name", "explain"):
+            if not p.get(key):
+                errors.append(f"{where}: '{key}' is missing")
+        sent = p.get("sentence", "")
+        if sent and not pattern_story(day, lv):
+            errors.append(f"{where}: 'sentence' must be one whole sentence copied exactly from a {lv} news text (without the ** marks)")
+        parts = p.get("parts", [])
+        if len(parts) < 2:
+            errors.append(f"{where}: 'parts' needs at least 2 chunks")
+        for pt in parts:
+            if not pt.get("t") or not pt.get("r"):
+                errors.append(f"{where}: every part needs 't' (the words) and 'r' (its role)")
+        if parts and " ".join(pt.get("t", "") for pt in parts) != sent:
+            errors.append(f"{where}: the parts' 't' joined with single spaces must equal 'sentence' exactly")
+        ex = p.get("examples", [])
+        if len(ex) < 2:
+            errors.append(f"{where}: needs at least 2 'examples'")
+        for e in ex:
+            if not e.get("en") or not e.get("zh"):
+                errors.append(f"{where}: every example needs 'en' and 'zh'")
+    for lv in LEVELS:
+        try:
+            k = len(dictation_items(day, lv))
+        except (KeyError, TypeError):
+            continue
+        if k == 0:
+            errors.append(f"{name}: no {lv} news sentence fits dictation ({DICT_RANGE[lv][0]}–{DICT_RANGE[lv][1]} words)")
+        elif k < 3:
+            warnings.append(f"{name}: only {k} dictation sentence(s) at {lv}")
 
 
 # ---------- rendering ----------
@@ -288,14 +375,18 @@ def highlight(line, words):
     return out
 
 
+PER_LEVEL = ("news", "pattern", "movies", "dictation", "quiz")
+
+
 def toc(lv, here):
-    items = [("news", "📰 新聞"), ("movies", "🎬 電影"), ("quiz", "🧠 測驗"), ("mywords", "⭐ 生詞本"), ("archive", "📅 往日內容"), ("install", "📲 主畫面")]
+    items = [("news", "📰 新聞"), ("pattern", "✍️ 句型"), ("movies", "🎬 電影"), ("dictation", "🎧 聽寫"), ("quiz", "🧠 測驗"),
+             ("mywords", "⭐ 生詞本"), ("archive", "📅 往日內容"), ("install", "📲 主畫面")]
     parts = ['<nav class="toc" aria-label="本頁目錄"><span>跳到：</span>']
     for key, label in items:
-        if lv is None and key in ("news", "movies", "quiz"):
+        if lv is None and key in PER_LEVEL:
             target = f"#{key}"  # rewritten by script below to the chosen level
         else:
-            target = f"#{key}-{lv}" if key in ("news", "movies", "quiz") else f"#{key}"
+            target = f"#{key}-{lv}" if key in PER_LEVEL else f"#{key}"
         if key == here:
             parts.append(f"<b>{label}</b>")
         else:
@@ -346,6 +437,44 @@ def movie_group(page_date, mv):
     return "soon" if datetime.date.fromisoformat(mv["release"]) > page_date else "now"
 
 
+def render_pattern(day, lv):
+    p = day["pattern"][lv]
+    story = pattern_story(day, lv)
+    title = story["levels"][lv]["title"]
+    chunks = "".join(f'<span class="pt"><span class="pt-t">{esc(pt["t"])}</span><span class="pt-r">{esc(pt["r"])}</span></span>'
+                     for pt in p["parts"])
+    notes = "".join(f'<li><b>{esc(pt["t"].rstrip(",.;:"))}</b>　{esc(pt["n"])}</li>' for pt in p["parts"] if pt.get("n"))
+    exs = "".join(f'<li><p class="en">{esc(e["en"])} <button class="mini" type="button" data-say="{esc(e["en"])}" aria-label="唸出例句">🔊</button></p>'
+                  f'<p class="zh">{esc(e["zh"])}</p></li>' for e in p["examples"])
+    name_zh = f'<span class="pt-nz">{esc(p["name_zh"])}</span>' if p.get("name_zh") else ""
+    tip = f'<p class="pt-tip">💡 {esc(p["tip"])}</p>' if p.get("tip") else ""
+    notes_html = f'<ul class="pt-notes">{notes}</ul>' if notes else ""
+    return (f'<section class="wrap" id="pattern-{lv}"><div class="sec-title"><h2>✍️ 每日句型</h2><span>從今天 {lv} 程度的新聞挑一句，拆開來看</span></div>'
+            f'<article class="card pattern-card"><p class="pt-name"><span class="tag">句型</span><b>{esc(p["name"])}</b>{name_zh}</p>'
+            f'<div class="pt-sent">{chunks}<button class="mini" type="button" data-say="{esc(p["sentence"])}" aria-label="唸出這句">🔊</button></div>'
+            f'{notes_html}<p class="pt-explain">{esc(p["explain"])}</p>'
+            f'<h4 class="pt-h">換個情境用用看</h4><ul class="pt-ex">{exs}</ul>{tip}'
+            f'<p class="src">出自今天的新聞〈{esc(title)}〉。例句是我另外寫的。</p></article>'
+            + toc(lv, "pattern") + "</section>")
+
+
+def render_dictation(day, lv):
+    items = []
+    for k, sent in enumerate(dictation_items(day, lv), 1):
+        n = len(dict_tokens(sent))
+        items.append(
+            f'<li class="dict" data-s="{esc(sent)}"><div class="drow"><span class="dno">第 {k} 句・{n} 個詞</span>'
+            f'<button class="btn dplay" type="button">▶ 播放</button><button class="btn dslow" type="button">🐢 慢速</button></div>'
+            f'<textarea class="dinput" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" '
+            f'placeholder="聽完把句子打在這裡" aria-label="第 {k} 句聽寫"></textarea>'
+            f'<div class="drow"><button class="btn main dcheck" type="button">檢查</button><button class="btn dshow" type="button">看答案</button></div>'
+            f'<div class="dout" hidden></div></li>')
+    return (f'<section class="wrap" id="dictation-{lv}"><div class="sec-title"><h2>🎧 聽寫練習</h2><span>{lv} 程度・聽一句，打出來</span></div>'
+            f'<div class="card"><p class="dhelp">按 ▶ 聽句子（可以重聽，🐢 是慢速），把聽到的英文打出來，再按「檢查」。大小寫和標點不算錯。句子都來自今天 {lv} 程度的新聞，先別偷看上面喔。</p>'
+            f'<ol class="dlist">{"".join(items)}</ol></div>'
+            + toc(lv, "dictation") + "</section>")
+
+
 def render_level(day, lv, page_date):
     news_date = day.get("news_label", "")
     out = [f'<div class="lv" data-lv="{lv}">']
@@ -353,6 +482,7 @@ def render_level(day, lv, page_date):
     out += [render_news(n, lv) for n in day["news"] if lv in n["levels"]]
     out.append(f'<p class="src">這些新聞是按 {lv} 程度挑的，都是我照原報導、用 {lv} 程度的英文重寫的，點「原文出處」可以看原報導。</p>')
     out.append(toc(lv, "news") + "</section>")
+    out.append(render_pattern(day, lv))
     films = [m for m in day["movies"] if m.get("words", {}).get(lv)]
     out.append(f'<section class="wrap" id="movies-{lv}"><div class="sec-title"><h2>🎬 電影台詞</h2><span>原台詞・標出 {lv} 程度的生詞</span></div>')
     if not films:
@@ -366,6 +496,7 @@ def render_level(day, lv, page_date):
     if day.get("movie_note"):
         out.append(f'<p class="src">{esc(day["movie_note"])}</p>')
     out.append(toc(lv, "movies") + "</section>")
+    out.append(render_dictation(day, lv))
     qs = day["quiz"][lv]
     items = []
     for q in qs:
