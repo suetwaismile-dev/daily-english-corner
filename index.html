@@ -18,7 +18,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"P
 <p style="margin:0;color:var(--accent);font-weight:700;letter-spacing:.08em;font-size:.85rem;">DAILY ENGLISH CORNER</p>
 <h1 style="margin:4px 0 6px;font-size:2rem;line-height:1.2;">每日英文角</h1>
 <p style="margin:0;color:var(--muted);">2026 年 12 月 19 日（星期六）・今天 4 則國際新聞、5 部電影、25 個生詞</p>
-<p style="margin:12px 0 0;padding:10px 14px;border-radius:12px;background:var(--chip);font-size:.92rem;">玩法：先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」對照。新聞摘要是我用簡單英文改寫的；電影句子是預告片裡的原台詞。</p>
+<p style="margin:12px 0 0;padding:10px 14px;border-radius:12px;background:var(--chip);font-size:.92rem;">玩法：先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」對照。按 🔊 聽發音，按 ☆ 把生詞收進最下面的「我的生詞本」用字卡複習。新聞摘要是我用簡單英文改寫的；電影句子是預告片裡的原台詞。</p>
 </div>
 </header>
 
@@ -195,18 +195,117 @@ summary{cursor:pointer;font-weight:700;color:var(--accent2);font-size:.92rem;}
 </section>
 
 <style>
-.quiz li{margin-bottom:8px;}
+.quiz li{margin-bottom:14px;}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+.opt{font:inherit;font-size:.9rem;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;}
+.opt.ok{background:#d8f0dc;border-color:#3f9a52;color:#1f5a2c;}
+.opt.no{background:#f8dcd6;border-color:#c9503a;color:#7a2617;}
+.mini{font:inherit;font-size:.8rem;line-height:1;padding:4px 7px;margin-left:6px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;vertical-align:middle;}
+.mini.on{background:#ffe7a3;border-color:#e0b43c;}
+.flash{min-height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:14px;background:var(--chip2);cursor:pointer;padding:16px;user-select:none;}
+.flash .fw{font-size:1.6rem;font-weight:700;}
+.flash .fm{color:var(--muted);margin-top:6px;}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px;}
+.btn{font:inherit;font-size:.9rem;padding:7px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff;}
+#quiz-score{font-weight:700;color:var(--accent2);margin:6px 0 0;}
 </style>
-<section class="wrap" style="padding-bottom:36px;">
-<div class="sec-title"><h2>🧠 三題小測驗</h2><span>選出最接近的意思</span></div>
+<section class="wrap">
+<div class="sec-title"><h2>🧠 三題小測驗</h2><span>點選最接近的意思</span></div>
 <div class="card">
 <ol class="quiz" style="margin:0;padding-left:20px;">
-<li>The disease spread fast, but doctors managed to <b>contain</b> it. 　(a) 包含 (b) 控制 (c) 治癒</li>
-<li>Skipping class has <b>consequences</b>. 　(a) 後果 (b) 好處 (c) 理由</li>
-<li>The two parties voted <b>in unison</b>. 　(a) 輪流 (b) 秘密地 (c) 一致地</li>
+<li>The disease spread fast, but doctors managed to <b>contain</b> it.<div class="opts"><button class="opt">包含</button><button class="opt" data-ok="1">控制</button><button class="opt">治癒</button></div></li>
+<li>Skipping class has <b>consequences</b>.<div class="opts"><button class="opt" data-ok="1">後果</button><button class="opt">好處</button><button class="opt">理由</button></div></li>
+<li>The two parties voted <b>in unison</b>.<div class="opts"><button class="opt">輪流</button><button class="opt">秘密地</button><button class="opt" data-ok="1">一致地</button></div></li>
 </ol>
-<details style="margin-top:10px;"><summary>看答案</summary><p style="margin:8px 0 0;">1 (b)・2 (a)・3 (c)</p></details>
+<p id="quiz-score" hidden></p>
+<details style="margin-top:10px;"><summary>看答案</summary><p style="margin:8px 0 0;">1 控制・2 後果・3 一致地</p></details>
 </div>
 </section>
+
+<section class="wrap" id="mywords">
+<div class="sec-title"><h2>⭐ 我的生詞本</h2><span>按生詞旁的 ☆ 收藏，在這裡用字卡複習</span></div>
+<div class="card">
+<p id="mw-empty" style="margin:0;color:var(--muted);">還沒有收藏的生詞。點新聞或電影生詞旁邊的 ☆，就會存到這裡（只存在你這台裝置的瀏覽器裡）。</p>
+<div id="mw-box" hidden>
+<p style="margin:0 0 8px;color:var(--muted);font-size:.9rem;">共 <b id="mw-count">0</b> 個・點字卡翻面</p>
+<div class="flash" id="mw-card" role="button" tabindex="0"><div class="fw" id="mw-word"></div><div class="fm" id="mw-mean" hidden></div></div>
+<div class="row"><button class="btn" id="mw-prev">← 上一張</button><button class="btn" id="mw-say">🔊 發音</button><button class="btn main" id="mw-next">下一張 →</button></div>
+<div class="row"><button class="btn" id="mw-shuffle">🔀 打亂順序</button><button class="btn" id="mw-del">移除這張</button></div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-bottom:36px;" id="archive">
+<div class="sec-title"><h2>📅 往日內容</h2><span>每天的舊新聞和電影會留在這裡</span></div>
+<div class="card">
+<ul id="archive-list" style="margin:0;padding-left:20px;">
+<!-- ARCHIVE-LIST: newest first, one <li><a href="archive/YYYY-MM-DD.html">YYYY 年 M 月 D 日</a></li> per day -->
+</ul>
+<p id="archive-empty" style="margin:0;color:var(--muted);">今天是第一天，明天起舊的內容會一天一天累積在這裡。</p>
+</div>
+</section>
+
+<script>
+(function(){
+var KEY='dec-mywords-v1', store=null;
+try{store=window.localStorage;store.getItem(KEY);}catch(e){store=null;}
+var mem=[];
+function load(){if(!store)return mem;try{return JSON.parse(store.getItem(KEY)||'[]');}catch(e){return [];}}
+function save(a){if(!store){mem=a;return;}try{store.setItem(KEY,JSON.stringify(a));}catch(e){mem=a;}}
+var canSpeak='speechSynthesis' in window;
+function speak(t){if(!canSpeak)return;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=0.9;speechSynthesis.speak(u);}
+function clean(t){return t.replace(/^[^A-Za-z]+/,'').trim();}
+function has(w){return load().some(function(x){return x.w===w;});}
+function toggle(w,m){var a=load(),i=-1;a.forEach(function(x,j){if(x.w===w)i=j;});if(i>=0)a.splice(i,1);else a.push({w:w,m:m});save(a);refreshStars();render();}
+var stars=[];
+function refreshStars(){stars.forEach(function(s){var on=has(s.w);s.b.textContent=on?'★':'☆';s.b.classList.toggle('on',on);s.b.setAttribute('aria-label',(on?'取消收藏 ':'收藏 ')+s.w);});}
+function addBtns(after,w,m){
+ if(canSpeak){var sb=document.createElement('button');sb.className='mini';sb.type='button';sb.textContent='🔊';sb.setAttribute('aria-label','唸出 '+w);sb.onclick=function(e){e.preventDefault();speak(w);};after.after(sb);after=sb;}
+ var st=document.createElement('button');st.className='mini';st.type='button';st.onclick=function(e){e.preventDefault();toggle(w,m);};after.after(st);stars.push({w:w,b:st});
+}
+document.querySelectorAll('.words li').forEach(function(li){
+ var ws=li.querySelector('.w');if(!ws)return;var w=clean(ws.textContent);
+ var m=li.textContent.replace(ws.textContent,'').replace(/\s+/g,' ').trim();
+ var tail=li.querySelector('.p')||ws;addBtns(tail,w,m);
+});
+document.querySelectorAll('.pair b').forEach(function(b){
+ var w=clean(b.textContent);var n=b.nextSibling,m='';
+ if(n&&n.nodeType===3)m=n.textContent.split('・')[0].trim();
+ addBtns(b,w,m);
+});
+if(canSpeak)document.querySelectorAll('.line .en').forEach(function(p){
+ var sb=document.createElement('button');sb.className='mini';sb.type='button';sb.textContent='🔊';sb.setAttribute('aria-label','唸出這句台詞');
+ var t=p.textContent.replace(/[“”‘’]/g,function(c){return (c==='‘'||c==='’')?"'":'';});
+ sb.onclick=function(){speak(t);};p.appendChild(sb);
+});
+refreshStars();
+var idx=0,flip=false;
+var $=function(id){return document.getElementById(id);};
+function render(){
+ var a=load();$('mw-empty').hidden=a.length>0;$('mw-box').hidden=a.length===0;$('mw-count').textContent=a.length;
+ if(!a.length)return;if(idx>=a.length)idx=0;if(idx<0)idx=a.length-1;
+ $('mw-word').textContent=a[idx].w;$('mw-mean').textContent=a[idx].m;$('mw-mean').hidden=!flip;
+}
+$('mw-card').onclick=function(){flip=!flip;render();};
+$('mw-card').onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();flip=!flip;render();}};
+$('mw-next').onclick=function(){idx++;flip=false;render();};
+$('mw-prev').onclick=function(){idx--;flip=false;render();};
+$('mw-say').onclick=function(){var a=load();if(a[idx])speak(a[idx].w);};
+if(!canSpeak)$('mw-say').hidden=true;
+$('mw-shuffle').onclick=function(){var a=load();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}save(a);idx=0;flip=false;render();};
+$('mw-del').onclick=function(){var a=load();if(!a[idx])return;a.splice(idx,1);save(a);flip=false;refreshStars();render();};
+render();
+var right=0,done=0;
+document.querySelectorAll('.quiz li').forEach(function(li){
+ li.querySelectorAll('.opt').forEach(function(o){o.onclick=function(){
+  if(li.dataset.done)return;li.dataset.done='1';done++;
+  if(o.dataset.ok){o.classList.add('ok');right++;}else{o.classList.add('no');var c=li.querySelector('[data-ok]');if(c)c.classList.add('ok');}
+  var s=$('quiz-score');s.hidden=false;s.textContent='答對 '+right+' / '+done+(done===3?(right===3?'　全對，太棒了！':'　再看一次生詞就記住了'):'');
+ };});
+});
+var al=$('archive-list');if(al&&al.querySelector('li'))$('archive-empty').hidden=true;
+})();
+</script>
 </body>
 </html>
