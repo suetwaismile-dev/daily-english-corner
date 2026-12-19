@@ -120,6 +120,88 @@ summary{cursor:pointer;font-weight:700;color:var(--accent2);font-size:.92rem;}
 .wpop .row{justify-content:flex-start;margin-top:0;}
 .install ol{margin:6px 0 0;padding-left:20px;font-size:.92rem;}
 footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);font-size:.8rem;}
+
+/* ===== Smile Words design: navy, gold and ivory, matching the SW icon ===== */
+:root{--gold:#c9952a;--gold-soft:rgba(224,180,60,.38);--navy:#1f2747;--navy2:#2c3768;--ivory:#fbf7f0;
+ --bg:#f5f1e8;--card:#ffffff;--ink:#1b2240;--muted:#626a80;--accent:#a8781a;--accent2:#1f2747;--line:#e6dfcf;--chip:#f4eddc;--chip2:#eef0f6;--star:#f6e3ac;--bar:rgba(24,31,60,.97);--shadow:0 1px 2px rgba(31,39,71,.06),0 8px 24px rgba(31,39,71,.07);color-scheme:light;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--gold:#e6c062;--gold-soft:rgba(230,192,98,.30);--bg:#10152a;--card:#19203d;--ink:#f2eee4;--muted:#a9b0c7;--accent:#e6c062;--accent2:#b9c4ee;--line:#2a3359;--chip:#232b51;--chip2:#202849;--star:#4d4119;--bar:rgba(12,16,33,.97);--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);--ok-bg:#1f3a26;--ok-bd:#5fbf74;--ok-ink:#bfe8c8;--no-bg:#3d211b;--no-bd:#e07a62;--no-ink:#f3c3b8;color-scheme:dark;}}
+:root[data-theme="dark"]{--gold:#e6c062;--gold-soft:rgba(230,192,98,.30);--bg:#10152a;--card:#19203d;--ink:#f2eee4;--muted:#a9b0c7;--accent:#e6c062;--accent2:#b9c4ee;--line:#2a3359;--chip:#232b51;--chip2:#202849;--star:#4d4119;--bar:rgba(12,16,33,.97);--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);--ok-bg:#1f3a26;--ok-bd:#5fbf74;--ok-ink:#bfe8c8;--no-bg:#3d211b;--no-bd:#e07a62;--no-ink:#f3c3b8;color-scheme:dark;}
+:root[data-theme="light"]{color-scheme:light;}
+body{background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;}
+.serif,h1,.sec-title h2,.card h3,.flash .fw,.wpop .ww{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif TC","Songti TC",serif;}
+/* top bar */
+.topbar{background:var(--bar);border-bottom:1px solid rgba(224,180,60,.35);}
+.brand{color:#e8c46a;font-family:Georgia,serif;font-style:italic;font-size:1.05rem;letter-spacing:.01em;}
+.lvhint{color:#b9bfd6;}
+.lvpick{border-color:rgba(224,180,60,.45);border-radius:999px;background:rgba(255,255,255,.04);}
+.lvpick button{background:transparent;color:#d9dcea;padding:5px 11px;}
+.lvpick button+button{border-left:1px solid rgba(224,180,60,.25);}
+.lvpick button.on{background:#e0b43c;color:#1f2747;}
+.tbtn{background:rgba(255,255,255,.06);border-color:rgba(224,180,60,.45);color:#f2eee4;border-radius:999px;}
+.tbtn.due{background:#e0b43c;color:#1f2747;border-color:#e0b43c;}
+/* hero */
+.hero{background:radial-gradient(circle at 88% 18%,rgba(224,180,60,.20) 0,rgba(224,180,60,0) 34%),linear-gradient(160deg,#1f2747 0%,#2c3768 100%);color:#f2eee4;border-bottom:3px solid #e0b43c;}
+.hero .in{padding:30px 16px 26px;}
+.hero-row{display:flex;align-items:center;gap:18px;}
+.badge{width:76px;height:76px;flex:none;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.25);}
+.kicker{color:#e8c46a;letter-spacing:.16em;text-transform:uppercase;font-size:.74rem;}
+.hero h1{margin:2px 0 4px;font-size:2.4rem;font-style:italic;font-weight:700;color:#fbf7f0;letter-spacing:.01em;}
+.hero .sub{color:#d6d9e6;margin:0;}
+.hero .count{margin:6px 0 0;display:inline-block;font-size:.82rem;font-weight:700;color:#1f2747;background:#e8c46a;border-radius:999px;padding:2px 12px;}
+.intro{padding-top:14px;}
+.howto{margin:0;padding:0 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--shadow);font-size:.92rem;}
+.howto summary{padding:12px 0;color:var(--ink);}
+.howto p{margin:0 0 12px;}
+.duebar,.oldday{margin:0 0 12px;border-radius:14px;}
+.oldday{background:var(--chip);}
+/* sections */
+.sec-title{margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);position:relative;}
+.sec-title:after{content:"";position:absolute;left:0;bottom:-1px;width:56px;height:3px;border-radius:3px;background:var(--gold);}
+.sec-title h2{font-size:1.5rem;font-weight:700;color:var(--ink);}
+.subhead{font-family:Georgia,"Noto Serif TC",serif;font-style:italic;color:var(--accent);}
+/* cards */
+.card{border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);padding:18px;}
+.news-card{border-top:3px solid var(--gold);}
+.card h3{font-size:1.22rem;color:var(--ink);}
+.tag{background:transparent;border:1px solid var(--line);color:var(--accent2);font-weight:700;}
+.tag.soon{background:var(--gold);border-color:var(--gold);color:#1f2747;}
+.readall{border-color:var(--gold);color:var(--accent);background:transparent;}
+.readall.on{background:var(--gold);color:#1f2747;}
+.en{font-size:1.02rem;line-height:1.75;}
+.en b,.line .en b{color:var(--ink);font-weight:700;background:linear-gradient(transparent 60%,var(--gold-soft) 60%);padding:0 1px;}
+.zh{color:var(--muted);}
+summary{color:var(--accent2);}
+.wd{background:var(--chip2);border:1px solid var(--line);border-radius:12px;}
+.lvb{border-color:var(--gold);color:var(--accent);}
+.srclink{color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--gold);}
+.art{border-radius:14px;}
+.poster{border-radius:14px;box-shadow:0 4px 12px rgba(31,39,71,.18);}
+.line{background:var(--chip);border-left:3px solid var(--gold);border-radius:0 12px 12px 0;}
+.line .en{font-family:Georgia,"Iowan Old Style","Noto Serif TC",serif;font-style:italic;}
+.meta{color:var(--muted);}
+/* controls */
+.opt{border-radius:999px;}
+.btn{border-radius:12px;}
+.btn.main{background:var(--navy);border-color:var(--navy);color:#fbf7f0;}
+:root[data-theme="dark"] .btn.main{background:#e0b43c;border-color:#e0b43c;color:#1f2747;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.main{background:#e0b43c;border-color:#e0b43c;color:#1f2747;}}
+.tabs button.on{background:var(--navy);border-color:var(--navy);color:#fbf7f0;}
+:root[data-theme="dark"] .tabs button.on{background:#e0b43c;border-color:#e0b43c;color:#1f2747;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tabs button.on{background:#e0b43c;border-color:#e0b43c;color:#1f2747;}}
+.mini{border-radius:999px;}
+.mini.on{background:var(--star);border-color:var(--gold);}
+.flash{background:linear-gradient(160deg,#1f2747,#2c3768);color:#fbf7f0;border:1px solid rgba(224,180,60,.5);}
+.flash .fi,.flash .hint{color:#cdd2e4;}
+.flash .fw{font-style:italic;}
+.qscore{color:var(--accent);}
+.toc a{border-radius:999px;background:transparent;}
+.toc b{background:var(--gold);color:#1f2747;}
+.daylist b{background:var(--navy);border-color:var(--navy);color:#fbf7f0;}
+.search{background:var(--card);border-radius:12px;}
+.wpop{border-top:3px solid var(--gold);border-radius:18px;}
+.toast{background:var(--navy);color:#fbf7f0;border:1px solid rgba(224,180,60,.5);}
+footer{border-top:1px solid var(--line);padding-top:16px;margin-top:20px;}
+@media (max-width:520px){.hero h1{font-size:2rem;}.badge{width:60px;height:60px;border-radius:16px;}.hero-row{gap:14px;}.card{padding:15px;}.lvpick button{padding:5px 8px;}}
 </style>
 </head>
 <body>
@@ -131,14 +213,17 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);fo
 <button class="tbtn" id="theme-btn" type="button" aria-label="切換深色模式">🌗</button>
 </div></div>
 
-<header id="top"><div class="in">
-<p class="kicker">SW · DAILY ENGLISH</p>
-<h1>Smile Words</h1>
-<p class="sub">{{DATE_LABEL}}・<span id="count-line">{{COUNT_FALLBACK}}</span></p>
+<header id="top" class="hero"><div class="in">
+<div class="hero-row">
+<svg class="badge" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#1f2747"/><circle cx="50" cy="50" r="36" fill="none" stroke="#e0b43c" stroke-width="3"/><text x="50" y="55" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="30" fill="#fbf7f0">SW</text><text x="50" y="74" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="7" letter-spacing="1" fill="#e0b43c">ENGLISH</text></svg>
+<div class="hero-text"><p class="kicker">Daily English · 每日英文</p><h1>Smile Words</h1><p class="sub">{{DATE_LABEL}}</p><p class="count"><span id="count-line">{{COUNT_FALLBACK}}</span></p></div>
+</div>
+</div></header>
+<div class="wrap intro">
 {{OLD_DAY_NOTE}}
 <p class="duebar" id="duebar" hidden>🔁 今天有 <b id="duebar-n">0</b> 個收藏的生詞該複習了，<a href="#mywords">到生詞本複習 →</a></p>
-<p class="howto">玩法：右上角選你的程度（A2 最簡單，C1 最難），整頁新聞、電影和測驗都會換成那個程度的生詞。先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」。按 🔊 聽發音（手機沒有英文語音時，會改播有道詞典的發音），新聞和台詞裡任何一個字都可以點一下看中文，每則新聞也能按「▶ 朗讀全文」聽整段。按 ☆ 把生詞收進「我的生詞本」，它會按遺忘曲線提醒你複習。每個程度挑的新聞不一樣，都是我照原報導用該程度的英文改寫的；電影句子都是原台詞。</p>
-</div></header>
+<details class="howto"><summary>怎麼用這個網站</summary><p>玩法：右上角選你的程度（A2 最簡單，C1 最難），整頁新聞、電影和測驗都會換成那個程度的生詞。先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」。按 🔊 聽發音（手機沒有英文語音時，會改播有道詞典的發音），新聞和台詞裡任何一個字都可以點一下看中文，每則新聞也能按「▶ 朗讀全文」聽整段。按 ☆ 把生詞收進「我的生詞本」，它會按遺忘曲線提醒你複習。每個程度挑的新聞不一樣，都是我照原報導用該程度的英文改寫的；電影句子都是原台詞。</p></details>
+</div>
 
 {{LEVEL_BLOCKS}}
 
