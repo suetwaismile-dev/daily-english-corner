@@ -140,7 +140,11 @@ body{background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI
 .tbtn{background:rgba(255,255,255,.06);border-color:rgba(224,180,60,.45);color:#f2eee4;border-radius:999px;}
 .tbtn.due{background:#e0b43c;color:#1f2747;border-color:#e0b43c;}
 /* hero */
-.hero{background:radial-gradient(circle at 88% 18%,rgba(224,180,60,.20) 0,rgba(224,180,60,0) 34%),linear-gradient(160deg,#1f2747 0%,#2c3768 100%);color:#f2eee4;border-bottom:3px solid #e0b43c;}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#1f2747 0%,#2c3768 100%);color:#f2eee4;border-bottom:3px solid #e0b43c;}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;border:2px solid rgba(224,180,60,.32);pointer-events:none;}
+.hero:before{width:300px;height:300px;right:-90px;top:-120px;}
+.hero:after{width:180px;height:180px;right:40px;bottom:-110px;border-color:rgba(224,180,60,.18);}
+.hero .in{position:relative;z-index:1;}
 .hero .in{padding:30px 16px 26px;}
 .hero-row{display:flex;align-items:center;gap:18px;}
 .badge{width:76px;height:76px;flex:none;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.25);}
