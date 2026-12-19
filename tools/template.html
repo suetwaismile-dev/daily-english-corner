@@ -29,6 +29,7 @@ a{color:var(--accent2);}
 header .in{max-width:760px;margin:0 auto;padding:22px 16px 6px;}
 .kicker{margin:0;color:var(--accent);font-weight:700;letter-spacing:.08em;font-size:.85rem;}
 h1{margin:4px 0 6px;font-size:2rem;line-height:1.2;}
+.h1zh{font-size:1.1rem;color:var(--muted);font-weight:700;margin-left:6px;white-space:nowrap;}
 .sub{margin:0;color:var(--muted);}
 .howto{margin:12px 0 0;padding:10px 14px;border-radius:12px;background:var(--chip);font-size:.92rem;}
 .duebar{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:var(--star);font-size:.92rem;}
@@ -124,7 +125,7 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);fo
 </head>
 <body>
 <div class="topbar"><div class="topbar-in">
-<a class="brand" href="#top">每日英文角</a>
+<a class="brand" href="#top">Smile Words</a>
 <span class="lvhint">程度</span>
 <div class="lvpick" role="group" aria-label="選擇生詞程度">{{LEVEL_BUTTONS}}</div>
 <a class="tbtn due" id="due-btn" href="#mywords" hidden>🔁 <span id="due-n">0</span></a>
@@ -132,8 +133,8 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);fo
 </div></div>
 
 <header id="top"><div class="in">
-<p class="kicker">DAILY ENGLISH CORNER</p>
-<h1>每日英文角</h1>
+<p class="kicker">SW · DAILY ENGLISH</p>
+<h1>Smile Words <span class="h1zh">微笑單詞</span></h1>
 <p class="sub">{{DATE_LABEL}}・<span id="count-line">{{COUNT_FALLBACK}}</span></p>
 {{OLD_DAY_NOTE}}
 <p class="duebar" id="duebar" hidden>🔁 今天有 <b id="duebar-n">0</b> 個收藏的生詞該複習了，<a href="#mywords">到生詞本複習 →</a></p>

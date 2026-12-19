@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the 每日英文角 site from data/days/*.json.
+"""Build the Smile Words (微笑單詞, formerly 每日英文角) site from data/days/*.json.
 
 Usage:
   python3 tools/build.py                  # check every day file, then write index.html and archive/*.html
@@ -433,7 +433,7 @@ def head_links(base):
             f'<link rel="apple-touch-icon" href="{base}icons/apple-touch-icon.png">'
             '<meta name="apple-mobile-web-app-capable" content="yes">'
             '<meta name="mobile-web-app-capable" content="yes">'
-            '<meta name="apple-mobile-web-app-title" content="英文角">'
+            '<meta name="apple-mobile-web-app-title" content="Smile Words">'
             '<meta name="theme-color" content="#1f2747">')
 
 
@@ -442,10 +442,10 @@ def render_page(template, day, all_dates, latest, link, idx, day_links, sw="", b
     buttons = "".join(f'<button type="button" data-lv="{l}">{l}</button>' for l in LEVELS)
     old = ""
     if day["date"] != latest:
-        old = f'<p class="oldday">📅 這是往日內容。<a href="{esc(link(latest))}">回到今天的每日英文角 →</a></p>'
+        old = f'<p class="oldday">📅 這是往日內容。<a href="{esc(link(latest))}">回到今天的 Smile Words →</a></p>'
     page = template
     rep = {
-        "{{TITLE}}": f"每日英文角・{page_date.month}/{page_date.day}",
+        "{{TITLE}}": f"Smile Words 微笑單詞・{page_date.month}/{page_date.day}",
         "{{DATE_LABEL}}": date_label(page_date),
         "{{COUNT_FALLBACK}}": "4 個程度，各有不同的新聞",
         "{{OLD_DAY_NOTE}}": old,

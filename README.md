@@ -1,4 +1,6 @@
-# 每日英文角 Daily English Corner
+# Smile Words 微笑單詞
+
+The site was called 每日英文角 (Daily English Corner) until 2026-12-19; the repository keeps its old name so the address stays the same.
 
 每天的國際新聞（分 A2、B1、B2、C1 四個程度）、生詞中英對照和電影原台詞配對。
 
