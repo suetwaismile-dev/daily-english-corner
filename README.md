@@ -6,7 +6,7 @@ The site was called 每日英文角 (Daily English Corner) until 2026-12-19; the
 
 Live site: https://suetwaismile-dev.github.io/daily-english-corner/
 
-The reader picks a level in the top right; the whole page (news, film words, quiz) switches to that level. Each level also has a daily sentence pattern (一句新聞好句拆解文法) and dictation practice (the page reads a sentence, the reader types it and sees what was misspelled). There is also a word book with spaced-repetition review and export (CSV and Anki), read-aloud for whole stories, tap-any-word Chinese meanings, an archive by date with word search, dark mode, and home-screen install with an offline cache (`sw.js`).
+The reader picks a level in the top right; the whole page (news, film words, quiz) switches to that level. Each level also has a daily sentence pattern (一句新聞好句拆解文法) and dictation practice (the page reads a sentence, the reader types it and sees what was misspelled). There is also a word book with spaced-repetition review and export (CSV and Anki), read-aloud for whole stories, tap-any-word Chinese meanings, an archive by date with word search, a ☰ section menu in the top-left corner, dark mode, and home-screen install with an offline cache (`sw.js`).
 
 The page is generated. **Do not edit `index.html` or `archive/*.html` by hand**: write a day file and run the build.
 

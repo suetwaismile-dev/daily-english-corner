@@ -244,10 +244,24 @@ footer{border-top:1px solid var(--line);padding-top:16px;margin-top:20px;}
 .dout .dans{margin-top:6px;color:var(--muted);}
 .dout .dans b{color:var(--ink);font-family:Georgia,"Noto Serif TC",serif;font-weight:400;}
 @media (max-width:520px){.pt-t{font-size:1rem;}.drow .btn{padding:7px 12px;}}
+/* top-left section menu */
+.topbar-in{position:relative;}
+.menu-btn{font-weight:700;color:#e8c46a;}
+.menu-btn[aria-expanded="true"]{background:#e0b43c;color:#1f2747;border-color:#e0b43c;}
+.menu{position:absolute;top:calc(100% + 6px);left:16px;z-index:30;min-width:200px;padding:6px;border-radius:16px;background:#1f2747;border:1px solid rgba(224,180,60,.45);border-top:3px solid #e0b43c;box-shadow:0 12px 32px rgba(10,14,30,.35);}
+.menu .mhead{margin:4px 10px 6px;font-size:.72rem;letter-spacing:.14em;color:#b9bfd6;}
+.menu a{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;color:#f2eee4;text-decoration:none;font-size:.95rem;}
+.menu a:hover,.menu a:focus-visible{background:rgba(255,255,255,.08);outline:none;}
+.menu a.on{background:rgba(224,180,60,.18);color:#e8c46a;font-weight:700;}
+.menu .mi{width:1.4em;text-align:center;}
+[id^="news-"],[id^="pattern-"],[id^="movies-"],[id^="dictation-"],[id^="quiz-"],#mywords,#archive,#install{scroll-margin-top:56px;}
+@media (max-width:520px){.mlabel{display:none;}.menu{left:8px;right:auto;}.topbar-in{gap:6px;padding:8px 10px;}}
 </style>
 </head>
 <body>
 <div class="topbar"><div class="topbar-in">
+<button class="tbtn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="本頁目錄">☰<span class="mlabel"> 目錄</span></button>
+<nav class="menu" id="menu" aria-label="本頁目錄" hidden><p class="mhead">跳到</p>{{MENU}}</nav>
 <a class="brand" href="#top">Smile Words</a>
 <span class="lvhint">程度</span>
 <div class="lvpick" role="group" aria-label="選擇生詞程度">{{LEVEL_BUTTONS}}</div>
@@ -264,7 +278,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;margin-top:20px;}
 <div class="wrap intro">
 {{OLD_DAY_NOTE}}
 <p class="duebar" id="duebar" hidden>🔁 今天有 <b id="duebar-n">0</b> 個收藏的生詞該複習了，<a href="#mywords">到生詞本複習 →</a></p>
-<details class="howto"><summary>怎麼用這個網站</summary><p>玩法：右上角選你的程度（A2 最簡單，C1 最難），整頁新聞、電影和測驗都會換成那個程度的生詞。先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」。按 🔊 聽發音（手機沒有英文語音時，會改播有道詞典的發音），新聞和台詞裡任何一個字都可以點一下看中文，每則新聞也能按「▶ 朗讀全文」聽整段。「✍️ 每日句型」從當天新聞挑一句拆解文法，「🎧 聽寫練習」念句子讓你打出來，自動標出拼錯的地方。按 ☆ 把生詞收進「我的生詞本」，它會按遺忘曲線提醒你複習。每個程度挑的新聞不一樣，都是我照原報導用該程度的英文改寫的；電影句子都是原台詞。</p></details>
+<details class="howto"><summary>怎麼用這個網站</summary><p>玩法：右上角選你的程度（A2 最簡單，C1 最難），整頁新聞、電影和測驗都會換成那個程度的生詞。先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」。按 🔊 聽發音（手機沒有英文語音時，會改播有道詞典的發音），新聞和台詞裡任何一個字都可以點一下看中文，每則新聞也能按「▶ 朗讀全文」聽整段。「✍️ 每日句型」從當天新聞挑一句拆解文法，「🎧 聽寫練習」念句子讓你打出來，自動標出拼錯的地方。左上角的 ☰ 可以跳到任何一節。按 ☆ 把生詞收進「我的生詞本」，它會按遺忘曲線提醒你複習。每個程度挑的新聞不一樣，都是我照原報導用該程度的英文改寫的；電影句子都是原台詞。</p></details>
 </div>
 
 {{LEVEL_BLOCKS}}
@@ -364,7 +378,7 @@ function setLevel(l,save){
  root.setAttribute('data-level',l);if(save)set('dec-level',l);
  document.querySelectorAll('.lvpick button').forEach(function(b){var on=b.getAttribute('data-lv')===l;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});
  updateCount();
- document.querySelectorAll('.toc a[data-sec]').forEach(function(a){var k=a.getAttribute('data-sec');if(['news','pattern','movies','dictation','quiz'].indexOf(k)>=0)a.setAttribute('href','#'+k+'-'+l);});
+ document.querySelectorAll('a[data-sec]').forEach(function(a){var k=a.getAttribute('data-sec');if(['news','pattern','movies','dictation','quiz'].indexOf(k)>=0)a.setAttribute('href','#'+k+'-'+l);});
 }
 document.querySelectorAll('.lvpick button').forEach(function(b){b.onclick=function(){setLevel(b.getAttribute('data-lv'),true);};});
 setLevel(curLevel(),false);
@@ -556,6 +570,23 @@ document.querySelectorAll('.dict').forEach(function(li){
  li.querySelector('.dshow').onclick=function(){dcheck(li,true);};
  li.querySelector('.dinput').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();dcheck(li,false);}});
 });
+
+/* top-left section menu */
+(function(){
+ var btn=$('menu-btn'),menu=$('menu');
+ function open(on){menu.hidden=!on;btn.setAttribute('aria-expanded',on?'true':'false');if(on){var a=menu.querySelector('a.on')||menu.querySelector('a');if(a)a.focus();}}
+ btn.onclick=function(e){e.stopPropagation();open(menu.hidden);};
+ menu.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))open(false);});
+ document.addEventListener('click',function(e){if(!menu.hidden&&!menu.contains(e.target)&&e.target!==btn)open(false);});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){open(false);btn.focus();}});
+ function mark(){
+  var l=curLevel(),best='top',y=70;
+  menu.querySelectorAll('a[data-sec]').forEach(function(a){var k=a.getAttribute('data-sec'),el=document.getElementById(k==='top'?'top':(['news','pattern','movies','dictation','quiz'].indexOf(k)>=0?k+'-'+l:k));if(el&&el.getBoundingClientRect().top<=y)best=k;});
+  menu.querySelectorAll('a[data-sec]').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-sec')===best);});
+ }
+ var t=null;window.addEventListener('scroll',function(){if(t)return;t=setTimeout(function(){t=null;mark();},150);},{passive:true});
+ btn.addEventListener('click',mark);mark();
+})();
 
 /* tap any word */
 var gloss={};try{gloss=JSON.parse($('gloss').textContent)||{};}catch(e){gloss={};}

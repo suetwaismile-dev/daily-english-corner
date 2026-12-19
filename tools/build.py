@@ -378,21 +378,22 @@ def highlight(line, words):
 PER_LEVEL = ("news", "pattern", "movies", "dictation", "quiz")
 
 
+SECTIONS = [("top", "⬆", "回到頂端"), ("news", "📰", "今日新聞"), ("pattern", "✍️", "每日句型"), ("movies", "🎬", "電影台詞"),
+            ("dictation", "🎧", "聽寫練習"), ("quiz", "🧠", "小測驗"), ("mywords", "⭐", "我的生詞本"),
+            ("archive", "📅", "往日內容"), ("install", "📲", "加到主畫面")]
+
+
 def toc(lv, here):
-    items = [("news", "📰 新聞"), ("pattern", "✍️ 句型"), ("movies", "🎬 電影"), ("dictation", "🎧 聽寫"), ("quiz", "🧠 測驗"),
-             ("mywords", "⭐ 生詞本"), ("archive", "📅 往日內容"), ("install", "📲 主畫面")]
-    parts = ['<nav class="toc" aria-label="本頁目錄"><span>跳到：</span>']
-    for key, label in items:
-        if lv is None and key in PER_LEVEL:
-            target = f"#{key}"  # rewritten by script below to the chosen level
-        else:
-            target = f"#{key}-{lv}" if key in PER_LEVEL else f"#{key}"
-        if key == here:
-            parts.append(f"<b>{label}</b>")
-        else:
-            parts.append(f'<a href="{target}" data-sec="{key}">{label}</a>')
-    parts.append('<a href="#top">⬆ 回頂端</a></nav>')
-    return "".join(parts)
+    """Section links now live in the top-left menu; nothing is printed under each section."""
+    return ""
+
+
+def menu_html():
+    items = []
+    for key, icon, label in SECTIONS:
+        target = f"#{key}-B1" if key in PER_LEVEL else f"#{key}"  # per-level targets are rewritten to the chosen level
+        items.append(f'<a href="{target}" data-sec="{key}"><span class="mi">{icon}</span>{label}</a>')
+    return "".join(items)
 
 
 def render_news(item, lv):
@@ -582,6 +583,7 @@ def render_page(template, day, all_dates, latest, link, idx, day_links, sw="", b
         "{{OLD_DAY_NOTE}}": old,
         "{{LEVEL_BUTTONS}}": buttons,
         "{{LEVEL_BLOCKS}}": "\n".join(render_level(day, lv, page_date) for lv in LEVELS),
+        "{{MENU}}": menu_html(),
         "{{TOC_MYWORDS}}": toc(None, "mywords"),
         "{{TOC_ARCHIVE}}": toc(None, "archive"),
         "{{TOC_INSTALL}}": toc(None, "install"),
