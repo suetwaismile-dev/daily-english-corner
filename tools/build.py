@@ -44,6 +44,68 @@ def load_cefr():
 CEFR = load_cefr()
 
 
+def load_dict():
+    """Trimmed ECDICT (tools/dict/ecdict-lite.tsv): headword -> (phonetic, zh), plus inflected form -> headword."""
+    entries, forms = {}, {}
+    path = os.path.join(ROOT, "tools", "dict", "ecdict-lite.tsv")
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            if line.startswith("#"):
+                continue
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) < 3:
+                continue
+            w, ph, zh = parts[0], parts[1], parts[2]
+            entries[w] = (ph, zh)
+            for x in (parts[3].split(",") if len(parts) > 3 and parts[3] else []):
+                forms.setdefault(x, w)
+    return entries, forms
+
+
+DICT, FORMS = load_dict()
+
+
+def lookup(token):
+    t = token.lower().strip("'’-")
+    if not t:
+        return None
+    cands = [t]
+    if t.endswith("'s") or t.endswith("’s"):
+        cands.append(t[:-2])
+    if t in FORMS:
+        cands.append(FORMS[t])
+    for suf, rep in (("ies", "y"), ("es", ""), ("s", ""), ("ied", "y"), ("ed", ""), ("ed", "e"), ("ing", ""), ("ing", "e"), ("ly", "")):
+        if t.endswith(suf) and len(t) > len(suf) + 2:
+            cands.append(t[: -len(suf)] + rep)
+    if t in DICT and t in FORMS and FORMS[t] in DICT:
+        ph, zh = DICT[t]
+        if not ph or re.search(r"[A-Za-z]+的[^，；,）)]{0,8}(複數|過去|分詞|第三人稱|比較級|最高級)", zh):
+            cands.insert(0, FORMS[t])  # an inflected form: show its base word instead
+    for c in cands:
+        if c in DICT:
+            ph, zh = DICT[c]
+            return [c, ph, zh]
+    return None
+
+
+def glossary(day):
+    texts = []
+    for item in day["news"]:
+        for block in item["levels"].values():
+            texts.append(block["en"].replace("**", ""))
+    for mv in day["movies"]:
+        texts += [ln["en"] for ln in mv["lines"]]
+    gl = {}
+    for t in texts:
+        for tok in re.findall(r"[A-Za-z][A-Za-z'’-]*", t):
+            k = tok.lower().replace("’", "'")
+            if k not in gl:
+                hit = lookup(k)
+                if hit:
+                    gl[k] = hit
+    return gl
+
+
 def list_levels(word):
     """Levels the word lists give for a headword (any part of speech)."""
     return CEFR.get(word.strip().lower(), set())
@@ -227,7 +289,7 @@ def highlight(line, words):
 
 
 def toc(lv, here):
-    items = [("news", "📰 新聞"), ("movies", "🎬 電影"), ("quiz", "🧠 測驗"), ("mywords", "⭐ 生詞本"), ("archive", "📅 往日內容")]
+    items = [("news", "📰 新聞"), ("movies", "🎬 電影"), ("quiz", "🧠 測驗"), ("mywords", "⭐ 生詞本"), ("archive", "📅 往日內容"), ("install", "📲 主畫面")]
     parts = ['<nav class="toc" aria-label="本頁目錄"><span>跳到：</span>']
     for key, label in items:
         if lv is None and key in ("news", "movies", "quiz"):
@@ -246,7 +308,7 @@ def render_news(item, lv):
     b = item["levels"][lv]
     src = item["source"]
     words = "".join(word_li(w, lv) for w in b["words"])
-    return (f'<article class="card news-card"><span class="tag">{esc(item["tag"])}</span>{item["art"]}'
+    return (f'<article class="card news-card"><span class="tag">{esc(item["tag"])}</span><button class="readall" type="button">▶ 朗讀全文</button>{item["art"]}'
             f'<h3>{esc(b["title"])}</h3><p class="en">{bold_markup(b["en"])}</p><p class="zh">{esc(b["zh"])}</p>'
             f'<details><summary>看答案：{len(b["words"])} 個生詞</summary><ul class="words">{words}</ul></details>'
             f'<a class="srclink" href="{esc(src["url"])}" target="_blank" rel="noopener">📎 原文出處：{esc(src["name"])}「{esc(src["title"])}」{esc(src["date"])} ↗</a>'
@@ -362,7 +424,7 @@ def word_index(days):
     return out
 
 
-def render_page(template, day, all_dates, latest, link, idx, day_links):
+def render_page(template, day, all_dates, latest, link, idx, day_links, sw=""):
     page_date = datetime.date.fromisoformat(day["date"])
     buttons = "".join(f'<button type="button" data-lv="{l}">{l}</button>' for l in LEVELS)
     old = ""
@@ -378,10 +440,13 @@ def render_page(template, day, all_dates, latest, link, idx, day_links):
         "{{LEVEL_BLOCKS}}": "\n".join(render_level(day, lv, page_date) for lv in LEVELS),
         "{{TOC_MYWORDS}}": toc(None, "mywords"),
         "{{TOC_ARCHIVE}}": toc(None, "archive"),
+        "{{TOC_INSTALL}}": toc(None, "install"),
+        "{{SW}}": sw,
         "{{ARCHIVE_LIST}}": archive_html(all_dates, day["date"], link),
         "{{WORD_INDEX}}": json.dumps(idx, ensure_ascii=False).replace("</", "<\\/"),
         "{{DAY_LINKS}}": json.dumps(day_links, ensure_ascii=False).replace("</", "<\\/"),
         "{{DATE}}": day["date"],
+        "{{GLOSS}}": json.dumps(glossary(day), ensure_ascii=False).replace("</", "<\\/"),
     }
     for k, v in rep.items():
         page = page.replace(k, v)
@@ -431,14 +496,14 @@ def main():
         # archive copy: lives in archive/, so links are relative to that folder
         link_a = lambda x: "../index.html" if x == latest else f"{x}.html"
         links_a = {x: link_a(x) for x in dates}
-        html_a = render_page(template, day, dates, latest, link_a, idx, links_a)
+        html_a = render_page(template, day, dates, latest, link_a, idx, links_a, "../sw.js")
         with open(os.path.join(ROOT, "archive", f"{d}.html"), "w", encoding="utf-8") as f:
             f.write(html_a)
     day = next(x for x in days if x["date"] == latest)
     link_i = lambda x: "index.html" if x == latest else f"archive/{x}.html"
     links_i = {x: link_i(x) for x in dates}
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
-        f.write(render_page(template, day, dates, latest, link_i, idx, links_i))
+        f.write(render_page(template, day, dates, latest, link_i, idx, links_i, "sw.js"))
     print(f"wrote index.html ({latest}) and {len(days)} archive page(s)")
     if args.artifact:
         link_x = lambda x: SITE_URL if x == latest else f"{SITE_URL}archive/{x}.html"

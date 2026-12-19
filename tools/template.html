@@ -107,6 +107,17 @@ summary{cursor:pointer;font-weight:700;color:var(--accent2);font-size:.92rem;}
 .results{list-style:none;margin:8px 0 0;padding:0;font-size:.9rem;}
 .results li{padding:5px 0;border-bottom:1px dashed var(--line);}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:92vw;margin:0;padding:10px 14px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:.9rem;z-index:20;box-shadow:0 4px 16px rgba(0,0,0,.2);}
+.readall{font:inherit;font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:99px;border:1px solid var(--accent2);background:var(--card);color:var(--accent2);cursor:pointer;margin:0 0 6px;vertical-align:top;touch-action:manipulation;}
+.readall.on{background:var(--accent2);color:#fff;}
+.tw{cursor:pointer;border-radius:4px;-webkit-tap-highlight-color:transparent;}
+.tw:hover{text-decoration:underline dotted;text-underline-offset:3px;}
+.tw.sel{background:var(--star);}
+.wpop{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(92vw,420px);z-index:30;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 8px 28px rgba(0,0,0,.22);}
+.wpop .ww{font-size:1.25rem;font-weight:700;}
+.wpop .wl{color:var(--muted);font-size:.85rem;margin:2px 0 6px;}
+.wpop .wz{margin:0 0 10px;}
+.wpop .row{justify-content:flex-start;margin-top:0;}
+.install ol{margin:6px 0 0;padding-left:20px;font-size:.92rem;}
 footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);font-size:.8rem;}
 </style>
 </head>
@@ -125,7 +136,7 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);fo
 <p class="sub">{{DATE_LABEL}}・<span id="count-line">{{COUNT_FALLBACK}}</span></p>
 {{OLD_DAY_NOTE}}
 <p class="duebar" id="duebar" hidden>🔁 今天有 <b id="duebar-n">0</b> 個收藏的生詞該複習了，<a href="#mywords">到生詞本複習 →</a></p>
-<p class="howto">玩法：右上角選你的程度（A2 最簡單，C1 最難），整頁新聞、電影和測驗都會換成那個程度的生詞。先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」。按 🔊 聽發音（手機沒有英文語音時，會改播有道詞典的發音），按 ☆ 把生詞收進「我的生詞本」，它會按遺忘曲線提醒你複習。每個程度挑的新聞不一樣，都是我照原報導用該程度的英文改寫的；電影句子都是原台詞。</p>
+<p class="howto">玩法：右上角選你的程度（A2 最簡單，C1 最難），整頁新聞、電影和測驗都會換成那個程度的生詞。先讀英文，猜猜<b>粗體字</b>的意思，再點開「看答案」。按 🔊 聽發音（手機沒有英文語音時，會改播有道詞典的發音），新聞和台詞裡任何一個字都可以點一下看中文，每則新聞也能按「▶ 朗讀全文」聽整段。按 ☆ 把生詞收進「我的生詞本」，它會按遺忘曲線提醒你複習。每個程度挑的新聞不一樣，都是我照原報導用該程度的英文改寫的；電影句子都是原台詞。</p>
 </div></header>
 
 {{LEVEL_BLOCKS}}
@@ -150,7 +161,9 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);fo
 <div class="row"><button class="btn" id="mw-prev" type="button">← 上一張</button><button class="btn" id="mw-say" type="button">🔊 發音</button><button class="btn main" id="mw-next" type="button">下一張 →</button></div>
 <div class="row"><button class="btn" id="mw-shuffle" type="button">🔀 打亂順序</button></div>
 </div>
-<div data-pane="list" hidden><ul class="mwlist" id="mw-list"></ul></div>
+<div data-pane="list" hidden><ul class="mwlist" id="mw-list"></ul>
+<div class="row" style="justify-content:flex-start;margin-top:12px;"><button class="btn" id="ex-csv" type="button">⬇ 匯出表格（Excel／CSV）</button><button class="btn" id="ex-anki" type="button">⬇ 匯出 Anki 卡片</button><button class="btn" id="ex-copy" type="button">📋 複製全部</button></div>
+<p class="muted" style="margin:8px 0 0;font-size:.82rem;">Anki：在電腦版 Anki 選「檔案 → 匯入」，選下載的 .txt 檔，正面是英文、背面是中文。手機下載不了的話，按「複製全部」再貼到備忘錄或 Anki。</p></div>
 <p class="muted" style="margin:12px 0 0;font-size:.82rem;">複習間隔：收藏後隔天第一次複習；按「記得」就拉長成 3 天、7 天、14 天、30 天後再出現，按「忘了」就從隔天重來。打開網站時右上角的 🔁 會顯示今天要複習幾個。</p>
 </div>
 </div>
@@ -167,11 +180,29 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);fo
 {{TOC_ARCHIVE}}
 </section>
 
+<section class="wrap install" id="install">
+<div class="sec-title"><h2>📲 加到手機主畫面</h2><span>像 App 一樣打開，沒網路也能看打開過的內容</span></div>
+<div class="card">
+<p style="margin:0;" id="inst-ok" hidden>✅ 你已經是從主畫面打開的。</p>
+<div id="inst-how">
+<p style="margin:0;"><button class="btn main" id="inst-btn" type="button" hidden>📲 安裝到主畫面</button></p>
+<p style="margin:8px 0 0;font-weight:700;">iPhone／iPad（Safari）</p>
+<ol><li>用 Safari 打開這個網站（微信等 App 裡的瀏覽器不行，要先選「在 Safari 中打開」）。</li><li>按下方的分享鍵（方框加向上箭頭）。</li><li>選「加入主畫面」，再按「新增」。</li></ol>
+<p style="margin:8px 0 0;font-weight:700;">Android（Chrome）</p>
+<ol><li>用 Chrome 打開這個網站。</li><li>按右上角 ⋮，選「安裝應用程式」或「加到主畫面」。</li></ol>
+<p class="muted" style="margin:8px 0 0;font-size:.82rem;">加到主畫面後，你打開過的日子會存在手機裡，沒網路時也能看；新內容要連上網才會更新。生詞的發音在沒網路時只能用手機本身的英文語音。</p>
+</div>
+</div>
+{{TOC_INSTALL}}
+</section>
+
 <p class="toast" id="say-toast" role="status" hidden></p>
+<div class="wpop" id="wpop" role="dialog" aria-label="單字解釋" hidden><div class="ww" id="wp-w"></div><div class="wl" id="wp-l"></div><p class="wz" id="wp-z"></p><div class="row"><button class="btn" id="wp-say" type="button">🔊 發音</button><button class="btn" id="wp-star" type="button">☆ 收藏</button><button class="btn" id="wp-x" type="button">關閉</button></div></div>
 <footer>
 <p>生詞等級參考 CEFR-J Wordlist 1.5（東京外國語大學投野由紀夫研究室編）與 Octanove Vocabulary Profile C1/C2（Octanove Labs，CC BY-SA 4.0）。標 * 的詞不在這兩份詞表裡，等級是估計的。插圖都是自己畫的主題圖，不是電影海報或劇照。</p>
 </footer>
 
+<script type="application/json" id="gloss">{{GLOSS}}</script>
 <script type="application/json" id="word-index">{{WORD_INDEX}}</script>
 <script>
 (function(){
@@ -221,15 +252,48 @@ function pickVoice(){
 pickVoice();
 if(synth){try{if(synth.addEventListener)synth.addEventListener('voiceschanged',pickVoice);else synth.onvoiceschanged=pickVoice;}catch(e){}}
 function toast(msg){var t=$('say-toast');t.textContent=msg;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.hidden=true;},4000);}
+var seq=null;
+function youdao(t){return 'https://dict.youdao.com/dictvoice?type=2&audio='+encodeURIComponent(t);}
+function stopAll(){var s0=seq;seq=null;if(synth){try{synth.cancel();}catch(e){}}if(audioEl){try{audioEl.pause();}catch(e){}audioEl.onended=null;}if(s0&&s0.onDone)s0.onDone();}
+function playParts(parts,i,my){
+ if(seq!==my)return;if(i>=parts.length){stopAll();return;}
+ if(!audioEl){audioEl=new Audio();audioEl.preload='auto';}
+ audioEl.onended=function(){playParts(parts,i+1,my);};
+ audioEl.onerror=function(){if(seq===my){toast('發音載入不了，請檢查網路，或用 Safari／Chrome 打開這個網頁');stopAll();}};
+ audioEl.src=youdao(parts[i]);var pr=audioEl.play();if(pr&&pr.catch)pr.catch(function(){if(seq===my){toast('瀏覽器擋住了聲音，請再按一次');stopAll();}});
+}
+function readAll(text,btn){
+ if(seq&&seq.btn===btn){stopAll();return;}
+ stopAll();
+ var parts=(text.match(/[^.!?]+[.!?]+[”’"']?|[^.!?]+$/g)||[text]).map(function(x){return x.trim();}).filter(Boolean);
+ var my={btn:btn,onDone:function(){btn.textContent='▶ 朗讀全文';btn.classList.remove('on');}};seq=my;
+ btn.textContent='■ 停止朗讀';btn.classList.add('on');
+ if(!enVoice)pickVoice();
+ if(synth&&enVoice){
+  var started=false;
+  try{
+   parts.forEach(function(p,i){var u=new SpeechSynthesisUtterance(p);u.voice=enVoice;u.lang=enVoice.lang;u.rate=0.9;
+    u.onstart=function(){started=true;};
+    if(i===parts.length-1)u.onend=function(){if(seq===my)stopAll();};
+    u.onerror=function(e){if(!started&&seq===my&&e&&e.error!=='interrupted'&&e.error!=='canceled'){try{synth.cancel();}catch(x){}playParts(parts,0,my);}};
+    synth.speak(u);});
+   setTimeout(function(){if(seq===my&&!started&&!synth.speaking){try{synth.cancel();}catch(e){}playParts(parts,0,my);}},1500);
+   return;
+  }catch(e){}
+ }
+ playParts(parts,0,my);
+}
 function playRecording(t){
  try{
   if(!audioEl){audioEl=new Audio();audioEl.preload='auto';}
+  audioEl.onended=null;
   audioEl.onerror=function(){toast('發音載入不了，請檢查網路，或用 Safari／Chrome 打開這個網頁');};
-  audioEl.src='https://dict.youdao.com/dictvoice?type=2&audio='+encodeURIComponent(t);
+  audioEl.src=youdao(t);
   var p=audioEl.play();if(p&&p.catch)p.catch(function(err){if(err&&err.name==='NotAllowedError')toast('瀏覽器擋住了聲音，請再按一次 🔊');});
  }catch(e){toast('這個瀏覽器不支援發音，請用 Safari／Chrome 打開');}
 }
 function speak(t){
+ if(seq)stopAll();
  if(!enVoice)pickVoice();
  if(synth&&enVoice){
   var started=false;
@@ -316,6 +380,59 @@ $('mw-prev').onclick=function(){ci--;cflip=false;renderBook();};
 $('mw-say').onclick=function(){var a=load();if(a[ci])speak(a[ci].w);};
 $('mw-shuffle').onclick=function(){var a=load();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var tmp=a[i];a[i]=a[j];a[j]=tmp;}save(a);ci=0;cflip=false;renderBook();};
 refreshStars();showTab(dueList(load()).length?'review':'cards');
+
+/* read whole story */
+document.querySelectorAll('.news-card').forEach(function(c){var b=c.querySelector('.readall'),p=c.querySelector('.en');if(b&&p)b.onclick=function(){readAll(p.textContent,b);};});
+
+/* tap any word */
+var gloss={};try{gloss=JSON.parse($('gloss').textContent)||{};}catch(e){gloss={};}
+function wrapWords(el){
+ var walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),nodes=[],n;
+ while((n=walker.nextNode())){if(!n.parentNode.closest('button'))nodes.push(n);}
+ nodes.forEach(function(tn){var txt=tn.nodeValue,re=/[A-Za-z][A-Za-z'’-]*/g,m,last=0,frag=document.createDocumentFragment(),hit=false;
+  while((m=re.exec(txt))){hit=true;if(m.index>last)frag.appendChild(document.createTextNode(txt.slice(last,m.index)));var sp=document.createElement('span');sp.className='tw';sp.textContent=m[0];frag.appendChild(sp);last=m.index+m[0].length;}
+  if(!hit)return;if(last<txt.length)frag.appendChild(document.createTextNode(txt.slice(last)));tn.parentNode.replaceChild(frag,tn);});
+}
+document.querySelectorAll('.news-card .en, .line .en').forEach(wrapWords);
+var curWord=null,curSpan=null;
+function hidePop(){$('wpop').hidden=true;if(curSpan)curSpan.classList.remove('sel');curSpan=null;}
+function popStar(){var on=curWord&&find(load(),curWord.w)>=0;$('wp-star').textContent=on?'★ 已收藏':'☆ 收藏';}
+function showWord(span){
+ if(curSpan)curSpan.classList.remove('sel');curSpan=span;span.classList.add('sel');
+ var raw=span.textContent.replace(/’/g,"'"),k=raw.toLowerCase().replace(/^'+|'+$/g,''),g=gloss[k];
+ if(!g&&/'s$/.test(k))g=gloss[k.slice(0,-2)];
+ var head=g?g[0]:k;
+ curWord={w:head,zh:g?g[2]:'',ipa:g&&g[1]?'/'+g[1]+'/':'',lv:''};
+ $('wp-w').textContent=raw;
+ $('wp-l').textContent=(g&&g[1]?'/'+g[1]+'/':'')+(g&&head!==k?'　原形：'+head:'');
+ $('wp-z').textContent=g?g[2]:'詞典裡沒有收這個字（可能是人名、地名或縮寫）。';
+ $('wp-star').hidden=!g;popStar();$('wpop').hidden=false;
+}
+document.addEventListener('click',function(e){var t=e.target;var sp=t.closest?t.closest('.tw'):null;if(sp){showWord(sp);return;}if(!$('wpop').hidden&&!(t.closest&&t.closest('#wpop')))hidePop();});
+$('wp-x').onclick=hidePop;
+$('wp-say').onclick=function(){if(curWord)speak(curWord.w);};
+$('wp-star').onclick=function(){if(curWord){toggleWord(curWord);popStar();}};
+
+/* export word book */
+function download(name,text,mime){
+ try{var blob=new Blob([text],{type:mime}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1500);toast('已下載 '+name+'；如果沒反應，請按「複製全部」');}
+ catch(e){toast('這個瀏覽器不能下載，請按「複製全部」');}
+}
+function cell(v){v=String(v==null?'':v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}
+function tsvLines(a){return a.map(function(x){return [x.w,x.ipa||'',x.zh,x.lv||''].join('\t');});}
+$('ex-csv').onclick=function(){var a=load();if(!a.length)return;var rows=[['英文','音標','中文','等級','收藏日','下次複習']].concat(a.map(function(x){return [x.w,x.ipa||'',x.zh,x.lv||'',x.added||'',x.due||''];}));download('my-words-'+today()+'.csv','\ufeff'+rows.map(function(r){return r.map(cell).join(',');}).join('\r\n'),'text/csv;charset=utf-8');};
+$('ex-anki').onclick=function(){var a=load();if(!a.length)return;var lines=['#separator:tab','#html:true','#tags column:3'].concat(a.map(function(x){var front=(x.w+(x.ipa?'<br>'+x.ipa:'')).replace(/\t/g,' '),back=(x.zh+(x.lv?'<br>('+x.lv+')':'')).replace(/\t/g,' ');return front+'\t'+back+'\tdaily-english-corner';}));download('anki-my-words-'+today()+'.txt',lines.join('\n'),'text/plain;charset=utf-8');};
+$('ex-copy').onclick=function(){var t=tsvLines(load()).join('\n');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast('已複製，可以貼到備忘錄、Excel 或 Anki');},function(){fallbackCopy(t);});}else fallbackCopy(t);};
+function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('已複製');}catch(e){toast('複製不了，請改用「匯出表格」');}ta.remove();}
+
+/* home screen + offline */
+var standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+if(standalone){$('inst-ok').hidden=false;$('inst-how').hidden=true;}
+var deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;$('inst-btn').hidden=false;});
+$('inst-btn').onclick=function(){if(!deferredPrompt)return;deferredPrompt.prompt();deferredPrompt=null;$('inst-btn').hidden=true;};
+var SW='{{SW}}';
+if(SW&&'serviceWorker' in navigator&&/\.github\.io$/.test(location.hostname)){window.addEventListener('load',function(){navigator.serviceWorker.register(SW).catch(function(){});});}
 
 /* quizzes */
 document.querySelectorAll('.quiz').forEach(function(q){

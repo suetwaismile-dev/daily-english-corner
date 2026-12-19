@@ -4,7 +4,7 @@
 
 Live site: https://suetwaismile-dev.github.io/daily-english-corner/
 
-The reader picks a level in the top right; the whole page (news, film words, quiz) switches to that level. There is also a word book with spaced-repetition review, an archive by date with word search, and dark mode.
+The reader picks a level in the top right; the whole page (news, film words, quiz) switches to that level. There is also a word book with spaced-repetition review and export (CSV and Anki), read-aloud for whole stories, tap-any-word Chinese meanings, an archive by date with word search, dark mode, and home-screen install with an offline cache (`sw.js`).
 
 The page is generated. **Do not edit `index.html` or `archive/*.html` by hand**: write a day file and run the build.
 
@@ -79,10 +79,15 @@ New films use `"release": "2026-12-25"` instead of `classic`/`year`.
 
 🔊 uses the phone's or computer's own English voice (Web Speech API) when the browser has one. When it has none (many in-app browsers, some Android phones with only a Chinese voice) or the voice doesn't start within 1.5 s, the page plays the word or line from Youdao Dictionary's audio (`dict.youdao.com/dictvoice`) instead. Keep the script in `tools/template.html` unchanged.
 
+## Tap-a-word meanings
+
+The build looks up every word of the news texts and film lines in `tools/dict/ecdict-lite.tsv` (trimmed ECDICT, MIT) and embeds those entries in the page. Nothing to do in the day file.
+
 ## What is stored in the reader's browser
 
 Chosen level (`dec-level`), theme (`dec-theme`) and the word book with review dates (`dec-wordbook-v2`) live in `localStorage` on the reader's own device. Nothing is sent anywhere.
 
 ## Credits
 
+Dictionary: ECDICT by Linwei, MIT License (`tools/dict/`).
 Word levels: The CEFR-J Wordlist Version 1.5, compiled by Yukio Tono, Tokyo University of Foreign Studies (free for research and commercial use with citation); Octanove Vocabulary Profile C1/C2 1.0 by Octanove Labs, CC BY-SA 4.0. Both from https://github.com/openlanguageprofiles/olp-en-cefrj. See `tools/cefr/NOTICE.md`.
