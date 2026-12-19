@@ -79,6 +79,10 @@ New films use `"release": "2026-12-25"` instead of `classic`/`year`.
 
 🔊 uses the phone's or computer's own English voice (Web Speech API) when the browser has one. When it has none (many in-app browsers, some Android phones with only a Chinese voice) or the voice doesn't start within 1.5 s, the page plays the word or line from Youdao Dictionary's audio (`dict.youdao.com/dictvoice`) instead. Keep the script in `tools/template.html` unchanged.
 
+## Home-screen app
+
+`manifest.webmanifest`, `icons/` (the user's chosen 深藍金圈 SW icon) and `sw.js` (offline cache) make the site installable. The build adds the manifest and icon links to every page. Don't change these in the daily update.
+
 ## Tap-a-word meanings
 
 The build looks up every word of the news texts and film lines in `tools/dict/ecdict-lite.tsv` (trimmed ECDICT, MIT) and embeds those entries in the page. Nothing to do in the day file.

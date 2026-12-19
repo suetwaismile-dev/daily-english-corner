@@ -424,7 +424,20 @@ def word_index(days):
     return out
 
 
-def render_page(template, day, all_dates, latest, link, idx, day_links, sw=""):
+def head_links(base):
+    """Manifest and icons. base is the path or URL of the site root, or None to leave them out."""
+    if base is None:
+        return '<meta name="theme-color" content="#1f2747">'
+    return (f'<link rel="manifest" href="{base}manifest.webmanifest">'
+            f'<link rel="icon" type="image/png" sizes="64x64" href="{base}icons/favicon-64.png">'
+            f'<link rel="apple-touch-icon" href="{base}icons/apple-touch-icon.png">'
+            '<meta name="apple-mobile-web-app-capable" content="yes">'
+            '<meta name="mobile-web-app-capable" content="yes">'
+            '<meta name="apple-mobile-web-app-title" content="英文角">'
+            '<meta name="theme-color" content="#1f2747">')
+
+
+def render_page(template, day, all_dates, latest, link, idx, day_links, sw="", base=None):
     page_date = datetime.date.fromisoformat(day["date"])
     buttons = "".join(f'<button type="button" data-lv="{l}">{l}</button>' for l in LEVELS)
     old = ""
@@ -442,6 +455,7 @@ def render_page(template, day, all_dates, latest, link, idx, day_links, sw=""):
         "{{TOC_ARCHIVE}}": toc(None, "archive"),
         "{{TOC_INSTALL}}": toc(None, "install"),
         "{{SW}}": sw,
+        "{{HEAD_LINKS}}": head_links(base),
         "{{ARCHIVE_LIST}}": archive_html(all_dates, day["date"], link),
         "{{WORD_INDEX}}": json.dumps(idx, ensure_ascii=False).replace("</", "<\\/"),
         "{{DAY_LINKS}}": json.dumps(day_links, ensure_ascii=False).replace("</", "<\\/"),
@@ -496,20 +510,20 @@ def main():
         # archive copy: lives in archive/, so links are relative to that folder
         link_a = lambda x: "../index.html" if x == latest else f"{x}.html"
         links_a = {x: link_a(x) for x in dates}
-        html_a = render_page(template, day, dates, latest, link_a, idx, links_a, "../sw.js")
+        html_a = render_page(template, day, dates, latest, link_a, idx, links_a, "../sw.js", "../")
         with open(os.path.join(ROOT, "archive", f"{d}.html"), "w", encoding="utf-8") as f:
             f.write(html_a)
     day = next(x for x in days if x["date"] == latest)
     link_i = lambda x: "index.html" if x == latest else f"archive/{x}.html"
     links_i = {x: link_i(x) for x in dates}
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
-        f.write(render_page(template, day, dates, latest, link_i, idx, links_i, "sw.js"))
+        f.write(render_page(template, day, dates, latest, link_i, idx, links_i, "sw.js", ""))
     print(f"wrote index.html ({latest}) and {len(days)} archive page(s)")
     if args.artifact:
         link_x = lambda x: SITE_URL if x == latest else f"{SITE_URL}archive/{x}.html"
         links_x = {x: link_x(x) for x in dates}
         with open(args.artifact, "w", encoding="utf-8") as f:
-            f.write(render_page(template, day, dates, latest, link_x, idx, links_x))
+            f.write(render_page(template, day, dates, latest, link_x, idx, links_x, "", SITE_URL))
         print(f"wrote artifact copy to {args.artifact}")
 
 
