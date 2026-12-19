@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Smile Words (微笑單詞, formerly 每日英文角) site from data/days/*.json.
+"""Build the Smile Words (formerly 每日英文角) site from data/days/*.json.
 
 Usage:
   python3 tools/build.py                  # check every day file, then write index.html and archive/*.html
@@ -445,7 +445,7 @@ def render_page(template, day, all_dates, latest, link, idx, day_links, sw="", b
         old = f'<p class="oldday">📅 這是往日內容。<a href="{esc(link(latest))}">回到今天的 Smile Words →</a></p>'
     page = template
     rep = {
-        "{{TITLE}}": f"Smile Words 微笑單詞・{page_date.month}/{page_date.day}",
+        "{{TITLE}}": f"Smile Words・{page_date.month}/{page_date.day}",
         "{{DATE_LABEL}}": date_label(page_date),
         "{{COUNT_FALLBACK}}": "4 個程度，各有不同的新聞",
         "{{OLD_DAY_NOTE}}": old,

@@ -1,5 +1,5 @@
 /* Smile Words offline cache: pages you have opened stay readable without a connection. */
-const CACHE = 'dec-v3';
+const CACHE = 'dec-v4';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/apple-touch-icon.png'])).then(() => self.skipWaiting()));
 });

@@ -1,4 +1,4 @@
-# Smile Words 微笑單詞
+# Smile Words
 
 The site was called 每日英文角 (Daily English Corner) until 2026-12-19; the repository keeps its old name so the address stays the same.
 
