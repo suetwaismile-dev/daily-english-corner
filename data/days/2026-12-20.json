@@ -1,0 +1,1283 @@
+{
+ "date": "2026-12-20",
+ "news_label": "12 月 17–18 日的國際消息",
+ "movie_note": "新片日期是美國上映日（Slashfilm 12 月上映表）。新片台詞都來自官方預告片；經典老片的台詞來自美國電影學會（AFI）的百大台詞名單。",
+ "news": [
+  {
+   "id": "261215010450-htm",
+   "tag": "科學 Science",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"紅色星球上的小水熊插圖\"><rect width=\"320\" height=\"110\" fill=\"#1d1b33\"/><circle cx=\"40\" cy=\"22\" r=\"2\" fill=\"#fff\"/><circle cx=\"120\" cy=\"14\" r=\"1.5\" fill=\"#fff\"/><circle cx=\"210\" cy=\"26\" r=\"2\" fill=\"#fff\"/><circle cx=\"290\" cy=\"12\" r=\"1.5\" fill=\"#fff\"/><circle cx=\"260\" cy=\"40\" r=\"18\" fill=\"#f2c14e\"/><path d=\"M0 84 q80 -26 160 -6 t160 -4 v36 h-320z\" fill=\"#c4572e\"/><g transform=\"translate(130 70)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"16\" fill=\"#e9d8c4\" stroke=\"#8c6d52\" stroke-width=\"2\"/><circle cx=\"-26\" cy=\"-4\" r=\"9\" fill=\"#e9d8c4\" stroke=\"#8c6d52\" stroke-width=\"2\"/><circle cx=\"-29\" cy=\"-6\" r=\"1.8\" fill=\"#2b2622\"/><path d=\"M-18 14 v6 M-6 15 v6 M6 15 v6 M18 14 v6\" stroke=\"#8c6d52\" stroke-width=\"4\" stroke-linecap=\"round\"/></g></svg>",
+   "source": {
+    "name": "ScienceDaily（Penn State 新聞稿）",
+    "title": "One of Earth's Toughest Creatures Could Survive on Mars for Over 1,000 Years",
+    "date": "2026-12-18",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Tiny Animals That Could Live on Mars",
+     "en": "Tardigrades are very small animals. People call them water bears. Scientists in the US and Europe put almost 6,000 of them in soil like the soil on Mars. The animals were dry and sleeping. The study shows they could **survive** on the red **planet** for more than 1,000 years. But light from the sun is **dangerous** for them, so they need protection from it.",
+     "zh": "水熊蟲是很小的動物。美國和歐洲的科學家把近六千隻乾燥、休眠中的水熊蟲放進模擬火星的土壤。研究顯示，只要擋住太陽的紫外線，牠們可能在火星上活一千年以上。",
+     "words": [
+      {
+       "w": "survive",
+       "ipa": "/sərˈvaɪv/",
+       "pos": "v.",
+       "zh": "活下來、存活",
+       "en": "to stay alive",
+       "emoji": "💪"
+      },
+      {
+       "w": "planet",
+       "ipa": "/ˈplænɪt/",
+       "pos": "n.",
+       "zh": "行星",
+       "en": "a large round thing that moves around a star, like Earth",
+       "emoji": "🪐"
+      },
+      {
+       "w": "dangerous",
+       "ipa": "/ˈdeɪndʒərəs/",
+       "pos": "adj.",
+       "zh": "危險的",
+       "en": "able to hurt you",
+       "emoji": "⚠️"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Water Bears vs. Mars",
+     "en": "In a new study, scientists tested whether tardigrades, **tiny** animals also called water bears, could live on Mars. They put nearly 6,000 dried tardigrades in fake Martian **soil** and exposed them to UV **radiation** for 28 days. The thin Martian air did not hurt them, perhaps because it has very little **oxygen**. They could live on Mars for more than 1,000 years if they stay asleep and are protected from UV light. Waking up again would be much harder.",
+     "zh": "科學家把近六千隻乾燥的水熊蟲放進模擬火星土壤，照射紫外線 28 天。稀薄的火星空氣沒有傷到牠們，可能因為氧氣很少。只要保持休眠又擋住紫外線，牠們可在火星活一千年以上，但要「醒來」就難得多。",
+     "words": [
+      {
+       "w": "tiny",
+       "ipa": "/ˈtaɪni/",
+       "pos": "adj.",
+       "zh": "極小的",
+       "en": "very, very small",
+       "emoji": "🔬"
+      },
+      {
+       "w": "soil",
+       "ipa": "/sɔɪl/",
+       "pos": "n.",
+       "zh": "土壤",
+       "en": "the top layer of the ground where plants grow",
+       "emoji": "🌱"
+      },
+      {
+       "w": "radiation",
+       "ipa": "/ˌreɪdiˈeɪʃən/",
+       "pos": "n.",
+       "zh": "輻射",
+       "en": "energy that comes from the sun or other sources and can harm living things",
+       "emoji": "☢️"
+      },
+      {
+       "w": "oxygen",
+       "ipa": "/ˈɑːksɪdʒən/",
+       "pos": "n.",
+       "zh": "氧氣",
+       "en": "the gas in the air that people need to breathe",
+       "emoji": "🫁"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "261215075930-htm",
+   "tag": "動物 Animals",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"綠色青蛙跳起露出藍色腿部插圖\"><rect width=\"320\" height=\"110\" fill=\"#e7f3e4\"/><rect y=\"92\" width=\"320\" height=\"18\" fill=\"#7fb069\"/><path d=\"M40 92 q10 -40 4 -70 M60 92 q-6 -30 6 -56 M270 92 q8 -34 0 -62\" stroke=\"#4f8a3a\" stroke-width=\"5\" fill=\"none\"/><g transform=\"translate(160 56)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"20\" fill=\"#5bb04a\"/><circle cx=\"-14\" cy=\"-18\" r=\"7\" fill=\"#5bb04a\"/><circle cx=\"14\" cy=\"-18\" r=\"7\" fill=\"#5bb04a\"/><circle cx=\"-14\" cy=\"-19\" r=\"3\" fill=\"#2b2622\"/><circle cx=\"14\" cy=\"-19\" r=\"3\" fill=\"#2b2622\"/><path d=\"M-26 10 l-30 22 M26 10 l30 22\" stroke=\"#3a7bd5\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-10 6 q10 6 20 0\" stroke=\"#e8c547\" stroke-width=\"3\" fill=\"none\"/></g></svg>",
+   "source": {
+    "name": "ScienceDaily（紐卡索大學新聞稿）",
+    "title": "This Australian Frog Has a Hidden Color-Shifting Superpower",
+    "date": "2026-12-17",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "A Frog With a Secret Color",
+     "en": "The green and golden bell frog lives in Australia. It is an **endangered** animal. A scientist found that the skin on its legs changes color. From one side it looks blue, and from another side it looks green. When the frog jumps, the blue color suddenly appears. This may **frighten** animals that want to eat it.",
+     "zh": "澳洲的綠金鈴蛙是瀕危動物。科學家發現牠腿上的皮膚會變色：從一邊看是藍色，從另一邊看是綠色。青蛙一跳，藍色就突然出現，可能會嚇到想吃牠的動物。",
+     "words": [
+      {
+       "w": "endangered",
+       "ipa": "/ɪnˈdeɪndʒərd/",
+       "pos": "adj.",
+       "zh": "瀕臨絕種的",
+       "en": "in danger of disappearing from the world",
+       "emoji": "🆘"
+      },
+      {
+       "w": "frighten",
+       "ipa": "/ˈfraɪtn/",
+       "pos": "v.",
+       "zh": "使害怕、嚇到",
+       "en": "to make someone feel afraid",
+       "emoji": "😱"
+      }
+     ]
+    },
+    "B1": {
+     "title": "The Frog That Flashes Blue",
+     "en": "A researcher at the University of Newcastle in Australia has found that the endangered green and golden bell frog has a hidden trick. The **skin** on the inside of its back legs changes between blue and green, depending on the **angle** you look from. These blue marks are usually hidden. When the frog moves or jumps, they appear in a sudden **flash**, which may surprise or distract **enemies**.",
+     "zh": "澳洲紐卡索大學的研究人員發現，瀕危的綠金鈴蛙大腿內側的皮膚，會隨觀看角度在藍色和綠色之間變化。這些藍色斑紋平常藏著，青蛙一動或一跳就突然閃現，可能讓天敵嚇一跳或分心。",
+     "words": [
+      {
+       "w": "skin",
+       "ipa": "/skɪn/",
+       "pos": "n.",
+       "zh": "皮膚",
+       "en": "the outer layer of a person's or animal's body",
+       "emoji": "🖐️"
+      },
+      {
+       "w": "angle",
+       "ipa": "/ˈæŋɡəl/",
+       "pos": "n.",
+       "zh": "角度",
+       "en": "the direction from which you look at something",
+       "emoji": "📐"
+      },
+      {
+       "w": "flash",
+       "ipa": "/flæʃ/",
+       "pos": "n.",
+       "zh": "閃現、一閃",
+       "en": "a sudden short burst of light or color",
+       "emoji": "⚡"
+      },
+      {
+       "w": "enemy",
+       "ipa": "/ˈenəmi/",
+       "pos": "n.",
+       "zh": "敵人、天敵",
+       "en": "someone or something that attacks you",
+       "emoji": "🐍",
+       "forms": [
+        "enemies"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ex-philippine-vice-president-a",
+   "tag": "菲律賓 Philippines",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"議會建築與法槌插圖\"><rect width=\"320\" height=\"110\" fill=\"#eef1f7\"/><path d=\"M90 40 L160 14 L230 40 Z\" fill=\"#c9d3e6\" stroke=\"#6b7a99\" stroke-width=\"2\"/><rect x=\"96\" y=\"40\" width=\"128\" height=\"8\" fill=\"#b4c0d8\"/><g fill=\"#fff\" stroke=\"#6b7a99\" stroke-width=\"2\"><rect x=\"104\" y=\"50\" width=\"12\" height=\"40\"/><rect x=\"134\" y=\"50\" width=\"12\" height=\"40\"/><rect x=\"164\" y=\"50\" width=\"12\" height=\"40\"/><rect x=\"194\" y=\"50\" width=\"12\" height=\"40\"/></g><rect x=\"88\" y=\"90\" width=\"144\" height=\"10\" fill=\"#b4c0d8\"/><g transform=\"translate(268 70) rotate(-30)\"><rect x=\"-20\" y=\"-8\" width=\"40\" height=\"16\" rx=\"3\" fill=\"#8a5a3c\"/><rect x=\"-3\" y=\"8\" width=\"6\" height=\"30\" fill=\"#a8744f\"/></g><rect x=\"246\" y=\"96\" width=\"44\" height=\"6\" rx=\"2\" fill=\"#8a5a3c\"/></svg>",
+   "source": {
+    "name": "AP（PBS NewsHour 轉載）",
+    "title": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
+    "date": "2026-12-18",
+    "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest"
+   },
+   "levels": {
+    "A2": {
+     "title": "A Leader Loses Her Job",
+     "en": "Sara Duterte was the vice president of the Philippines. On Thursday, a special **court** in the Senate said she was guilty. It said she had a lot of **wealth** and could not explain where it came from. She lost her job, and she can never work for the government again. On Friday, she asked her supporters to stay **peaceful** and not to protest.",
+     "zh": "菲律賓副總統莎拉．杜特蒂週四被參議院彈劾法庭判定有罪，原因是她無法說明財產來源。她被免職，而且永遠不能再擔任公職。週五她呼籲支持者保持和平、不要抗議。",
+     "words": [
+      {
+       "w": "court",
+       "ipa": "/kɔːrt/",
+       "pos": "n.",
+       "zh": "法庭",
+       "en": "a place where a judge decides if someone did something wrong",
+       "emoji": "⚖️"
+      },
+      {
+       "w": "wealth",
+       "ipa": "/welθ/",
+       "pos": "n.",
+       "zh": "財富",
+       "en": "a large amount of money or things you own",
+       "emoji": "💰"
+      },
+      {
+       "w": "peaceful",
+       "ipa": "/ˈpiːsfəl/",
+       "pos": "adj.",
+       "zh": "和平的、平靜的",
+       "en": "calm and without fighting",
+       "emoji": "🕊️"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Philippine Vice President Removed",
+     "en": "The Philippine Senate, acting as a special court, has found former Vice President Sara Duterte **guilty** of having unexplained wealth. She was **removed** from office and can never hold a government job again. Duterte, the daughter of former President Rodrigo Duterte, said she would accept the decision. She asked her **supporters** not to protest because it could lead to **violence**.",
+     "zh": "菲律賓參議院以彈劾法庭身分，判定前副總統莎拉．杜特蒂「財產來源不明」罪名成立，將她免職並終身禁止擔任公職。她是前總統羅德里戈．杜特蒂的女兒，表示會接受裁決，並請支持者不要抗議，以免引發暴力。",
+     "words": [
+      {
+       "w": "guilty",
+       "ipa": "/ˈɡɪlti/",
+       "pos": "adj.",
+       "zh": "有罪的",
+       "en": "having done something wrong or against the law",
+       "emoji": "👎"
+      },
+      {
+       "w": "remove",
+       "ipa": "/rɪˈmuːv/",
+       "pos": "v.",
+       "zh": "免除（職務）、移除",
+       "en": "to take someone out of a job or place",
+       "emoji": "🚪",
+       "forms": [
+        "removed"
+       ]
+      },
+      {
+       "w": "supporter",
+       "ipa": "/səˈpɔːrtər/",
+       "pos": "n.",
+       "zh": "支持者",
+       "en": "a person who likes and helps a leader or team",
+       "emoji": "📣",
+       "forms": [
+        "supporters"
+       ]
+      },
+      {
+       "w": "violence",
+       "ipa": "/ˈvaɪələns/",
+       "pos": "n.",
+       "zh": "暴力",
+       "en": "actions that hurt people",
+       "emoji": "💥"
+      }
+     ]
+    },
+    "B2": {
+     "title": "Duterte Accepts Removal but Calls It Political",
+     "en": "Sara Duterte has accepted the Senate's decision to remove her from office after it found her guilty of amassing unexplained wealth, and she urged supporters not to take to the streets. She is the highest official in Philippine history to lose a post through impeachment. The ruling ends her plan to run for president in 2028. Duterte was President Marcos's running mate in 2022, but their **alliance** collapsed and the two powerful families became **rivals**. She now says she will focus on fighting **corruption** among politicians.",
+     "zh": "莎拉．杜特蒂接受參議院因「累積不明財產」將她免職的裁決，並呼籲支持者不要上街。她是菲律賓史上因彈劾而下台的最高層官員，2028 年參選總統的計畫也因此落空。她 2022 年曾是馬可仕的副手搭檔，後來聯盟破裂，兩大家族成為對手。她說今後要專心對抗政客的貪腐。",
+     "words": [
+      {
+       "w": "alliance",
+       "ipa": "/əˈlaɪəns/",
+       "pos": "n.",
+       "zh": "聯盟、結盟",
+       "en": "an agreement between people or groups to work together",
+       "emoji": "🤝"
+      },
+      {
+       "w": "rival",
+       "ipa": "/ˈraɪvəl/",
+       "pos": "n.",
+       "zh": "對手、競爭者",
+       "en": "a person or group you compete against",
+       "emoji": "🥊",
+       "forms": [
+        "rivals"
+       ]
+      },
+      {
+       "w": "corruption",
+       "ipa": "/kəˈrʌpʃən/",
+       "pos": "n.",
+       "zh": "貪腐",
+       "en": "dishonest behavior by people in power, often for money",
+       "emoji": "💸"
+      }
+     ]
+    },
+    "C1": {
+     "title": "A Verdict That Reshapes Philippine Politics",
+     "en": "Sara Duterte, who was removed as vice president after the Senate found her guilty of amassing unexplained wealth, says she will respect the **verdict** while insisting the office was stolen from her. The ruling, which also bars her from public office for life, derails her plans for a 2028 presidential bid and deepens a bitter rivalry between two of the country's most powerful political **clans**. Duterte accuses the Marcos administration of **persecuting** her allies in the Senate; four senators friendly to her have been arrested or gone into hiding. Marcos, for his part, declared that the country's institutions had prevailed.",
+     "zh": "莎拉．杜特蒂因累積不明財產遭參議院判有罪而被免去副總統職務，她說會尊重裁決，但堅稱職位是被「偷走」的。裁決也讓她終身不得擔任公職，打亂她 2028 年參選總統的計畫，並加深兩大政治家族的激烈對立。她指控馬可仕政府迫害她在參議院的盟友；已有四名友好參議員被捕或躲藏。馬可仕則說，國家的體制勝出了。",
+     "words": [
+      {
+       "w": "verdict",
+       "ipa": "/ˈvɜːrdɪkt/",
+       "pos": "n.",
+       "zh": "裁決、判決",
+       "en": "a decision made by a court or jury at the end of a trial",
+       "emoji": "⚖️"
+      },
+      {
+       "w": "clan",
+       "ipa": "/klæn/",
+       "pos": "n.",
+       "zh": "家族、氏族（勢力）",
+       "en": "a large family or group with shared interests and power",
+       "emoji": "👪",
+       "forms": [
+        "clans"
+       ]
+      },
+      {
+       "w": "persecute",
+       "ipa": "/ˈpɜːrsɪkjuːt/",
+       "pos": "v.",
+       "zh": "迫害",
+       "en": "to treat someone unfairly or cruelly, especially for political reasons",
+       "emoji": "🎯",
+       "forms": [
+        "persecuting"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "trump-threatens-to-pull-u-s-tr",
+   "tag": "美國・南韓 US–South Korea",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"兩國談判桌與頭盔插圖\"><rect width=\"320\" height=\"110\" fill=\"#f3efe6\"/><rect x=\"70\" y=\"62\" width=\"180\" height=\"12\" rx=\"4\" fill=\"#9b7653\"/><rect x=\"84\" y=\"74\" width=\"8\" height=\"28\" fill=\"#7a5c40\"/><rect x=\"228\" y=\"74\" width=\"8\" height=\"28\" fill=\"#7a5c40\"/><circle cx=\"110\" cy=\"40\" r=\"12\" fill=\"#5c6b8a\"/><rect x=\"96\" y=\"52\" width=\"28\" height=\"12\" rx=\"4\" fill=\"#5c6b8a\"/><circle cx=\"210\" cy=\"40\" r=\"12\" fill=\"#8a5c5c\"/><rect x=\"196\" y=\"52\" width=\"28\" height=\"12\" rx=\"4\" fill=\"#8a5c5c\"/><path d=\"M146 56 a14 12 0 0 1 28 0 z\" fill=\"#6b7d4f\"/><rect x=\"142\" y=\"55\" width=\"36\" height=\"4\" fill=\"#556340\"/><circle cx=\"40\" cy=\"30\" r=\"10\" fill=\"#fff\" stroke=\"#c94c4c\" stroke-width=\"3\"/><path d=\"M276 22 h28 v18 h-28 z\" fill=\"#fff\" stroke=\"#3d5a9c\" stroke-width=\"2\"/></svg>",
+   "source": {
+    "name": "AP（PBS NewsHour 轉載）",
+    "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+    "date": "2026-12-18",
+    "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+   },
+   "levels": {
+    "B2": {
+     "title": "Trump Links US Troops in Korea to a Trade Deal",
+     "en": "President Trump has warned that the US could pull its roughly 28,500 troops out of South Korea unless Seoul reaches a deal on trade and military costs. At a meeting with South Korean President Lee Jae Myung, he said South Korea had received military protection at little cost while the US ran large deficits. Speaking through an **interpreter**, Lee said South Korea is moving toward raising defense spending to 3.5% of its GDP. Trump also said he plans to meet North Korean leader Kim Jong Un sometime next year, although Kim has seemed **reluctant** to restart talks with Washington.",
+     "zh": "川普警告，若南韓不在貿易和軍費上達成協議，美國可能撤走駐韓約 2 萬 8500 名士兵。他與南韓總統李在明會面時說，南韓用很少的代價得到軍事保護，美國卻有大量逆差。李在明透過口譯表示，南韓正朝把國防支出提高到 GDP 的 3.5% 邁進。川普也說明年想見金正恩，但金正恩似乎不太想恢復對話。",
+     "words": [
+      {
+       "w": "interpreter",
+       "ipa": "/ɪnˈtɜːrprɪtər/",
+       "pos": "n.",
+       "zh": "口譯員",
+       "en": "a person who changes spoken words from one language into another",
+       "emoji": "🗣️"
+      },
+      {
+       "w": "reluctant",
+       "ipa": "/rɪˈlʌktənt/",
+       "pos": "adj.",
+       "zh": "不情願的",
+       "en": "not wanting to do something",
+       "emoji": "😒"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Trump's Sharpest Warning to Seoul Yet",
+     "en": "In his most explicit warning yet, President Trump told South Korean President Lee Jae Myung that the US might withdraw its roughly 28,500 troops from the Korean **peninsula** unless Seoul agrees to a deal on trade and military costs. The **ultimatum** reflects Trump's complaint that South Korea gets American protection at little cost while the US runs deficits; asked about the threat from North Korea, he said Seoul should take that into account. Lee replied that South Korea is moving toward spending 3.5% of GDP on defense. Trump added that he hopes to meet Kim Jong Un next year, which would be their first face-to-face meeting in more than seven years.",
+     "zh": "川普對南韓總統李在明發出至今最明確的警告：若首爾不在貿易與軍費上讓步，美國可能把約 2 萬 8500 名士兵撤出朝鮮半島。這個最後通牒反映他一貫的不滿——南韓花很少錢就得到美國保護，美國卻承受逆差；被問到北韓威脅時，他說南韓應該自己考慮。李在明回應說，南韓正朝國防支出占 GDP 3.5% 邁進。川普還說希望明年和金正恩見面，那將是兩人七年多來首次面對面。",
+     "words": [
+      {
+       "w": "peninsula",
+       "ipa": "/pəˈnɪnsələ/",
+       "pos": "n.",
+       "zh": "半島",
+       "en": "a piece of land almost surrounded by water",
+       "emoji": "🗺️"
+      },
+      {
+       "w": "ultimatum",
+       "ipa": "/ˌʌltɪˈmeɪtəm/",
+       "pos": "n.",
+       "zh": "最後通牒",
+       "en": "a final demand, with a threat if it is not met",
+       "emoji": "⏳",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "somali-refugees-without-perman",
+   "tag": "美國 United States",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"行李箱與文件插圖\"><rect width=\"320\" height=\"110\" fill=\"#eaf2f8\"/><rect y=\"96\" width=\"320\" height=\"14\" fill=\"#c7d7e4\"/><rect x=\"100\" y=\"44\" width=\"70\" height=\"52\" rx=\"6\" fill=\"#4a90c2\"/><rect x=\"122\" y=\"34\" width=\"26\" height=\"12\" rx=\"4\" fill=\"none\" stroke=\"#2f6d99\" stroke-width=\"4\"/><path d=\"M100 70 h70\" stroke=\"#2f6d99\" stroke-width=\"3\"/><g transform=\"translate(196 40)\"><rect width=\"50\" height=\"60\" fill=\"#fff\" stroke=\"#8aa4b8\" stroke-width=\"2\"/><path d=\"M8 14 h34 M8 24 h34 M8 34 h26\" stroke=\"#8aa4b8\" stroke-width=\"3\"/><circle cx=\"36\" cy=\"48\" r=\"7\" fill=\"none\" stroke=\"#c94c4c\" stroke-width=\"3\"/></g><path d=\"M40 30 l14 -8 l14 8\" stroke=\"#4a90c2\" stroke-width=\"3\" fill=\"none\"/></svg>",
+   "source": {
+    "name": "AP（PBS NewsHour 轉載）",
+    "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+    "date": "2026-12-18",
+    "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+   },
+   "levels": {
+    "B2": {
+     "title": "US Moves to Deport Some Somali Refugees",
+     "en": "US Secretary of State Marco Rubio has decided that Somali **refugees** who have not become permanent residents can be deported. The decision lets the Department of Homeland Security begin removal cases against them. More than 150,000 Somalis have come to the US as refugees since 1991, and about 4,400 of them have not qualified for green cards, which give permanent **residence**. The State Department pointed to a terrorist threat from Somalia and claimed that Somali refugees rely heavily on federal **welfare** and that money from benefits **fraud** is sent to Somalia.",
+     "zh": "美國國務卿盧比歐決定，尚未取得永久居留身分的索馬利亞難民可被遣返，國土安全部可對他們展開驅逐程序。1991 年以來有 15 萬多名索馬利亞人以難民身分入境，其中約 4400 人沒有取得綠卡。國務院以來自索馬利亞的恐怖威脅為由，並聲稱索馬利亞難民大量使用聯邦福利，福利詐騙的錢被匯回索馬利亞。",
+     "words": [
+      {
+       "w": "refugee",
+       "ipa": "/ˌrefjuˈdʒiː/",
+       "pos": "n.",
+       "zh": "難民",
+       "en": "a person who has to leave their country because of war or danger",
+       "emoji": "🧳",
+       "forms": [
+        "refugees"
+       ]
+      },
+      {
+       "w": "residence",
+       "ipa": "/ˈrezɪdəns/",
+       "pos": "n.",
+       "zh": "居留（權）、居住",
+       "en": "the legal right to live in a country",
+       "emoji": "🏠"
+      },
+      {
+       "w": "welfare",
+       "ipa": "/ˈwelfer/",
+       "pos": "n.",
+       "zh": "社會福利",
+       "en": "money or help that the government gives people in need",
+       "emoji": "🤲"
+      },
+      {
+       "w": "fraud",
+       "ipa": "/frɔːd/",
+       "pos": "n.",
+       "zh": "詐騙",
+       "en": "the crime of tricking people to get money",
+       "emoji": "🕵️"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Rubio Clears the Way for Somali Deportations",
+     "en": "Secretary of State Marco Rubio has determined that Somali refugees who have not obtained permanent residency pose a potential national security threat, clearing the way for their deportation. The decision, which Rubio made on Friday, allows the Department of Homeland Security to begin removal proceedings against all such refugees. The department, which said roughly 4,400 of the more than 150,000 Somalis admitted since 1991 lack green cards, **cited** a persistent terrorist threat **emanating** from Somalia but did not spell out the serious adverse foreign policy consequences it claimed. The move follows repeated attacks by President Trump on Somalis, particularly in Minnesota.",
+     "zh": "國務卿盧比歐認定，未取得永久居留權的索馬利亞難民可能威脅國家安全，為遣返鋪路。這項週五作出的決定，讓國土安全部可對所有這類難民展開驅逐程序。國務院說，1991 年以來入境的 15 萬多名索馬利亞人中約 4400 人沒有綠卡，並以源自索馬利亞的持續恐怖威脅為由，卻沒有說明所謂「嚴重不利的外交後果」是什麼。川普過去也多次抨擊索馬利亞人，尤其是明尼蘇達州的社群。",
+     "words": [
+      {
+       "w": "cite",
+       "ipa": "/saɪt/",
+       "pos": "v.",
+       "zh": "引用、舉出（作為理由）",
+       "en": "to mention something as a reason or example",
+       "emoji": "📌",
+       "forms": [
+        "cited"
+       ]
+      },
+      {
+       "w": "emanate",
+       "ipa": "/ˈeməneɪt/",
+       "pos": "v.",
+       "zh": "源自、發出",
+       "en": "to come from a particular place or source",
+       "emoji": "🌫️",
+       "est": true,
+       "forms": [
+        "emanating"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "Dune: Part Three",
+   "zh_title": "沙丘：第三部",
+   "genre": "科幻 Sci-fi",
+   "release": "2026-12-18",
+   "meta": "導演 Denis Villeneuve・提摩西．夏勒梅、千黛亞",
+   "plot_zh": "保羅成為帝國皇帝後，不斷看見帝國崩潰的預象，並被捲入一場陰謀。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"沙漠與夕陽插圖\"><defs><linearGradient id=\"g1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f3b562\"/><stop offset=\"1\" stop-color=\"#e07b39\"/></linearGradient></defs><rect width=\"96\" height=\"132\" fill=\"url(#g1)\"/><circle cx=\"62\" cy=\"40\" r=\"14\" fill=\"#fff1c9\"/><path d=\"M0 92 q30 -24 60 -4 t36 -6 v50 h-96z\" fill=\"#c9783a\"/><path d=\"M0 110 q34 -18 70 0 t26 -4 v26 h-96z\" fill=\"#a85a2a\"/></svg>",
+   "lines": [
+    {
+     "en": "I'm not afraid to die. But I must not die yet.",
+     "zh": "我不怕死，但我現在還不能死。",
+     "speaker": "保羅（提摩西．夏勒梅）"
+    },
+    {
+     "en": "I would name him Leto, so he would have the wisdom of his grandfather.",
+     "zh": "我會叫他雷托，讓他擁有祖父的智慧。",
+     "speaker": "姜妮（千黛亞）"
+    }
+   ],
+   "source": "官方預告片，引自 Gulf News 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "die",
+      "ipa": "/daɪ/",
+      "pos": "v.",
+      "zh": "死、死亡"
+     },
+     {
+      "w": "wisdom",
+      "ipa": "/ˈwɪzdəm/",
+      "pos": "n.",
+      "zh": "智慧",
+      "note": "（wise 有智慧的）"
+     }
+    ],
+    "B1": [
+     {
+      "w": "name",
+      "ipa": "/neɪm/",
+      "pos": "v.",
+      "zh": "給…取名",
+      "note": "（name him Leto 給他取名雷托；名詞 name 是 A1）"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "zh_title": "復仇者聯盟：末日",
+   "genre": "超級英雄 Superhero",
+   "release": "2026-12-18",
+   "meta": "導演 羅素兄弟・小勞勃．道尼、克里斯．伊凡、克里斯．漢斯沃",
+   "plot_zh": "多重宇宙正在崩塌，各個宇宙的英雄聯手對抗毀滅博士。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"宇宙漩渦插圖\"><rect width=\"96\" height=\"132\" fill=\"#211a3d\"/><g fill=\"none\" stroke-width=\"3\"><circle cx=\"48\" cy=\"62\" r=\"34\" stroke=\"#6b4fc9\"/><circle cx=\"48\" cy=\"62\" r=\"24\" stroke=\"#9b7bf0\"/><circle cx=\"48\" cy=\"62\" r=\"13\" stroke=\"#c9b6ff\"/></g><circle cx=\"48\" cy=\"62\" r=\"5\" fill=\"#fff\"/><path d=\"M10 120 l14 -18 l6 8 l12 -16\" stroke=\"#ff8a5c\" stroke-width=\"2\" fill=\"none\"/><g fill=\"#fff\"><circle cx=\"14\" cy=\"16\" r=\"1.5\"/><circle cx=\"80\" cy=\"22\" r=\"1.5\"/><circle cx=\"84\" cy=\"108\" r=\"1.5\"/><circle cx=\"20\" cy=\"88\" r=\"1\"/></g></svg>",
+   "lines": [
+    {
+     "en": "Every choice has consequences.",
+     "zh": "每個選擇都有後果。",
+     "speaker": "毀滅博士（小勞勃．道尼）"
+    },
+    {
+     "en": "Something's coming. Something we may not be able to deter.",
+     "zh": "有東西要來了，一個我們可能無法阻止的東西。",
+     "speaker": "毀滅博士（旁白）"
+    }
+   ],
+   "source": "Disney+ 預告短片（The Disney Scoop 報導）與 7 月官方預告（9to5Marvel 整理）。",
+   "words": {
+    "A2": [
+     {
+      "w": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n.",
+      "zh": "選擇",
+      "note": "（動詞 choose）"
+     },
+     {
+      "w": "consequence",
+      "ipa": "/ˈkɑːnsəkwens/",
+      "pos": "n.",
+      "zh": "後果、結果",
+      "match": "consequences"
+     }
+    ],
+    "B1": [
+     {
+      "w": "able",
+      "ipa": "/ˈeɪbəl/",
+      "pos": "adj.",
+      "zh": "能夠的",
+      "note": "（be able to do = can）"
+     }
+    ],
+    "C1": [
+     {
+      "w": "deter",
+      "ipa": "/dɪˈtɜːr/",
+      "pos": "v.",
+      "zh": "嚇阻、阻止",
+      "note": "（deterrence 嚇阻力）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Debut",
+   "genre": "音樂喜劇 Musical",
+   "release": "2026-12-11",
+   "meta": "導演 Jesse Eisenberg・茱莉安．摩爾、保羅．吉亞麥提、荷莉．貝利",
+   "plot_zh": "一位害羞的新澤西家庭主婦拿到音樂劇配角，被嚴厲的導演逼到極限。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"舞台布幕與聚光燈插圖\"><rect width=\"96\" height=\"132\" fill=\"#2a1a22\"/><polygon points=\"48,0 20,118 76,118\" fill=\"#fff3c4\" opacity=\".35\"/><ellipse cx=\"48\" cy=\"118\" rx=\"30\" ry=\"6\" fill=\"#fff3c4\" opacity=\".6\"/><path d=\"M0 0 h30 c-6 40 -2 80 -8 132 h-22z\" fill=\"#b8243a\"/><path d=\"M96 0 h-30 c6 40 2 80 8 132 h22z\" fill=\"#b8243a\"/><rect width=\"96\" height=\"12\" fill=\"#8e1a2c\"/><rect y=\"118\" width=\"96\" height=\"14\" fill=\"#5a3a2a\"/></svg>",
+   "lines": [
+    {
+     "en": "Rent's due.",
+     "zh": "該交房租了。（Rent 也是一齣著名音樂劇的名字，這是雙關）",
+     "speaker": "茱莉安．摩爾（飾 Mona）"
+    },
+    {
+     "en": "Can I make a confession? I hate musicals.",
+     "zh": "我可以坦白一件事嗎？我討厭音樂劇。",
+     "speaker": "預告中的一句（報導沒說是誰）"
+    }
+   ],
+   "source": "官方預告片，引自 Slant Magazine 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "rent",
+      "ipa": "/rent/",
+      "pos": "n.",
+      "zh": "房租"
+     },
+     {
+      "w": "hate",
+      "ipa": "/heɪt/",
+      "pos": "v.",
+      "zh": "討厭、恨"
+     }
+    ],
+    "B2": [
+     {
+      "w": "confession",
+      "ipa": "/kənˈfeʃən/",
+      "pos": "n.",
+      "zh": "坦白、告白",
+      "note": "（make a confession 坦白）"
+     },
+     {
+      "w": "musical",
+      "ipa": "/ˈmjuːzɪkəl/",
+      "pos": "n.",
+      "zh": "音樂劇",
+      "note": "（形容詞是「音樂的」）",
+      "match": "musicals"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Forrest Gump",
+   "zh_title": "阿甘正傳",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1994,
+   "meta": "導演 Robert Zemeckis・湯姆．漢克斯、莎莉．菲爾德",
+   "plot_zh": "一個單純善良的男人，意外走過美國幾十年的大事。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"一盒巧克力插圖\"><rect width=\"96\" height=\"132\" fill=\"#f6e3d3\"/><rect x=\"10\" y=\"38\" width=\"76\" height=\"58\" rx=\"6\" fill=\"#8a4b2a\"/><rect x=\"16\" y=\"44\" width=\"64\" height=\"46\" rx=\"4\" fill=\"#f2d9b8\"/><g fill=\"#5a2e16\"><circle cx=\"28\" cy=\"56\" r=\"7\"/><circle cx=\"48\" cy=\"56\" r=\"7\"/><circle cx=\"68\" cy=\"56\" r=\"7\"/><circle cx=\"28\" cy=\"78\" r=\"7\"/><circle cx=\"48\" cy=\"78\" r=\"7\"/></g><rect x=\"61\" y=\"71\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#7a3f1e\"/><path d=\"M30 24 q18 -14 36 0\" stroke=\"#d9572b\" stroke-width=\"4\" fill=\"none\"/></svg>",
+   "lines": [
+    {
+     "en": "My momma always said, ‘Life was like a box of chocolates. You never know what you're gonna get.’",
+     "zh": "我媽媽常說：『人生就像一盒巧克力，你永遠不知道下一顆是什麼味道。』",
+     "speaker": "阿甘（湯姆．漢克斯）"
+    }
+   ],
+   "source": "電影原句，引自 No Film School 專文。",
+   "words": {
+    "A2": [
+     {
+      "w": "gonna",
+      "ipa": "/ˈɡʌnə/",
+      "pos": "口語",
+      "zh": "= going to（將要）",
+      "note": "只用在說話或很隨意的文字裡，正式寫作要寫 going to。這句的 you're gonna get 就是 you are going to get（你會拿到）",
+      "est": true
+     },
+     {
+      "w": "momma",
+      "ipa": "/ˈmɑːmə/",
+      "pos": "n.",
+      "zh": "媽媽",
+      "note": "（美國南方口語，一般寫 mom 或 mama）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Godfather",
+   "zh_title": "教父",
+   "genre": "犯罪 Crime",
+   "classic": true,
+   "year": 1972,
+   "meta": "導演 Francis Ford Coppola・馬龍．白蘭度、艾爾．帕西諾",
+   "plot_zh": "黑手黨家族首領維托．柯里昂老去，小兒子麥可一步步接掌家族。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"一朵紅玫瑰插圖\"><rect width=\"96\" height=\"132\" fill=\"#1b1615\"/><path d=\"M48 70 C46 92 50 108 47 126\" stroke=\"#3f7a3a\" stroke-width=\"4\" fill=\"none\"/><path d=\"M48 96 c-14 -10 -22 -4 -24 2 c10 2 18 2 24 -2z\" fill=\"#4f9a4f\"/><circle cx=\"48\" cy=\"52\" r=\"20\" fill=\"#b3192f\"/><path d=\"M36 50 q12 -16 24 0 q-12 8 -24 0z\" fill=\"#8e1226\"/><path d=\"M40 56 q8 -10 16 0\" stroke=\"#d9405a\" stroke-width=\"3\" fill=\"none\"/></svg>",
+   "lines": [
+    {
+     "en": "I'm gonna make him an offer he can't refuse.",
+     "zh": "我會給他一個他無法拒絕的條件。",
+     "speaker": "維托．柯里昂（馬龍．白蘭度）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 2 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "offer",
+      "ipa": "/ˈɔːfər/",
+      "pos": "n.",
+      "zh": "提議、條件",
+      "note": "（make sb an offer 向某人提出條件）"
+     }
+    ],
+    "B1": [
+     {
+      "w": "refuse",
+      "ipa": "/rɪˈfjuːz/",
+      "pos": "v.",
+      "zh": "拒絕"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Cool Hand Luke",
+   "zh_title": "鐵窗喋血",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1967,
+   "meta": "導演 Stuart Rosenberg・保羅．紐曼",
+   "plot_zh": "一個不肯屈服的囚犯，在美國南方的勞改營裡一再反抗。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"烈日與鐵絲網插圖\"><rect width=\"96\" height=\"132\" fill=\"#f4d58d\"/><circle cx=\"70\" cy=\"28\" r=\"16\" fill=\"#f08a24\"/><rect y=\"92\" width=\"96\" height=\"40\" fill=\"#c99a5b\"/><g stroke=\"#5b5550\" stroke-width=\"1.5\"><path d=\"M0 50 l42 42 M14 50 l42 42 M28 50 l42 42 M42 50 l42 42 M56 50 l40 40 M70 50 l26 26\"/><path d=\"M96 50 l-42 42 M82 50 l-42 42 M68 50 l-42 42 M54 50 l-42 42 M40 50 l-40 40 M26 50 l-26 26\"/></g><rect x=\"0\" y=\"46\" width=\"96\" height=\"4\" fill=\"#5b5550\"/></svg>",
+   "lines": [
+    {
+     "en": "What we've got here is failure to communicate.",
+     "zh": "我們這裡的問題，就是無法溝通。",
+     "speaker": "典獄長（史特洛瑟．馬丁）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 11 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "communicate",
+      "ipa": "/kəˈmjuːnɪkeɪt/",
+      "pos": "v.",
+      "zh": "溝通"
+     }
+    ],
+    "B1": [
+     {
+      "w": "failure",
+      "ipa": "/ˈfeɪljər/",
+      "pos": "n.",
+      "zh": "失敗、未能做到",
+      "note": "（failure to do 沒能做到某事）"
+     }
+    ]
+   }
+  },
+  {
+   "title": "All About Eve",
+   "zh_title": "彗星美人",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1950,
+   "meta": "導演 Joseph L. Mankiewicz・貝蒂．戴維斯、安．巴克斯特",
+   "plot_zh": "一位年輕影迷接近百老匯大明星，背後其實另有野心。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"夜空與安全帶扣插圖\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><circle cx=\"70\" cy=\"24\" r=\"10\" fill=\"#f5e7b0\"/><circle cx=\"74\" cy=\"21\" r=\"9\" fill=\"#1f2747\"/><g fill=\"#fff\"><circle cx=\"16\" cy=\"18\" r=\"1.5\"/><circle cx=\"40\" cy=\"30\" r=\"1.2\"/><circle cx=\"26\" cy=\"44\" r=\"1\"/></g><path d=\"M0 104 q12 -14 24 0 t24 0 t24 0 t24 0 v28 h-96z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"64\" width=\"80\" height=\"12\" rx=\"4\" fill=\"#8a8fa3\"/><rect x=\"38\" y=\"58\" width=\"22\" height=\"24\" rx=\"4\" fill=\"#d9d9df\" stroke=\"#5b5f73\" stroke-width=\"2\"/><rect x=\"44\" y=\"66\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#5b5f73\"/></svg>",
+   "lines": [
+    {
+     "en": "Fasten your seatbelts. It's going to be a bumpy night.",
+     "zh": "繫好安全帶，今晚會很顛簸。",
+     "speaker": "瑪歌（貝蒂．戴維斯）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 9 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B1": [
+     {
+      "w": "fasten",
+      "ipa": "/ˈfæsən/",
+      "pos": "v.",
+      "zh": "繫緊、扣上",
+      "note": "（t 不發音）"
+     },
+     {
+      "w": "seatbelt",
+      "ipa": "/ˈsiːtbelt/",
+      "pos": "n.",
+      "zh": "安全帶",
+      "note": "（也寫作 seat belt）",
+      "est": true,
+      "match": "seatbelts"
+     }
+    ],
+    "B2": [
+     {
+      "w": "bumpy",
+      "ipa": "/ˈbʌmpi/",
+      "pos": "adj.",
+      "zh": "顛簸的",
+      "note": "（這裡是比喻：今晚不會平靜）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "On the Waterfront",
+   "zh_title": "岸上風雲",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1954,
+   "meta": "導演 Elia Kazan・馬龍．白蘭度",
+   "plot_zh": "前拳擊手在被黑道把持的碼頭工作，最後決定站出來作證。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"碼頭與起重機插圖\"><rect width=\"96\" height=\"132\" fill=\"#c9d3d9\"/><rect y=\"92\" width=\"96\" height=\"40\" fill=\"#5c7380\"/><path d=\"M0 100 q8 -4 16 0 t16 0 t16 0 t16 0 t16 0 t16 0\" stroke=\"#8fa6b2\" stroke-width=\"2\" fill=\"none\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"8\" fill=\"#6b5440\"/><g fill=\"#3a3a3a\"><rect x=\"60\" y=\"30\" width=\"6\" height=\"62\"/><rect x=\"30\" y=\"30\" width=\"60\" height=\"5\"/><rect x=\"34\" y=\"35\" width=\"2\" height=\"22\"/></g><rect x=\"30\" y=\"57\" width=\"10\" height=\"8\" fill=\"#b5651d\"/><g fill=\"#a14f2a\"><rect x=\"8\" y=\"70\" width=\"18\" height=\"14\"/><rect x=\"28\" y=\"74\" width=\"16\" height=\"10\" fill=\"#2f6b8a\"/></g></svg>",
+   "lines": [
+    {
+     "en": "You don't understand! I coulda had class. I coulda been a contender. I could've been somebody, instead of a bum…",
+     "zh": "你不懂！我本來可以有格調，本來可以當個爭冠者，本來可以出人頭地，而不是當個沒出息的人……",
+     "speaker": "泰瑞（馬龍．白蘭度）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 3 名（這裡節錄前半段）",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "understand",
+      "ipa": "/ˌʌndərˈstænd/",
+      "pos": "v.",
+      "zh": "懂、理解"
+     },
+     {
+      "w": "instead",
+      "ipa": "/ɪnˈsted/",
+      "pos": "adv.",
+      "zh": "代替、反而",
+      "note": "（instead of 而不是）"
+     },
+     {
+      "w": "somebody",
+      "ipa": "/ˈsʌmbədi/",
+      "pos": "pron.",
+      "zh": "某人；（口語）重要人物",
+      "note": "（be somebody 出人頭地）"
+     }
+    ],
+    "B2": [
+     {
+      "w": "bum",
+      "ipa": "/bʌm/",
+      "pos": "n.",
+      "zh": "遊民、沒出息的人",
+      "note": "（美式口語，不禮貌）"
+     },
+     {
+      "w": "coulda",
+      "ipa": "/ˈkʊdə/",
+      "pos": "口語",
+      "zh": "= could have（本來可以）",
+      "note": "只在說話裡這樣唸，寫作要寫 could have",
+      "est": true
+     }
+    ],
+    "C1": [
+     {
+      "w": "contender",
+      "ipa": "/kənˈtendər/",
+      "pos": "n.",
+      "zh": "競爭者、有望奪冠的人",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Wizard of Oz",
+   "zh_title": "綠野仙蹤",
+   "genre": "奇幻 Fantasy",
+   "classic": true,
+   "year": 1939,
+   "meta": "導演 Victor Fleming・茱蒂．嘉蘭",
+   "plot_zh": "堪薩斯農場女孩桃樂絲被龍捲風捲到奇幻國度，一路想辦法回家。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"龍捲風與農舍插圖\"><rect width=\"96\" height=\"132\" fill=\"#b9c4c9\"/><path d=\"M18 10 h60 l-12 18 h-36z M30 28 h36 l-9 16 h-18z M39 44 h18 l-6 16 h-6z M45 60 h6 l-2 18 h-2z\" fill=\"#6f7b80\"/><rect y=\"96\" width=\"96\" height=\"36\" fill=\"#c9b25a\"/><g stroke=\"#a8923f\" stroke-width=\"2\"><path d=\"M0 106 h96 M0 116 h96 M0 126 h96\"/></g><rect x=\"62\" y=\"80\" width=\"22\" height=\"16\" fill=\"#a94438\"/><path d=\"M59 80 l14 -10 l14 10z\" fill=\"#6b2b24\"/><rect x=\"70\" y=\"86\" width=\"6\" height=\"10\" fill=\"#3a2a20\"/></svg>",
+   "lines": [
+    {
+     "en": "Toto, I've a feeling we're not in Kansas anymore.",
+     "zh": "托托，我有種感覺，我們已經不在堪薩斯了。",
+     "speaker": "桃樂絲（茱蒂．嘉蘭）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 4 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "anymore",
+      "ipa": "/ˌeniˈmɔːr/",
+      "pos": "adv.",
+      "zh": "不再",
+      "note": "（not … anymore 已經不再…）"
+     }
+    ],
+    "B1": [
+     {
+      "w": "I've a feeling",
+      "ipa": "/aɪv ə ˈfiːlɪŋ/",
+      "pos": "phr.",
+      "zh": "我有種感覺",
+      "note": "（較老式的說法，現在多說 I have a feeling / I've got a feeling）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Jumanji: Open World",
+   "zh_title": "野蠻遊戲：開放世界",
+   "genre": "奇幻冒險 Adventure",
+   "release": "2026-12-25",
+   "meta": "導演 Jake Kasdan・巨石強森、傑克．布萊克、凱文．哈特",
+   "plot_zh": "一名修理工意外重啟野蠻遊戲，遊戲角色跑進真實世界，還卡在試玩模式。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"叢林與骰子插圖\"><rect width=\"96\" height=\"132\" fill=\"#2f6b3a\"/><g fill=\"#4f9a4f\"><ellipse cx=\"14\" cy=\"20\" rx=\"22\" ry=\"12\"/><ellipse cx=\"80\" cy=\"14\" rx=\"24\" ry=\"12\"/><ellipse cx=\"88\" cy=\"110\" rx=\"20\" ry=\"12\"/><ellipse cx=\"6\" cy=\"118\" rx=\"18\" ry=\"10\"/></g><g transform=\"rotate(-12 48 66)\"><rect x=\"26\" y=\"44\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#fff\"/><g fill=\"#2b2622\"><circle cx=\"38\" cy=\"56\" r=\"4\"/><circle cx=\"48\" cy=\"66\" r=\"4\"/><circle cx=\"58\" cy=\"76\" r=\"4\"/></g></g></svg>",
+   "lines": [
+    {
+     "en": "Oh my God! I got this.",
+     "zh": "天啊！交給我，我搞得定。",
+     "speaker": "凱文．哈特（飾 Mouse）"
+    }
+   ],
+   "source": "最終版預告片，引自 Yahoo Entertainment 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "I got this",
+      "ipa": "/aɪ ˈɡɑːt ðɪs/",
+      "pos": "phr.",
+      "zh": "交給我、我搞得定",
+      "note": "（口語，= I can handle it）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Gone with the Wind",
+   "zh_title": "亂世佳人",
+   "genre": "愛情 Romance",
+   "classic": true,
+   "year": 1939,
+   "meta": "導演 Victor Fleming・克拉克．蓋博、費雯．麗",
+   "plot_zh": "美國南北戰爭前後，郝思嘉在戰火、失去與愛情中努力活下去。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"夕陽與山丘上的樹插圖\"><defs><linearGradient id=\"gw1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6b26b\"/><stop offset=\"1\" stop-color=\"#c0392b\"/></linearGradient></defs><rect width=\"96\" height=\"132\" fill=\"url(#gw1)\"/><circle cx=\"30\" cy=\"74\" r=\"18\" fill=\"#fde3a7\"/><path d=\"M0 100 q48 -30 96 0 v32 h-96z\" fill=\"#3b1f1a\"/><path d=\"M66 84 v-24\" stroke=\"#3b1f1a\" stroke-width=\"4\"/><g fill=\"#3b1f1a\"><circle cx=\"66\" cy=\"54\" r=\"10\"/><circle cx=\"57\" cy=\"60\" r=\"8\"/><circle cx=\"75\" cy=\"60\" r=\"8\"/></g></svg>",
+   "lines": [
+    {
+     "en": "Frankly, my dear, I don't give a damn.",
+     "zh": "坦白說，親愛的，我一點也不在乎。",
+     "speaker": "白瑞德（克拉克．蓋博）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 1 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B2": [
+     {
+      "w": "frankly",
+      "ipa": "/ˈfræŋkli/",
+      "pos": "adv.",
+      "zh": "坦白說"
+     },
+     {
+      "w": "dear",
+      "ipa": "/dɪr/",
+      "pos": "n.",
+      "zh": "親愛的（稱呼）",
+      "note": "（my dear；形容詞 dear 是 A1）"
+     }
+    ],
+    "C1": [
+     {
+      "w": "don't give a damn",
+      "ipa": "/doʊnt ɡɪv ə ˈdæm/",
+      "pos": "phr.",
+      "zh": "一點都不在乎",
+      "note": "（口語，帶一點粗話，正式場合別用）",
+      "est": true
+     }
+    ]
+   }
+  }
+ ],
+ "pattern": {
+  "A2": {
+   "sentence": "When the frog jumps, the blue color suddenly appears.",
+   "name": "When + 主語 + 動詞, 主語 + 動詞",
+   "name_zh": "時間子句：「當……的時候」",
+   "parts": [
+    {
+     "t": "When the frog jumps,",
+     "r": "時間子句",
+     "n": "When + 一個完整的句子，說明「什麼時候」。"
+    },
+    {
+     "t": "the blue color",
+     "r": "主語"
+    },
+    {
+     "t": "suddenly",
+     "r": "副詞・修飾 appears",
+     "n": "suddenly：突然地。"
+    },
+    {
+     "t": "appears.",
+     "r": "動詞・現在簡單式",
+     "n": "主語是 the color（單數），所以 appear 加 s。"
+    }
+   ],
+   "explain": "這句話有兩個部分：When 後面說「什麼時候」，逗號後面說「會發生什麼事」。這是青蛙每次跳都會發生的事，所以兩邊都用現在簡單式。",
+   "examples": [
+    {
+     "en": "When I get home, I take a shower.",
+     "zh": "我一回到家就洗澡。"
+    },
+    {
+     "en": "When it rains, the street gets wet.",
+     "zh": "下雨的時候，街道會變濕。"
+    }
+   ],
+   "tip": "When 子句放在前面時要加逗號；放在後面就不用：The color appears when the frog jumps."
+  },
+  "B1": {
+   "sentence": "They could live on Mars for more than 1,000 years if they stay asleep and are protected from UV light.",
+   "name": "主語 + could + 動詞 … if + 條件",
+   "name_zh": "條件句：「如果……，就可能……」",
+   "parts": [
+    {
+     "t": "They",
+     "r": "主語",
+     "n": "指水熊蟲。"
+    },
+    {
+     "t": "could live",
+     "r": "動詞・could + 原形",
+     "n": "could 表示「可能」，語氣比 can 弱。"
+    },
+    {
+     "t": "on Mars",
+     "r": "地點"
+    },
+    {
+     "t": "for more than 1,000 years",
+     "r": "時間長度",
+     "n": "for + 一段時間。"
+    },
+    {
+     "t": "if they stay asleep",
+     "r": "條件子句①",
+     "n": "stay + 形容詞：保持某種狀態。"
+    },
+    {
+     "t": "and are protected from UV light.",
+     "r": "條件子句②・被動語態",
+     "n": "be protected from：被保護、免受……"
+    }
+   ],
+   "explain": "主要句子說「可能的結果」（could live），if 後面說「需要的條件」。if 子句用現在式，而且一個 if 可以用 and 連接兩個條件。",
+   "examples": [
+    {
+     "en": "You could pass the test if you study every day.",
+     "zh": "如果你每天念書，就可能考過。"
+    },
+    {
+     "en": "We could go to the beach if the weather is good.",
+     "zh": "如果天氣好，我們可以去海邊。"
+    }
+   ],
+   "tip": "if 子句裡不要用 will：說 if they stay，不說 if they will stay。"
+  },
+  "B2": {
+   "sentence": "Speaking through an interpreter, Lee said South Korea is moving toward raising defense spending to 3.5% of its GDP.",
+   "name": "V-ing …, 主語 + 動詞",
+   "name_zh": "分詞構句：用 V-ing 開頭說明同時發生的動作",
+   "parts": [
+    {
+     "t": "Speaking through an interpreter,",
+     "r": "分詞構句・說明方式",
+     "n": "= When he spoke through an interpreter，主語和後面相同（Lee），所以省略。"
+    },
+    {
+     "t": "Lee",
+     "r": "主語"
+    },
+    {
+     "t": "said",
+     "r": "動詞・過去式"
+    },
+    {
+     "t": "South Korea is moving toward",
+     "r": "受詞子句（主語 + 動詞）",
+     "n": "move toward：朝……邁進。"
+    },
+    {
+     "t": "raising defense spending",
+     "r": "介系詞 toward 的受詞（動名詞）",
+     "n": "介系詞後面接 V-ing。"
+    },
+    {
+     "t": "to 3.5% of its GDP.",
+     "r": "結果",
+     "n": "raise … to …：提高到……"
+    }
+   ],
+   "explain": "Speaking through an interpreter 和 said 是同一個人、同一時間做的事，所以把前半句縮成 V-ing 開頭，句子更精簡。分詞構句的主語一定要和主要句子的主語一樣。",
+   "examples": [
+    {
+     "en": "Looking out of the window, she saw the first snow.",
+     "zh": "她望向窗外，看見了初雪。"
+    },
+    {
+     "en": "Walking to class, I called my mom.",
+     "zh": "走去上課的路上，我打電話給媽媽。"
+    }
+   ],
+   "tip": "小心「懸垂分詞」：Walking to class, the rain started. 是錯的，因為下雨不會走路。"
+  },
+  "C1": {
+   "sentence": "The decision, which Rubio made on Friday, allows the Department of Homeland Security to begin removal proceedings against all such refugees.",
+   "name": "主語, which …, + 動詞",
+   "name_zh": "插入的非限定關係子句：補充資訊夾在主語和動詞之間",
+   "parts": [
+    {
+     "t": "The decision,",
+     "r": "主語"
+    },
+    {
+     "t": "which Rubio made on Friday,",
+     "r": "非限定關係子句・補充說明 decision",
+     "n": "前後有逗號，拿掉也不影響句子主幹；這種子句不能用 that。"
+    },
+    {
+     "t": "allows",
+     "r": "動詞・現在簡單式",
+     "n": "主語是 The decision（單數），所以 allow 加 s。"
+    },
+    {
+     "t": "the Department of Homeland Security",
+     "r": "受詞"
+    },
+    {
+     "t": "to begin removal proceedings",
+     "r": "受詞補語・to V",
+     "n": "allow sb to V：允許某人做某事；removal proceedings：驅逐程序。"
+    },
+    {
+     "t": "against all such refugees.",
+     "r": "對象",
+     "n": "such 在這裡指前面提到的「沒有永久居留權的」難民。"
+    }
+   ],
+   "explain": "新聞英文常把補充資訊用 which 子句插在主語後面，主幹仍是 The decision allows … to begin …。讀長句時，先把逗號之間的部分拿掉，就能找到真正的主語和動詞。",
+   "examples": [
+    {
+     "en": "My laptop, which I bought last year, has already stopped working.",
+     "zh": "我的筆電是去年買的，已經壞了。"
+    },
+    {
+     "en": "The library, which opens at eight, is always full before exams.",
+     "zh": "圖書館八點開門，考試前總是坐滿人。"
+    }
+   ],
+   "tip": "插入子句結束後別忘了第二個逗號，也別讓動詞跟著子句裡的名詞變化（是 The decision allows，不是 Friday allow）。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "These animals can **survive** without water for a long time.",
+    "opts": [
+     "活下來",
+     "游泳",
+     "長大"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The tiger is an **endangered** animal.",
+    "opts": [
+     "很兇的",
+     "瀕臨絕種的",
+     "很常見的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "After the game, the fans stayed **peaceful**.",
+    "opts": [
+     "生氣的",
+     "吵鬧的",
+     "和平的"
+    ],
+    "ok": 2
+   }
+  ],
+  "B1": [
+   {
+    "q": "Plants need good **soil** to grow.",
+    "opts": [
+     "陽光",
+     "土壤",
+     "肥料"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Look at the picture from a different **angle**.",
+    "opts": [
+     "角度",
+     "距離",
+     "顏色"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The court found him **guilty**.",
+    "opts": [
+     "無罪的",
+     "生病的",
+     "有罪的"
+    ],
+    "ok": 2
+   }
+  ],
+  "B2": [
+   {
+    "q": "The two companies are old **rivals**.",
+    "opts": [
+     "夥伴",
+     "對手",
+     "客戶"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "She spoke to the reporters through an **interpreter**.",
+    "opts": [
+     "口譯員",
+     "律師",
+     "祕書"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "He was arrested for insurance **fraud**.",
+    "opts": [
+     "欠款",
+     "詐騙",
+     "逃稅"
+    ],
+    "ok": 1
+   }
+  ],
+  "C1": [
+   {
+    "q": "The jury reached a **verdict** after two days.",
+    "opts": [
+     "和解",
+     "證詞",
+     "裁決"
+    ],
+    "ok": 2
+   },
+   {
+    "q": "The country sits on a narrow **peninsula**.",
+    "opts": [
+     "半島",
+     "高原",
+     "海灣"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The report **cited** rising costs as the main reason.",
+    "opts": [
+     "否認",
+     "舉出",
+     "隱瞞"
+    ],
+    "ok": 1
+   }
+  ]
+ }
+}
