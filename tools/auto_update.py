@@ -557,6 +557,7 @@ class Gemini:
             "gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-2.5-flash"]
         self.model = None
         self.calls = 0
+        self._busy = {}  # 每个模型遇到 503 过载的次数
 
     def _generate(self, model, system, prompt, temperature, search=False):
         kw = dict(system_instruction=system, temperature=temperature,
@@ -571,7 +572,7 @@ class Gemini:
 
     def ask_json(self, system, prompt, temperature=0.6, search=False):
         last = ""
-        for attempt in range(6):
+        for attempt in range(8):
             model = self.model or self.models[0]
             try:
                 resp = self._generate(model, system, prompt, temperature, search)
@@ -598,6 +599,18 @@ class Gemini:
                     self.models.pop(0)
                     self.model = None
                     log(f"模型 {model} 不可用，换下一个：{self.models[0]}")
+                    continue
+                if ("503" in msg or "unavailable" in low or "overloaded" in low or "high demand" in low):
+                    busy = self._busy.get(model, 0) + 1
+                    self._busy[model] = busy
+                    if busy >= 2 and len(self.models) > 1:
+                        if model in self.models:
+                            self.models.remove(model)
+                        self.model = None
+                        log(f"模型 {model} 暂时过载（503），换下一个：{self.models[0]}")
+                        continue
+                    log(f"模型 {model} 暂时过载（503），等 15s 重试…")
+                    time.sleep(15)
                     continue
                 if "429" in msg or "resource_exhausted" in low or "quota" in low or "rate" in low:
                     wait = min(45, 10 * (attempt + 1))
