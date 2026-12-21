@@ -1,0 +1,1443 @@
+{
+ "date": "2026-12-21",
+ "news_label": "12 月 17–20 日的國際消息",
+ "movie_note": "新片日期是美國上映日（Slashfilm 12 月上映表）。新片台詞都來自官方預告片；經典老片的台詞來自美國電影學會（AFI）的百大台詞名單。",
+ "news": [
+  {
+   "id": "261217005639-htm",
+   "tag": "動物 Animals",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"蜜蜂與蜂巢插圖\"><rect width=\"320\" height=\"110\" fill=\"#fff7d6\"/><g fill=\"#f6c453\" stroke=\"#c8891a\" stroke-width=\"2\"><polygon points=\"40,30 58,20 76,30 76,50 58,60 40,50\"/><polygon points=\"60,58 78,48 96,58 96,78 78,88 60,78\"/><polygon points=\"80,30 98,20 116,30 116,50 98,60 80,50\"/></g><g transform=\"translate(215 55)\"><ellipse cx=\"0\" cy=\"0\" rx=\"28\" ry=\"18\" fill=\"#ffd23f\" stroke=\"#3a2d12\" stroke-width=\"2\"/><path d=\"M-10 -17 v34 M4 -18 v36 M18 -13 v26\" stroke=\"#3a2d12\" stroke-width=\"4\"/><path d=\"M-22 0 h42\" stroke=\"#3a2d12\" stroke-width=\"3\"/><ellipse cx=\"-4\" cy=\"-20\" rx=\"12\" ry=\"8\" fill=\"#ffffff\" opacity=\"0.8\" stroke=\"#3a2d12\" stroke-width=\"1.5\"/><circle cx=\"27\" cy=\"-4\" r=\"2.5\" fill=\"#3a2d12\"/><path d=\"M26 -8 q6 -10 12 -12 M26 4 q6 8 12 10\" stroke=\"#3a2d12\" stroke-width=\"2\" fill=\"none\"/></g><path d=\"M150 92 q30 -14 60 -4 t52 -2\" stroke=\"#e0b84a\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6 6\"/></svg>",
+   "source": {
+    "name": "ScienceDaily（加州大學河濱分校新聞稿）",
+    "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+    "date": "2026-12-18",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Bees Have a Secret Weapon",
+     "en": "Bees make **honey**, but they can also get sick. A very small parasite lives in their **stomach** and eats their food. Now scientists in the US found a **secret** weapon: male bees make special acids that fight the parasite. Some of these acids are also in **lemons** and **sweet** fruit like rhubarb. In the lab, sick bees that got the acids had 73% fewer parasites. The scientists hope the acids can help bees in the future.",
+     "zh": "蜜蜂會釀蜂蜜，但也會生病。一種很小的寄生蟲住在牠們的肚子裡，吃掉牠們的食物。美國科學家現在發現了一種秘密武器：雄蜂會製造特別的酸來對抗這種寄生蟲。其中一些酸也存在於檸檬和大黃這類甜的水果中。在實驗室裡，吃到這些酸的病蜂，寄生蟲少了 73%。科學家希望這些酸未來能幫助蜜蜂。",
+     "words": [
+      {
+       "w": "honey",
+       "ipa": "/ˈhʌni/",
+       "pos": "n.",
+       "zh": "蜂蜜",
+       "en": "a sweet food that bees make",
+       "emoji": "🍯"
+      },
+      {
+       "w": "stomach",
+       "ipa": "/ˈstʌmək/",
+       "pos": "n.",
+       "zh": "肚子、胃",
+       "en": "the part of your body where food goes after you eat",
+       "emoji": "🫁"
+      },
+      {
+       "w": "secret",
+       "ipa": "/ˈsiːkrət/",
+       "pos": "adj.",
+       "zh": "秘密的",
+       "en": "not known by many people",
+       "emoji": "🤫"
+      },
+      {
+       "w": "lemon",
+       "ipa": "/ˈlemən/",
+       "pos": "n.",
+       "zh": "檸檬",
+       "en": "a yellow fruit with a sour taste",
+       "emoji": "🍋",
+       "forms": [
+        "lemons"
+       ]
+      },
+      {
+       "w": "sweet",
+       "ipa": "/swiːt/",
+       "pos": "adj.",
+       "zh": "甜的",
+       "en": "tasting like sugar",
+       "emoji": "🍬"
+      }
+     ]
+    },
+    "B1": {
+     "title": "A Hidden Defense Inside Male Bees",
+     "en": "Honeybees can catch a dangerous parasite called Nosema, which damages their gut. Researchers at the University of California, Riverside found that male bees produce three acids in their reproductive fluid that fight the **infection**. Two of these acids, also found in lemons and rhubarb, **reduced** infection by about 73% when given to bees in sugar water. The **findings** suggest a new way to **protect** colonies, but experts say bees should rely on their own **defenses** unless an outbreak is serious.",
+     "zh": "蜜蜂可能感染一種叫「微孢子蟲」的危險寄生蟲，牠會破壞蜜蜂的腸道。加州大學河濱分校的研究發現，雄蜂的生殖液裡會產生三種酸來對抗感染。把檸檬和大黃裡也有的這類酸加進糖水餵蜜蜂，感染了大約減少 73%。研究結果指出一種保護蜂群的新方法，但專家說除非疫情嚴重，應該讓蜜蜂靠自己的防禦。",
+     "words": [
+      {
+       "w": "infection",
+       "ipa": "/ɪnˈfekʃən/",
+       "pos": "n.",
+       "zh": "感染",
+       "en": "a disease caused by germs entering the body"
+      },
+      {
+       "w": "reduce",
+       "ipa": "/rɪˈduːs/",
+       "pos": "v.",
+       "zh": "減少",
+       "en": "to make something smaller or less",
+       "forms": [
+        "reduced"
+       ]
+      },
+      {
+       "w": "finding",
+       "ipa": "/ˈfaɪndɪŋ/",
+       "pos": "n.",
+       "zh": "研究發現",
+       "en": "something important that a study discovers",
+       "forms": [
+        "findings"
+       ]
+      },
+      {
+       "w": "protect",
+       "ipa": "/prəˈtekt/",
+       "pos": "v.",
+       "zh": "保護",
+       "en": "to keep someone or something safe"
+      },
+      {
+       "w": "defense",
+       "ipa": "/dɪˈfens/",
+       "pos": "n.",
+       "zh": "防禦、防衛機制",
+       "en": "something that keeps you safe from harm",
+       "forms": [
+        "defenses"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "261213035423-htm",
+   "tag": "健康 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"藥丸與腸胃插圖\"><rect width=\"320\" height=\"110\" fill=\"#e8f6f0\"/><path d=\"M40 78 q10 -34 52 -36 q30 -2 40 16 q8 16 -12 24 q-40 16 -80 -4z\" fill=\"#f9c8c0\" stroke=\"#c46a5c\" stroke-width=\"2\"/><path d=\"M62 62 q22 18 52 6\" stroke=\"#c46a5c\" stroke-width=\"2\" fill=\"none\"/><g transform=\"translate(200 44) rotate(-28)\"><rect x=\"-30\" y=\"-13\" width=\"60\" height=\"26\" rx=\"13\" fill=\"#ffffff\" stroke=\"#3b6ea5\" stroke-width=\"2\"/><path d=\"M0 -13 a13 13 0 0 1 0 26 h0 z\" fill=\"#5aa9e6\"/><rect x=\"-13\" y=\"-13\" width=\"13\" height=\"26\" fill=\"#5aa9e6\" opacity=\"0.35\"/></g><circle cx=\"258\" cy=\"80\" r=\"11\" fill=\"#ffd166\" stroke=\"#c9971c\" stroke-width=\"2\"/><path d=\"M258 70 v20\" stroke=\"#c9971c\" stroke-width=\"2\"/><circle cx=\"236\" cy=\"86\" r=\"7\" fill=\"#e76f51\" stroke=\"#a2432d\" stroke-width=\"2\"/></svg>",
+   "source": {
+    "name": "ScienceDaily（UEG Week 2026 會議發表）",
+    "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+    "date": "2026-12-17",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Pills in Childhood, Stomach Problems Later?",
+     "en": "Many children take medicine called antibiotics when they get sick. A new study in Sweden followed 2,853 people from **childhood** to age 24. It found that people who took these **pills** many times had a higher **chance** of getting a stomach problem called IBS. People with six or more prescriptions had 1.7 times the risk. The scientists say this does not prove that antibiotics cause IBS, and children should still take them when they are really needed.",
+     "zh": "很多小孩生病時會吃抗生素。瑞典一項新研究追蹤了 2,853 人，從童年一直到 24 歲。研究發現，常吃這類藥丸的人，之後得到腸胃問題「腸躁症」的機會比較高。吃過六次以上處方藥的人，風險是 1.7 倍。科學家說，這不能證明抗生素會造成腸躁症，真的需要時還是應該吃。",
+     "words": [
+      {
+       "w": "childhood",
+       "ipa": "/ˈtʃaɪldhʊd/",
+       "pos": "n.",
+       "zh": "童年",
+       "en": "the time when you are a child",
+       "emoji": "🧒"
+      },
+      {
+       "w": "pill",
+       "ipa": "/pɪl/",
+       "pos": "n.",
+       "zh": "藥丸",
+       "en": "a small round piece of medicine",
+       "emoji": "💊",
+       "forms": [
+        "pills"
+       ]
+      },
+      {
+       "w": "chance",
+       "ipa": "/tʃæns/",
+       "pos": "n.",
+       "zh": "機會、可能性",
+       "en": "how possible it is that something happens",
+       "emoji": "🎲"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Antibiotics in Childhood Linked to IBS Later",
+     "en": "Taking antibiotics again and again during childhood may raise the **risk** of irritable bowel syndrome (IBS) by age 24, a Swedish study suggests. Researchers looked at **prescription** records for 2,853 people from age 9 to 11 until they were 24. About 10% had IBS, and the odds **increased** with every extra course of antibiotics. One type, cephalosporins, showed the strongest link. Experts say antibiotics are still important medicines, and the study does not prove they cause IBS — it is one more reason to avoid unnecessary prescriptions.",
+     "zh": "瑞典一項研究指出，童年時期反覆服用抗生素，可能在 24 歲前增加罹患腸躁症（IBS）的風險。研究人員查看 2,853 人從 9 到 11 歲一直到 24 歲的處方紀錄。大約 10% 的人有腸躁症，而且每多一個抗生素療程，機率就上升。其中頭孢子素類的關聯最強。專家說抗生素仍是重要的藥，研究沒有證明它會造成腸躁症，只是多了一個避免不必要處方的理由。",
+     "words": [
+      {
+       "w": "risk",
+       "ipa": "/rɪsk/",
+       "pos": "n.",
+       "zh": "風險",
+       "en": "the chance that something bad will happen"
+      },
+      {
+       "w": "prescription",
+       "ipa": "/prɪˈskrɪpʃən/",
+       "pos": "n.",
+       "zh": "處方",
+       "en": "a doctor's written order for medicine",
+       "forms": [
+        "prescriptions"
+       ]
+      },
+      {
+       "w": "increase",
+       "ipa": "/ɪnˈkriːs/",
+       "pos": "v.",
+       "zh": "增加",
+       "en": "to become larger or more",
+       "forms": [
+        "increased"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "soldier-convicted-polymarket-bets",
+   "tag": "美國 United States",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"法槌與判決書插圖\"><rect width=\"320\" height=\"110\" fill=\"#eef2fa\"/><rect x=\"36\" y=\"26\" width=\"58\" height=\"66\" rx=\"4\" fill=\"#ffffff\" stroke=\"#7a8ab0\" stroke-width=\"2\"/><path d=\"M48 42 h34 M48 54 h34 M48 66 h22\" stroke=\"#9aa8c7\" stroke-width=\"3\"/><g transform=\"translate(180 50) rotate(-32)\"><rect x=\"-34\" y=\"-9\" width=\"60\" height=\"18\" rx=\"4\" fill=\"#9b6b43\" stroke=\"#5f3f24\" stroke-width=\"2\"/><rect x=\"-16\" y=\"-11\" width=\"12\" height=\"22\" fill=\"#c48a5a\"/><rect x=\"-16\" y=\"9\" width=\"6\" height=\"40\" rx=\"3\" fill=\"#7c5231\"/><rect x=\"20\" y=\"-11\" width=\"12\" height=\"22\" rx=\"2\" fill=\"#b07a4b\"/></g><rect x=\"150\" y=\"88\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#9b6b43\"/><path d=\"M262 34 q10 12 0 24 M276 26 q16 18 0 40\" stroke=\"#e9a23b\" stroke-width=\"3\" fill=\"none\"/></svg>",
+   "source": {
+    "name": "AP（US News 轉載）",
+    "title": "US Soldier Convicted of Wire Fraud in Case Involving Polymarket Bets on Maduro's Ouster in Venezuela",
+    "date": "2026-12-18",
+    "url": "https://www.usnews.com/news/us/articles/2026-12-18/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela"
+   },
+   "levels": {
+    "A2": {
+     "title": "A Soldier's Big Bet",
+     "en": "A US soldier helped catch a leader from Venezuela in January. Before the trip, he made 13 bets on a **website** with his phone. His bets were about the leader, and he **earned** more than $400,000. But on Friday, a court said this was not OK. The soldier used secret information from his job, so a jury found him guilty. His **lawyers** say he only used news stories. He will learn his punishment in June.",
+     "zh": "一名美國士兵今年一月協助抓捕委內瑞拉的一位領導人。出發前，他用電話在一個網站上下了 13 注，賭的正是這位領導人，結果賺了超過 40 萬美元。但週五法院說這樣不行：他用了工作上的機密資訊來下注，所以陪審團判他有罪。他的律師說他只看新聞報導。他將在六月得知刑期。",
+     "words": [
+      {
+       "w": "website",
+       "ipa": "/ˈwebsaɪt/",
+       "pos": "n.",
+       "zh": "網站",
+       "en": "a place on the internet with pages you can read",
+       "emoji": "🌐"
+      },
+      {
+       "w": "earn",
+       "ipa": "/ɜːrn/",
+       "pos": "v.",
+       "zh": "賺到",
+       "en": "to get money for work or from an activity",
+       "emoji": "💰",
+       "forms": [
+        "earned"
+       ]
+      },
+      {
+       "w": "lawyer",
+       "ipa": "/ˈlɔːjər/",
+       "pos": "n.",
+       "zh": "律師",
+       "en": "someone whose job is to help people with the law and in court",
+       "emoji": "⚖️",
+       "forms": [
+        "lawyers"
+       ]
+      }
+     ]
+    },
+    "B1": {
+     "title": "Soldier Convicted Over Bets on Maduro's Capture",
+     "en": "A US Army soldier was found guilty of wire fraud on Friday after he **bet** on the capture of Venezuela's former president, Nicolás Maduro. Gannon Ken Van Dyke was part of the team that **arrested** Maduro in January. He placed 13 bets worth about $32,000 on a prediction website and made more than $400,000. A jury in New York convicted him of wire fraud on Friday and cleared him of four other **charges**. He faces years in **prison** when he is sentenced in June. Prosecutors said he used secret military information; his lawyers said he only followed public news.",
+     "zh": "一名美國陸軍士兵週五被裁定電信詐欺成立，起因是他對委內瑞拉前總統馬杜洛被捕一事下注。甘農．肯．范戴克是今年一月逮捕馬杜洛的隊伍成員之一。他在一個預測網站上下了 13 注、約值 3.2 萬美元，最後拿到超過 40 萬美元。紐約的陪審團認定他電信詐欺有罪，另外四項指控不成立。他六月宣判時可能面臨數年監禁。檢方說他使用了機密的軍事資訊；他的律師說他只是根據公開新聞。",
+     "words": [
+      {
+       "w": "bet",
+       "ipa": "/bet/",
+       "pos": "v.",
+       "zh": "下注、打賭",
+       "en": "to risk money on the result of an event",
+       "emoji": "🎯"
+      },
+      {
+       "w": "arrest",
+       "ipa": "/əˈrest/",
+       "pos": "v.",
+       "zh": "逮捕",
+       "en": "to take someone to the police station because of a crime",
+       "emoji": "🚔",
+       "forms": [
+        "arrested"
+       ]
+      },
+      {
+       "w": "charge",
+       "ipa": "/tʃɑːrdʒ/",
+       "pos": "n.",
+       "zh": "指控、罪名",
+       "en": "an official statement saying someone may be guilty of a crime",
+       "forms": [
+        "charges"
+       ]
+      },
+      {
+       "w": "prison",
+       "ipa": "/ˈprɪzən/",
+       "pos": "n.",
+       "zh": "監獄",
+       "en": "a place where criminals are kept",
+       "emoji": "🔒"
+      }
+     ]
+    },
+    "B2": {
+     "title": "The Soldier Who Bet on His Own Mission",
+     "en": "A US Special Forces soldier who took part in the raid that captured Venezuela's former president, Nicolás Maduro, was convicted of wire **fraud** by a Manhattan federal **jury** on Friday. Gannon Ken Van Dyke, 38, placed $32,000 in 13 bets on the prediction market Polymarket before the January 3 mission. Most wagers predicted that Maduro would leave office by the end of that month, and the trades earned him a **profit** of more than $400,000. The jury acquitted him of four other charges, including **allegations** of insider trading. Prosecutors argued that he misused sensitive government information; his lawyers said he relied on public reports. He is due to be **sentenced** on June 25 and faces years in prison.",
+     "zh": "曾參與抓捕委內瑞拉前總統馬杜洛行動的一名美國特種部隊士兵，週五被曼哈頓聯邦陪審團裁定電信詐欺罪成立。38 歲的甘農．肯．范戴克在 1 月 3 日出任務前，於預測市場 Polymarket 上下了 13 注、共 3.2 萬美元。多數下注預測馬杜洛會在當月底前下台，這些交易讓他賺進超過 40 萬美元。陪審團認定他其餘四項指控——包括內線交易——不成立。檢方主張他濫用敏感的政府資訊；他的律師說他是根據公開報導下注。他將於 6 月 25 日宣判，可能面臨數年刑期。",
+     "words": [
+      {
+       "w": "fraud",
+       "ipa": "/frɔːd/",
+       "pos": "n.",
+       "zh": "詐欺",
+       "en": "the crime of tricking people to get money"
+      },
+      {
+       "w": "jury",
+       "ipa": "/ˈdʒʊri/",
+       "pos": "n.",
+       "zh": "陪審團",
+       "en": "a group of people who decide in court if someone is guilty"
+      },
+      {
+       "w": "profit",
+       "ipa": "/ˈprɑːfɪt/",
+       "pos": "n.",
+       "zh": "利潤",
+       "en": "money you gain from a business or a bet"
+      },
+      {
+       "w": "allegation",
+       "ipa": "/ˌæləˈɡeɪʃən/",
+       "pos": "n.",
+       "zh": "指控",
+       "en": "a statement saying someone did something wrong, not yet proven",
+       "forms": [
+        "allegations"
+       ]
+      },
+      {
+       "w": "sentence",
+       "ipa": "/ˈsentəns/",
+       "pos": "v.",
+       "zh": "判刑",
+       "en": "to say officially what punishment a criminal will get",
+       "forms": [
+        "sentenced"
+       ]
+      }
+     ]
+    },
+    "C1": {
+     "title": "A Betrayal of Trust on the Prediction Market",
+     "en": "The conviction of Gannon Ken Van Dyke, a 38-year-old US Special Forces soldier, has renewed scrutiny of prediction markets. A Manhattan jury **convicted** him of wire fraud on Friday, finding that he had **misappropriated** sensitive government information to profit from wagers on the capture of Venezuela's former president, Nicolás Maduro. He was **acquitted** of four other counts, including allegations of insider trading. Prosecutors argued that his $32,000 stake — which grew into more than $400,000 — **undermined** the **integrity** of a market where other traders were left at a disadvantage. He will be sentenced in June and faces a potential penalty of years in prison.",
+     "zh": "38 歲的美國特種部隊士兵甘農．肯．范戴克被定罪，讓人們再次審視預測市場。曼哈頓陪審團週五認定他電信詐欺成立，認為他挪用敏感的政府資訊，從對委內瑞拉前總統馬杜洛被捕的下注中獲利。他其餘四項罪名——包括內線交易——不成立。檢方主張，他 3.2 萬美元的本金變成超過 40 萬美元，破壞了市場的誠信，讓其他交易者處於不利地位。他六月宣判，可能面臨數年刑期。",
+     "words": [
+      {
+       "w": "convict",
+       "ipa": "/kənˈvɪkt/",
+       "pos": "v.",
+       "zh": "判…有罪",
+       "en": "to decide in court that someone is guilty of a crime",
+       "forms": [
+        "convicted"
+       ]
+      },
+      {
+       "w": "misappropriate",
+       "ipa": "/ˌmɪsəˈproʊprieɪt/",
+       "pos": "v.",
+       "zh": "挪用、盜用",
+       "en": "to take money or information you were trusted to use for your job and use it wrongly",
+       "forms": [
+        "misappropriated"
+       ],
+       "est": true
+      },
+      {
+       "w": "acquit",
+       "ipa": "/əˈkwɪt/",
+       "pos": "v.",
+       "zh": "宣告無罪",
+       "en": "to decide in court that someone is not guilty",
+       "forms": [
+        "acquitted"
+       ],
+       "est": true
+      },
+      {
+       "w": "undermine",
+       "ipa": "/ˌʌndərˈmaɪn/",
+       "pos": "v.",
+       "zh": "削弱、破壞",
+       "en": "to make something weaker or less effective",
+       "forms": [
+        "undermined"
+       ],
+       "est": true
+      },
+      {
+       "w": "integrity",
+       "ipa": "/ɪnˈteɡrəti/",
+       "pos": "n.",
+       "zh": "誠信、公正",
+       "en": "the quality of being honest and fair",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "iran-government-shutdown-save-energy",
+   "tag": "伊朗・能源 Iran",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"火焰與電塔插圖\"><rect width=\"320\" height=\"110\" fill=\"#1f2a44\"/><circle cx=\"262\" cy=\"30\" r=\"14\" fill=\"#f4f1de\" opacity=\"0.9\"/><path d=\"M96 92 q-26 -24 -8 -50 q6 14 18 14 q-2 -26 22 -42 q0 20 16 30 q18 12 12 34 q-6 18 -24 18z\" fill=\"#ff8c42\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M104 92 q-12 -16 2 -28 q4 10 12 12 q2 -14 14 -20 q-2 22 -10 36z\" fill=\"#ffd166\"/><g stroke=\"#cfd8e8\" stroke-width=\"2\" fill=\"none\"><path d=\"M214 92 L236 26 L258 92 M222 66 h28 M216 82 h40\"/></g><path d=\"M186 92 h92\" stroke=\"#cfd8e8\" stroke-width=\"3\"/></svg>",
+   "source": {
+    "name": "CBS News（CBS/AFP 稿）",
+    "title": "Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten",
+    "date": "2026-12-20",
+    "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/"
+   },
+   "levels": {
+    "B2": {
+     "title": "Iran Orders a One-Day Shutdown to Save Energy",
+     "en": "Iran will close all government offices and state-run centres on Tuesday for a one-day **closure** to save fuel, state television reported on Sunday. The country holds some of the world's largest gas reserves, but it is facing serious **energy** shortages this winter as U.S. sanctions and a blockade limit its **exports**. Some banks will stay open, while school and university classes will move online. It is at least the third such **shutdown** in recent weeks, and officials have **urged** Iranians to cut gas use by at least 10%.",
+     "zh": "伊朗國營電視週日報導，政府將在週二關閉所有政府機關和國營機構一天，以節省燃料。這個國家擁有全球數一數二的天然氣儲量，但今年冬天在美國制裁與封鎖限制出口的情況下，面臨嚴重的能源短缺。部分銀行照常營業，學校和大學課程改為線上。這是近幾週至少第三次類似關閉，官員也呼籲民眾至少減少一成天然氣用量。",
+     "words": [
+      {
+       "w": "closure",
+       "ipa": "/ˈkloʊʒər/",
+       "pos": "n.",
+       "zh": "關閉、停擺",
+       "en": "the act of closing an office, school or business for a time",
+       "emoji": "🚪"
+      },
+      {
+       "w": "energy",
+       "ipa": "/ˈenərdʒi/",
+       "pos": "n.",
+       "zh": "能源",
+       "en": "power from fuel, electricity or the sun",
+       "emoji": "⚡"
+      },
+      {
+       "w": "export",
+       "ipa": "/ˈekspɔːrt/",
+       "pos": "n.",
+       "zh": "出口",
+       "en": "goods or fuel sold to other countries",
+       "emoji": "🚢",
+       "forms": [
+        "exports"
+       ]
+      },
+      {
+       "w": "shutdown",
+       "ipa": "/ˈʃʌtdaʊn/",
+       "pos": "n.",
+       "zh": "關閉、停止運作",
+       "en": "a time when a government or business stops working for a while",
+       "est": true
+      },
+      {
+       "w": "urge",
+       "ipa": "/ɜːrdʒ/",
+       "pos": "v.",
+       "zh": "敦促、呼籲",
+       "en": "to strongly advise someone to do something",
+       "forms": [
+        "urged"
+       ]
+      }
+     ]
+    },
+    "C1": {
+     "title": "A Gas-Rich Country Running Short of Fuel",
+     "en": "Iran announced a nationwide one-day closure of government offices on Tuesday, a measure meant to **conserve** fuel as U.S. **sanctions** tighten and winter demand strains the grid. Although the country sits atop some of the world's largest natural gas reserves, officials acknowledge that an energy **blockade** and war-damaged **infrastructure** have left households short of heating fuel. Schools and universities will shift online, and only essential services will remain open. Treasury Secretary Scott Bessent said the crisis reflected the leadership's misplaced priorities, while Tehran blames sanctions and the conflict.",
+     "zh": "伊朗宣布週二全國政府機關關閉一天，這項措施是為了節省燃料——美國制裁持續收緊、冬季用電需求讓電網吃緊。儘管伊朗坐擁全球數一數二的天然氣儲量，官員也承認能源封鎖與戰爭破壞的基礎設施，讓許多家庭暖氣燃料不足。學校與大學改為線上，只有必要服務維持運作。美國財政部長貝森特說，這場危機反映領導層錯置的優先順序；德黑蘭則把問題歸咎於制裁與戰爭。",
+     "words": [
+      {
+       "w": "conserve",
+       "ipa": "/kənˈsɜːrv/",
+       "pos": "v.",
+       "zh": "節省、節約",
+       "en": "to use as little of something as possible so it lasts longer",
+       "emoji": "🔋"
+      },
+      {
+       "w": "sanction",
+       "ipa": "/ˈsæŋkʃən/",
+       "pos": "n.",
+       "zh": "制裁",
+       "en": "an official order that limits trade or contact with a country",
+       "forms": [
+        "sanctions"
+       ],
+       "est": true
+      },
+      {
+       "w": "blockade",
+       "ipa": "/blɑːˈkeɪd/",
+       "pos": "n.",
+       "zh": "封鎖",
+       "en": "the act of stopping goods or ships from entering or leaving a place",
+       "est": true
+      },
+      {
+       "w": "infrastructure",
+       "ipa": "/ˈɪnfrəstrʌktʃər/",
+       "pos": "n.",
+       "zh": "基礎設施",
+       "en": "basic systems such as roads, power lines and water supply",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "serbia-explosion-factory-tnt-sabotage",
+   "tag": "塞爾維亞 Serbia",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"工廠爆炸插圖\"><rect width=\"320\" height=\"110\" fill=\"#fdf0e6\"/><path d=\"M28 96 V56 l26 -14 v14 l26 -14 v14 l26 -14 v14 h26 v40z\" fill=\"#9aa5b1\" stroke=\"#5c6672\" stroke-width=\"2\"/><rect x=\"44\" y=\"70\" width=\"12\" height=\"14\" fill=\"#ffd166\"/><rect x=\"76\" y=\"70\" width=\"12\" height=\"14\" fill=\"#ffd166\"/><path d=\"M214 48 l10 -22 l8 16 l16 -14 l2 22 l22 -10 l-8 22 l24 6 l-24 10 l8 22 l-22 -12 l-6 22 l-14 -20 l-16 14 l0 -24 l-22 4 l14 -18z\" fill=\"#ff9f1c\" stroke=\"#e76f51\" stroke-width=\"2\"/><path d=\"M120 40 q14 -10 30 -4 M150 66 q10 -8 22 -8\" stroke=\"#b8c0cc\" stroke-width=\"2\" fill=\"none\"/><path d=\"M160 96 h120\" stroke=\"#5c6672\" stroke-width=\"3\"/></svg>",
+   "source": {
+    "name": "CBS News（CBS/AP 稿）",
+    "title": "Serbia seeks international help to investigate massive blasts at explosives factory; sabotage not ruled out",
+    "date": "2026-12-20",
+    "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
+   },
+   "levels": {
+    "B2": {
+     "title": "Serbia Asks for Help After Deadly Factory Blasts",
+     "en": "Serbia is seeking international help to **investigate** a series of huge **blasts** at an explosives factory outside Belgrade that killed 16 people and injured more than 1,700 a week ago. The Prva Iskra plant, one of the few producers of TNT in Europe, was destroyed in the explosions, which shook the town of Baric and caused a small **tremor**. Investigators have not ruled out sabotage, and the acting president said the country wants to find out what really happened. The New York Times reported that U.S. intelligence believes Russia was behind the attack.",
+     "zh": "塞爾維亞正尋求國際協助，調查一週前貝爾格勒郊外一座炸藥工廠發生的一連串大爆炸；事故造成 16 人死亡、1,700 多人受傷。這座名為 Prva Iskra 的工廠是歐洲少數生產 TNT 的工廠之一，在爆炸中被摧毀，爆炸震動了巴拉奇鎮，還引發了一場小規模震動。調查人員尚未排除人為破壞，代理總統說國家想查出真相。紐約時報報導，美國情報單位認為俄羅斯是幕後黑手。",
+     "words": [
+      {
+       "w": "investigate",
+       "ipa": "/ɪnˈvestɪɡeɪt/",
+       "pos": "v.",
+       "zh": "調查",
+       "en": "to try to find out the facts about something",
+       "emoji": "🔍"
+      },
+      {
+       "w": "blast",
+       "ipa": "/blæst/",
+       "pos": "n.",
+       "zh": "爆炸",
+       "en": "a sudden explosion",
+       "emoji": "💥",
+       "forms": [
+        "blasts"
+       ]
+      },
+      {
+       "w": "tremor",
+       "ipa": "/ˈtremər/",
+       "pos": "n.",
+       "zh": "微震、震動",
+       "en": "a small earthquake or shaking",
+       "emoji": "🌐"
+      }
+     ]
+    },
+    "C1": {
+     "title": "After the Blasts, Belgrade Looks Abroad for Answers",
+     "en": "Serbia's acting president has appealed for international help with the probe into the blasts that destroyed the Prva Iskra explosives factory near Belgrade on December 12, killing 16 people and injuring more than 1,700. **Prosecutors** have not ruled out **sabotage**, and The New York Times reported that U.S. intelligence officials believe Russia was responsible. The plant, a rare European producer of TNT, had been supplying **munitions** that reached Ukraine — a fact Moscow has cited in warnings that such facilities are legitimate targets. The disaster has also drawn **scrutiny** to safety rules at arms factories across the continent. Investigators entered the **charred** site for the first time on Thursday.",
+     "zh": "塞爾維亞代理總統已請求國際協助調查 12 月 12 日貝爾格勒附近 Prva Iskra 炸藥工廠的大爆炸，事故造成 16 人死亡、1,700 多人受傷。檢方尚未排除人為破壞，紐約時報報導美國情報官員認為俄羅斯應負責。這座歐洲少見的 TNT 工廠曾供應彈藥並輾轉流入烏克蘭——莫斯科在警告這類設施是合法打擊目標時就引用過這一點。這場災難也讓人們開始審視全歐洲軍工廠的安全規範。調查人員週四首次進入焦黑的現場。",
+     "words": [
+      {
+       "w": "sabotage",
+       "ipa": "/ˈsæbətɑːʒ/",
+       "pos": "n.",
+       "zh": "人為破壞",
+       "en": "deliberate damage to equipment or buildings, often for political reasons",
+       "est": true,
+       "emoji": "🧨"
+      },
+      {
+       "w": "munitions",
+       "ipa": "/mjuːˈnɪʃənz/",
+       "pos": "n.",
+       "zh": "彈藥、軍火",
+       "en": "weapons and ammunition",
+       "est": true
+      },
+      {
+       "w": "prosecutor",
+       "ipa": "/ˈprɑːsɪkjuːtər/",
+       "pos": "n.",
+       "zh": "檢察官",
+       "en": "a lawyer who tries to prove in court that someone is guilty of a crime",
+       "forms": [
+        "Prosecutors",
+        "prosecutors"
+       ],
+       "est": true
+      },
+      {
+       "w": "scrutiny",
+       "ipa": "/ˈskruːtəni/",
+       "pos": "n.",
+       "zh": "仔細審視",
+       "en": "careful examination by other people"
+      },
+      {
+       "w": "charred",
+       "ipa": "/tʃɑːrd/",
+       "pos": "adj.",
+       "zh": "燒焦的",
+       "en": "black and damaged by fire",
+       "est": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "Dune: Part Three",
+   "zh_title": "沙丘：第三部",
+   "genre": "科幻 Sci-fi",
+   "release": "2026-12-18",
+   "meta": "導演 Denis Villeneuve・提摩西．夏勒梅、千黛亞",
+   "plot_zh": "保羅成為帝國皇帝後，不斷看見帝國崩潰的預象，並被捲入一場陰謀。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"沙漠與夕陽插圖\"><defs><linearGradient id=\"g1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f3b562\"/><stop offset=\"1\" stop-color=\"#e07b39\"/></linearGradient></defs><rect width=\"96\" height=\"132\" fill=\"url(#g1)\"/><circle cx=\"62\" cy=\"40\" r=\"14\" fill=\"#fff1c9\"/><path d=\"M0 92 q30 -24 60 -4 t36 -6 v50 h-96z\" fill=\"#c9783a\"/><path d=\"M0 110 q34 -18 70 0 t26 -4 v26 h-96z\" fill=\"#a85a2a\"/></svg>",
+   "lines": [
+    {
+     "en": "I'm not afraid to die. But I must not die yet.",
+     "zh": "我不怕死，但我現在還不能死。",
+     "speaker": "保羅（提摩西．夏勒梅）"
+    },
+    {
+     "en": "I would name him Leto, so he would have the wisdom of his grandfather.",
+     "zh": "我會叫他雷托，讓他擁有祖父的智慧。",
+     "speaker": "姜妮（千黛亞）"
+    }
+   ],
+   "source": "官方預告片，引自 Gulf News 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "die",
+      "ipa": "/daɪ/",
+      "pos": "v.",
+      "zh": "死、死亡"
+     },
+     {
+      "w": "wisdom",
+      "ipa": "/ˈwɪzdəm/",
+      "pos": "n.",
+      "zh": "智慧",
+      "note": "（wise 有智慧的）"
+     }
+    ],
+    "B1": [
+     {
+      "w": "name",
+      "ipa": "/neɪm/",
+      "pos": "v.",
+      "zh": "給…取名",
+      "note": "（name him Leto 給他取名雷托；名詞 name 是 A1）"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "zh_title": "復仇者聯盟：末日",
+   "genre": "超級英雄 Superhero",
+   "release": "2026-12-18",
+   "meta": "導演 羅素兄弟・小勞勃．道尼、克里斯．伊凡、克里斯．漢斯沃",
+   "plot_zh": "多重宇宙正在崩塌，各個宇宙的英雄聯手對抗毀滅博士。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"宇宙漩渦插圖\"><rect width=\"96\" height=\"132\" fill=\"#211a3d\"/><g fill=\"none\" stroke-width=\"3\"><circle cx=\"48\" cy=\"62\" r=\"34\" stroke=\"#6b4fc9\"/><circle cx=\"48\" cy=\"62\" r=\"24\" stroke=\"#9b7bf0\"/><circle cx=\"48\" cy=\"62\" r=\"13\" stroke=\"#c9b6ff\"/></g><circle cx=\"48\" cy=\"62\" r=\"5\" fill=\"#fff\"/><path d=\"M10 120 l14 -18 l6 8 l12 -16\" stroke=\"#ff8a5c\" stroke-width=\"2\" fill=\"none\"/><g fill=\"#fff\"><circle cx=\"14\" cy=\"16\" r=\"1.5\"/><circle cx=\"80\" cy=\"22\" r=\"1.5\"/><circle cx=\"84\" cy=\"108\" r=\"1.5\"/><circle cx=\"20\" cy=\"88\" r=\"1\"/></g></svg>",
+   "lines": [
+    {
+     "en": "Every choice has consequences.",
+     "zh": "每個選擇都有後果。",
+     "speaker": "毀滅博士（小勞勃．道尼）"
+    },
+    {
+     "en": "Something's coming. Something we may not be able to deter.",
+     "zh": "有東西要來了，一個我們可能無法阻止的東西。",
+     "speaker": "毀滅博士（旁白）"
+    }
+   ],
+   "source": "Disney+ 預告短片（The Disney Scoop 報導）與 7 月官方預告（9to5Marvel 整理）。",
+   "words": {
+    "A2": [
+     {
+      "w": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n.",
+      "zh": "選擇",
+      "note": "（動詞 choose）"
+     },
+     {
+      "w": "consequence",
+      "ipa": "/ˈkɑːnsəkwens/",
+      "pos": "n.",
+      "zh": "後果、結果",
+      "match": "consequences"
+     }
+    ],
+    "B1": [
+     {
+      "w": "able",
+      "ipa": "/ˈeɪbəl/",
+      "pos": "adj.",
+      "zh": "能夠的",
+      "note": "（be able to do = can）"
+     }
+    ],
+    "C1": [
+     {
+      "w": "deter",
+      "ipa": "/dɪˈtɜːr/",
+      "pos": "v.",
+      "zh": "嚇阻、阻止",
+      "note": "（deterrence 嚇阻力）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Debut",
+   "genre": "音樂喜劇 Musical",
+   "release": "2026-12-11",
+   "meta": "導演 Jesse Eisenberg・茱莉安．摩爾、保羅．吉亞麥提、荷莉．貝利",
+   "plot_zh": "一位害羞的新澤西家庭主婦拿到音樂劇配角，被嚴厲的導演逼到極限。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"舞台布幕與聚光燈插圖\"><rect width=\"96\" height=\"132\" fill=\"#2a1a22\"/><polygon points=\"48,0 20,118 76,118\" fill=\"#fff3c4\" opacity=\".35\"/><ellipse cx=\"48\" cy=\"118\" rx=\"30\" ry=\"6\" fill=\"#fff3c4\" opacity=\".6\"/><path d=\"M0 0 h30 c-6 40 -2 80 -8 132 h-22z\" fill=\"#b8243a\"/><path d=\"M96 0 h-30 c6 40 2 80 8 132 h22z\" fill=\"#b8243a\"/><rect width=\"96\" height=\"12\" fill=\"#8e1a2c\"/><rect y=\"118\" width=\"96\" height=\"14\" fill=\"#5a3a2a\"/></svg>",
+   "lines": [
+    {
+     "en": "Rent's due.",
+     "zh": "該交房租了。（Rent 也是一齣著名音樂劇的名字，這是雙關）",
+     "speaker": "茱莉安．摩爾（飾 Mona）"
+    },
+    {
+     "en": "Can I make a confession? I hate musicals.",
+     "zh": "我可以坦白一件事嗎？我討厭音樂劇。",
+     "speaker": "預告中的一句（報導沒說是誰）"
+    }
+   ],
+   "source": "官方預告片，引自 Slant Magazine 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "rent",
+      "ipa": "/rent/",
+      "pos": "n.",
+      "zh": "房租"
+     },
+     {
+      "w": "hate",
+      "ipa": "/heɪt/",
+      "pos": "v.",
+      "zh": "討厭、恨"
+     }
+    ],
+    "B2": [
+     {
+      "w": "confession",
+      "ipa": "/kənˈfeʃən/",
+      "pos": "n.",
+      "zh": "坦白、告白",
+      "note": "（make a confession 坦白）"
+     },
+     {
+      "w": "musical",
+      "ipa": "/ˈmjuːzɪkəl/",
+      "pos": "n.",
+      "zh": "音樂劇",
+      "note": "（形容詞是「音樂的」）",
+      "match": "musicals"
+     }
+    ]
+   }
+  },
+  {
+   "title": "All About Eve",
+   "zh_title": "彗星美人",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1950,
+   "meta": "導演 Joseph L. Mankiewicz・貝蒂．戴維斯、安．巴克斯特",
+   "plot_zh": "一位年輕影迷接近百老匯大明星，背後其實另有野心。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"夜空與安全帶扣插圖\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><circle cx=\"70\" cy=\"24\" r=\"10\" fill=\"#f5e7b0\"/><circle cx=\"74\" cy=\"21\" r=\"9\" fill=\"#1f2747\"/><g fill=\"#fff\"><circle cx=\"16\" cy=\"18\" r=\"1.5\"/><circle cx=\"40\" cy=\"30\" r=\"1.2\"/><circle cx=\"26\" cy=\"44\" r=\"1\"/></g><path d=\"M0 104 q12 -14 24 0 t24 0 t24 0 t24 0 v28 h-96z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"64\" width=\"80\" height=\"12\" rx=\"4\" fill=\"#8a8fa3\"/><rect x=\"38\" y=\"58\" width=\"22\" height=\"24\" rx=\"4\" fill=\"#d9d9df\" stroke=\"#5b5f73\" stroke-width=\"2\"/><rect x=\"44\" y=\"66\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#5b5f73\"/></svg>",
+   "lines": [
+    {
+     "en": "Fasten your seatbelts. It's going to be a bumpy night.",
+     "zh": "繫好安全帶，今晚會很顛簸。",
+     "speaker": "瑪歌（貝蒂．戴維斯）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 9 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B1": [
+     {
+      "w": "fasten",
+      "ipa": "/ˈfæsən/",
+      "pos": "v.",
+      "zh": "繫緊、扣上",
+      "note": "（t 不發音）"
+     },
+     {
+      "w": "seatbelt",
+      "ipa": "/ˈsiːtbelt/",
+      "pos": "n.",
+      "zh": "安全帶",
+      "note": "（也寫作 seat belt）",
+      "est": true,
+      "match": "seatbelts"
+     }
+    ],
+    "B2": [
+     {
+      "w": "bumpy",
+      "ipa": "/ˈbʌmpi/",
+      "pos": "adj.",
+      "zh": "顛簸的",
+      "note": "（這裡是比喻：今晚不會平靜）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "On the Waterfront",
+   "zh_title": "岸上風雲",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1954,
+   "meta": "導演 Elia Kazan・馬龍．白蘭度",
+   "plot_zh": "前拳擊手在被黑道把持的碼頭工作，最後決定站出來作證。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"碼頭與起重機插圖\"><rect width=\"96\" height=\"132\" fill=\"#c9d3d9\"/><rect y=\"92\" width=\"96\" height=\"40\" fill=\"#5c7380\"/><path d=\"M0 100 q8 -4 16 0 t16 0 t16 0 t16 0 t16 0 t16 0\" stroke=\"#8fa6b2\" stroke-width=\"2\" fill=\"none\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"8\" fill=\"#6b5440\"/><g fill=\"#3a3a3a\"><rect x=\"60\" y=\"30\" width=\"6\" height=\"62\"/><rect x=\"30\" y=\"30\" width=\"60\" height=\"5\"/><rect x=\"34\" y=\"35\" width=\"2\" height=\"22\"/></g><rect x=\"30\" y=\"57\" width=\"10\" height=\"8\" fill=\"#b5651d\"/><g fill=\"#a14f2a\"><rect x=\"8\" y=\"70\" width=\"18\" height=\"14\"/><rect x=\"28\" y=\"74\" width=\"16\" height=\"10\" fill=\"#2f6b8a\"/></g></svg>",
+   "lines": [
+    {
+     "en": "You don't understand! I coulda had class. I coulda been a contender. I could've been somebody, instead of a bum…",
+     "zh": "你不懂！我本來可以有格調，本來可以當個爭冠者，本來可以出人頭地，而不是當個沒出息的人……",
+     "speaker": "泰瑞（馬龍．白蘭度）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 3 名（這裡節錄前半段）",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "understand",
+      "ipa": "/ˌʌndərˈstænd/",
+      "pos": "v.",
+      "zh": "懂、理解"
+     },
+     {
+      "w": "instead",
+      "ipa": "/ɪnˈsted/",
+      "pos": "adv.",
+      "zh": "代替、反而",
+      "note": "（instead of 而不是）"
+     },
+     {
+      "w": "somebody",
+      "ipa": "/ˈsʌmbədi/",
+      "pos": "pron.",
+      "zh": "某人；（口語）重要人物",
+      "note": "（be somebody 出人頭地）"
+     }
+    ],
+    "B2": [
+     {
+      "w": "bum",
+      "ipa": "/bʌm/",
+      "pos": "n.",
+      "zh": "遊民、沒出息的人",
+      "note": "（美式口語，不禮貌）"
+     },
+     {
+      "w": "coulda",
+      "ipa": "/ˈkʊdə/",
+      "pos": "口語",
+      "zh": "= could have（本來可以）",
+      "note": "只在說話裡這樣唸，寫作要寫 could have",
+      "est": true
+     }
+    ],
+    "C1": [
+     {
+      "w": "contender",
+      "ipa": "/kənˈtendər/",
+      "pos": "n.",
+      "zh": "競爭者、有望奪冠的人",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Jumanji: Open World",
+   "zh_title": "野蠻遊戲：開放世界",
+   "genre": "奇幻冒險 Adventure",
+   "release": "2026-12-25",
+   "meta": "導演 Jake Kasdan・巨石強森、傑克．布萊克、凱文．哈特",
+   "plot_zh": "一名修理工意外重啟野蠻遊戲，遊戲角色跑進真實世界，還卡在試玩模式。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"叢林與骰子插圖\"><rect width=\"96\" height=\"132\" fill=\"#2f6b3a\"/><g fill=\"#4f9a4f\"><ellipse cx=\"14\" cy=\"20\" rx=\"22\" ry=\"12\"/><ellipse cx=\"80\" cy=\"14\" rx=\"24\" ry=\"12\"/><ellipse cx=\"88\" cy=\"110\" rx=\"20\" ry=\"12\"/><ellipse cx=\"6\" cy=\"118\" rx=\"18\" ry=\"10\"/></g><g transform=\"rotate(-12 48 66)\"><rect x=\"26\" y=\"44\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#fff\"/><g fill=\"#2b2622\"><circle cx=\"38\" cy=\"56\" r=\"4\"/><circle cx=\"48\" cy=\"66\" r=\"4\"/><circle cx=\"58\" cy=\"76\" r=\"4\"/></g></g></svg>",
+   "lines": [
+    {
+     "en": "Oh my God! I got this.",
+     "zh": "天啊！交給我，我搞得定。",
+     "speaker": "凱文．哈特（飾 Mouse）"
+    }
+   ],
+   "source": "最終版預告片，引自 Yahoo Entertainment 報導。",
+   "words": {
+    "A2": [
+     {
+      "w": "I got this",
+      "ipa": "/aɪ ˈɡɑːt ðɪs/",
+      "pos": "phr.",
+      "zh": "交給我、我搞得定",
+      "note": "（口語，= I can handle it）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Gone with the Wind",
+   "zh_title": "亂世佳人",
+   "genre": "愛情 Romance",
+   "classic": true,
+   "year": 1939,
+   "meta": "導演 Victor Fleming・克拉克．蓋博、費雯．麗",
+   "plot_zh": "美國南北戰爭前後，郝思嘉在戰火、失去與愛情中努力活下去。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"夕陽與山丘上的樹插圖\"><defs><linearGradient id=\"gw1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6b26b\"/><stop offset=\"1\" stop-color=\"#c0392b\"/></linearGradient></defs><rect width=\"96\" height=\"132\" fill=\"url(#gw1)\"/><circle cx=\"30\" cy=\"74\" r=\"18\" fill=\"#fde3a7\"/><path d=\"M0 100 q48 -30 96 0 v32 h-96z\" fill=\"#3b1f1a\"/><path d=\"M66 84 v-24\" stroke=\"#3b1f1a\" stroke-width=\"4\"/><g fill=\"#3b1f1a\"><circle cx=\"66\" cy=\"54\" r=\"10\"/><circle cx=\"57\" cy=\"60\" r=\"8\"/><circle cx=\"75\" cy=\"60\" r=\"8\"/></g></svg>",
+   "lines": [
+    {
+     "en": "Frankly, my dear, I don't give a damn.",
+     "zh": "坦白說，親愛的，我一點也不在乎。",
+     "speaker": "白瑞德（克拉克．蓋博）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 1 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B2": [
+     {
+      "w": "frankly",
+      "ipa": "/ˈfræŋkli/",
+      "pos": "adv.",
+      "zh": "坦白說"
+     },
+     {
+      "w": "dear",
+      "ipa": "/dɪr/",
+      "pos": "n.",
+      "zh": "親愛的（稱呼）",
+      "note": "（my dear；形容詞 dear 是 A1）"
+     }
+    ],
+    "C1": [
+     {
+      "w": "don't give a damn",
+      "ipa": "/doʊnt ɡɪv ə ˈdæm/",
+      "pos": "phr.",
+      "zh": "一點都不在乎",
+      "note": "（口語，帶一點粗話，正式場合別用）",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Casablanca",
+   "zh_title": "北非諜影",
+   "genre": "劇情・愛情 Drama",
+   "classic": true,
+   "year": 1942,
+   "meta": "導演 麥可．寇蒂斯・亨佛萊．鮑嘉、英格麗．褒曼",
+   "plot_zh": "二戰時的摩洛哥港口，一名美國酒館老闆重逢昔日戀人，必須在愛情與大義之間做出選擇。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"夜晚機場與飛機插圖\"><rect width=\"96\" height=\"132\" fill=\"#14213d\"/><circle cx=\"70\" cy=\"30\" r=\"12\" fill=\"#f4d35e\"/><circle cx=\"66\" cy=\"27\" r=\"10\" fill=\"#14213d\" opacity=\"0.35\"/><path d=\"M10 92 L44 84 L54 78 L58 80 L50 88 L88 96 L50 100 L18 100z\" fill=\"#e5e5e5\"/><path d=\"M44 84 L34 74 L40 74 L52 80z\" fill=\"#e5e5e5\"/><rect y=\"102\" width=\"96\" height=\"30\" fill=\"#0b132b\"/><path d=\"M0 102 h96\" stroke=\"#f4d35e\" stroke-width=\"2\" stroke-dasharray=\"8 6\"/></svg>",
+   "lines": [
+    {
+     "en": "Round up the usual suspects.",
+     "zh": "把那些老面孔都抓起來。",
+     "speaker": "雷諾隊長（克勞德．雷恩斯）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 67 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "usual",
+      "ipa": "/ˈjuːʒuəl/",
+      "pos": "adj.",
+      "zh": "平常的、慣常的",
+      "en": "normal or happening most of the time"
+     }
+    ],
+    "B1": [
+     {
+      "w": "suspect",
+      "ipa": "/ˈsʌspekt/",
+      "pos": "n.",
+      "zh": "嫌疑犯",
+      "en": "a person who may have committed a crime",
+      "note": "（重音在前是名詞；作動詞 suspect 重音在後）"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Bonnie and Clyde",
+   "zh_title": "我倆沒有明天",
+   "genre": "犯罪 Crime",
+   "classic": true,
+   "year": 1967,
+   "meta": "導演 亞瑟．潘・華倫．比提、費．唐娜薇",
+   "plot_zh": "1930 年代美國經濟大蕭條時期，一對年輕情侶組成鴛鴦大盜，開車橫越中西部搶銀行。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"公路與復古汽車插圖\"><rect width=\"96\" height=\"132\" fill=\"#f6e7c1\"/><circle cx=\"26\" cy=\"34\" r=\"16\" fill=\"#e07a3f\"/><path d=\"M0 96 L48 54 L96 96z\" fill=\"#8a817c\"/><path d=\"M44 96 L48 58 L52 96z\" fill=\"#f1e3b8\"/><g transform=\"translate(24 74)\"><rect width=\"50\" height=\"18\" rx=\"6\" fill=\"#3d405b\"/><rect x=\"10\" y=\"-10\" width=\"26\" height=\"12\" rx=\"4\" fill=\"#5c607a\"/><circle cx=\"12\" cy=\"20\" r=\"6\" fill=\"#1b1b1e\"/><circle cx=\"39\" cy=\"20\" r=\"6\" fill=\"#1b1b1e\"/></g></svg>",
+   "lines": [
+    {
+     "en": "We rob banks.",
+     "zh": "我們搶銀行。",
+     "speaker": "克萊德．巴洛（華倫．比提）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 49 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "rob",
+      "ipa": "/rɑːb/",
+      "pos": "v.",
+      "zh": "搶劫、搶奪",
+      "en": "to take money from a bank or a person by force"
+     },
+     {
+      "w": "bank",
+      "ipa": "/bæŋk/",
+      "pos": "n.",
+      "zh": "銀行",
+      "en": "a place that keeps people's money",
+      "match": "banks",
+      "note": "（robbed、robber 都和 rob 同一個字根）"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Graduate",
+   "zh_title": "畢業生",
+   "genre": "劇情 Comedy-drama",
+   "classic": true,
+   "year": 1967,
+   "meta": "導演 麥克．尼可斯・達斯汀．霍夫曼、安．班克勞馥",
+   "plot_zh": "剛大學畢業的年輕人被年長女子引誘，後來卻愛上她的女兒，在成人世界的安排裡掙扎。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"畢業帽與捲軸插圖\"><rect width=\"96\" height=\"132\" fill=\"#dce8f5\"/><g transform=\"translate(48 44)\"><polygon points=\"0,-22 34,-8 0,6 -34,-8\" fill=\"#232946\"/><path d=\"M-18 -2 V18 q18 10 36 0 V-2\" fill=\"#2e3760\"/><path d=\"M34 -8 L40 6\" stroke=\"#e2a72e\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"8\" r=\"3\" fill=\"#e2a72e\"/></g><g transform=\"translate(26 92) rotate(-12)\"><rect width=\"44\" height=\"16\" rx=\"4\" fill=\"#fbf3e0\" stroke=\"#b08b57\" stroke-width=\"2\"/><rect x=\"14\" y=\"-3\" width=\"14\" height=\"22\" fill=\"#c0392b\" opacity=\"0.85\"/></g></svg>",
+   "lines": [
+    {
+     "en": "Mrs. Robinson, you're trying to seduce me. Aren't you?",
+     "zh": "羅賓森太太，你是在引誘我，對吧？",
+     "speaker": "班傑明（達斯汀．霍夫曼）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 63 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B2": [
+     {
+      "w": "seduce",
+      "ipa": "/sɪˈduːs/",
+      "pos": "v.",
+      "zh": "誘惑、勾引",
+      "en": "to persuade someone to have sex with you",
+      "est": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Apocalypse Now",
+   "zh_title": "現代啟示錄",
+   "genre": "戰爭 War",
+   "classic": true,
+   "year": 1979,
+   "meta": "導演 法蘭西斯．柯波拉・馬丁．辛、勞勃．杜瓦",
+   "plot_zh": "越戰期間，一名美軍上尉奉命沿河深入叢林，去刺殺一位已經失控、被當成神崇拜的上校。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"夕陽、直升機與棕櫚樹插圖\"><rect width=\"96\" height=\"132\" fill=\"#3b1f1b\"/><circle cx=\"48\" cy=\"62\" r=\"30\" fill=\"#f08c3a\"/><circle cx=\"48\" cy=\"66\" r=\"22\" fill=\"#ffd166\"/><path d=\"M0 96 h96 v36 h-96z\" fill=\"#1b1110\"/><g transform=\"translate(62 30)\" fill=\"#1b1110\"><rect x=\"-14\" y=\"0\" width=\"28\" height=\"8\" rx=\"4\"/><path d=\"M-22 -2 h44\" stroke=\"#1b1110\" stroke-width=\"3\"/><path d=\"M-14 8 l-6 8 M14 8 l6 8\" stroke=\"#1b1110\" stroke-width=\"2\"/></g><path d=\"M14 112 q-4 -22 6 -34 q2 12 8 14 q0 -12 8 -18 q2 18 12 28\" stroke=\"#1b1110\" stroke-width=\"4\" fill=\"none\"/></svg>",
+   "lines": [
+    {
+     "en": "I love the smell of napalm in the morning.",
+     "zh": "我喜歡清晨汽油彈的味道。",
+     "speaker": "基爾格中校（勞勃．杜瓦）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 12 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B1": [
+     {
+      "w": "smell",
+      "ipa": "/smel/",
+      "pos": "n.",
+      "zh": "氣味、味道",
+      "en": "the thing you notice with your nose"
+     }
+    ],
+    "C1": [
+     {
+      "w": "napalm",
+      "ipa": "/ˈneɪpɑːm/",
+      "pos": "n.",
+      "zh": "凝固汽油彈",
+      "en": "a thick, sticky burning liquid used in bombs",
+      "est": true
+     }
+    ]
+   }
+  }
+ ],
+ "pattern": {
+  "A2": {
+   "sentence": "The soldier used secret information from his job, so a jury found him guilty.",
+   "name": "主句 + so + 結果子句",
+   "name_zh": "用 so 說「所以」",
+   "parts": [
+    {
+     "t": "The soldier",
+     "r": "主語"
+    },
+    {
+     "t": "used",
+     "r": "動詞・過去簡單式",
+     "n": "use 的過去式 used。"
+    },
+    {
+     "t": "secret information from his job,",
+     "r": "受詞・修飾 used",
+     "n": "from his job 說明資訊的來源。"
+    },
+    {
+     "t": "so",
+     "r": "連接詞・「所以」",
+     "n": "so 後面接的是結果。"
+    },
+    {
+     "t": "a jury",
+     "r": "主語"
+    },
+    {
+     "t": "found",
+     "r": "動詞・過去簡單式",
+     "n": "find 的過去式。"
+    },
+    {
+     "t": "him guilty.",
+     "r": "受詞 + 受詞補語",
+     "n": "find + 人 + guilty：判定某人有罪。"
+    }
+   ],
+   "explain": "這句前半說原因（用了機密資訊下注），中間用 so 帶出結果（陪審團判他有罪）。so 是對等連接詞，前後兩邊都是完整的句子，前面通常加逗號。",
+   "examples": [
+    {
+     "en": "It was raining, so we stayed at home.",
+     "zh": "那時在下雨，所以我們待在家裡。"
+    },
+    {
+     "en": "He forgot his keys, so he waited outside.",
+     "zh": "他忘了帶鑰匙，所以在外面等。"
+    }
+   ],
+   "tip": "so 和 because 不要放在同一句裡：可以說 He was tired, so he went to bed. 或 He went to bed because he was tired."
+  },
+  "B1": {
+   "sentence": "A jury in New York convicted him of wire fraud on Friday and cleared him of four other charges.",
+   "name": "convict / clear + 人 + of + 罪名",
+   "name_zh": "用 of 說「判有罪／判無罪」",
+   "parts": [
+    {
+     "t": "A jury",
+     "r": "主語",
+     "n": "jury 是陪審團，當作單數主詞。"
+    },
+    {
+     "t": "in New York",
+     "r": "介系詞片語・修飾 A jury"
+    },
+    {
+     "t": "convicted",
+     "r": "動詞・過去簡單式",
+     "n": "convict + 人 + of + 罪名：判某人有罪。"
+    },
+    {
+     "t": "him",
+     "r": "受詞"
+    },
+    {
+     "t": "of wire fraud",
+     "r": "介系詞片語・罪名",
+     "n": "of 後面接的是罪名 wire fraud（電信詐欺）。"
+    },
+    {
+     "t": "on Friday",
+     "r": "時間"
+    },
+    {
+     "t": "and",
+     "r": "連接詞"
+    },
+    {
+     "t": "cleared",
+     "r": "動詞・過去簡單式",
+     "n": "clear + 人 + of + 罪名：還某人清白、判無罪。"
+    },
+    {
+     "t": "him",
+     "r": "受詞"
+    },
+    {
+     "t": "of four other charges.",
+     "r": "介系詞片語・罪名",
+     "n": "charge 在這裡是「指控、罪名」。"
+    }
+   ],
+   "explain": "這句話用同一個句型講了兩件事：convict 某人 of 某罪（判有罪），clear 某人 of 某罪（判無罪）。兩邊的 of 都接罪名，只是動詞相反，所以句尾用 and 把兩個結果並列。",
+   "examples": [
+    {
+     "en": "The court convicted the driver of careless driving.",
+     "zh": "法院判那名駕駛不小心駕駛罪名成立。"
+    },
+    {
+     "en": "The judge cleared her of all charges.",
+     "zh": "法官判定她所有罪名不成立。"
+    }
+   ],
+   "tip": "注意介系詞是 of，不是 for：convict somebody of fraud（錯誤：convict somebody for fraud）。"
+  },
+  "B2": {
+   "sentence": "The Prva Iskra plant, one of the few producers of TNT in Europe, was destroyed in the explosions, which shook the town of Baric and caused a small tremor.",
+   "name": "主語 + 同位語 + 被動語態 + which 子句",
+   "name_zh": "先用同位語補充說明，再用 which 接著講",
+   "parts": [
+    {
+     "t": "The Prva Iskra plant,",
+     "r": "主語"
+    },
+    {
+     "t": "one of the few producers of TNT in Europe,",
+     "r": "同位語・補充說明",
+     "n": "one of the few + 複數名詞：少數幾個…之一；整段夾在逗號中間，說明這座工廠是什麼。"
+    },
+    {
+     "t": "was destroyed",
+     "r": "動詞・被動語態",
+     "n": "be + 過去分詞，重點放在工廠「被摧毀」。"
+    },
+    {
+     "t": "in the explosions,",
+     "r": "介系詞片語"
+    },
+    {
+     "t": "which shook the town of Baric",
+     "r": "非限定關係子句・修飾 explosions",
+     "n": "which 指前面的 the explosions；逗號表示這只是補充資訊。"
+    },
+    {
+     "t": "and caused a small tremor.",
+     "r": "動詞・與 shook 並列",
+     "n": "caused 和 shook 共用主語 which。"
+    }
+   ],
+   "explain": "這句的主幹很短：The plant was destroyed. 中間用同位語（one of the few producers…）補充這座工廠的身分，後面再用逗號加 which 子句補充爆炸造成的影響。拆成主幹再看，長句就不難讀。",
+   "examples": [
+    {
+     "en": "The old bridge, one of the longest in the country, was damaged by the flood, which closed the road for a week.",
+     "zh": "那座全國最長的橋之一被洪水損壞，導致道路封閉了一週。"
+    },
+    {
+     "en": "The new library, one of the largest in the region, was opened by the mayor, which made local students very happy.",
+     "zh": "那座地區最大的圖書館之一由市長揭幕，讓當地學生非常開心。"
+    }
+   ],
+   "tip": "非限定關係子句（有逗號的 which 子句）補充的是前面的名詞或整個情況，不能拿來限定「哪一個」；限定要用沒有逗號的 which/that 子句。"
+  },
+  "C1": {
+   "sentence": "Iran announced a nationwide one-day closure of government offices on Tuesday, a measure meant to conserve fuel as U.S. sanctions tighten and winter demand strains the grid.",
+   "name": "主句 + 同位語 + as 時間子句",
+   "name_zh": "用同位語解釋措施，再用 as 說明當時的背景",
+   "parts": [
+    {
+     "t": "Iran",
+     "r": "主語"
+    },
+    {
+     "t": "announced",
+     "r": "動詞・過去簡單式"
+    },
+    {
+     "t": "a nationwide one-day closure of government offices on Tuesday,",
+     "r": "受詞・名詞片語",
+     "n": "nationwide、one-day 都是修飾 closure。"
+    },
+    {
+     "t": "a measure meant to conserve fuel",
+     "r": "同位語・補充說明",
+     "n": "a measure 指的是前面「關閉政府機關」這件事；meant to… 是過去分詞片語修飾 measure。"
+    },
+    {
+     "t": "as U.S. sanctions tighten",
+     "r": "時間子句・「隨著…」",
+     "n": "as 表示兩個情況同時變化，tighten 用現在簡單式。"
+    },
+    {
+     "t": "and winter demand strains the grid.",
+     "r": "並列子句",
+     "n": "strain 當動詞是「使…吃緊」；主語 winter demand、動詞 strains 加 s。"
+    }
+   ],
+   "explain": "這句先講伊朗宣布什麼，再用同位語 a measure meant to… 說明這個決定的目的，最後用 as 帶出兩個同時發生的背景（制裁收緊、冬季需求讓電網吃緊）。新聞寫作的長句常用這種「主句 + 同位語 + as」的層層補充。",
+   "examples": [
+    {
+     "en": "The city introduced a weekend car ban, a measure meant to cut pollution as traffic keeps growing.",
+     "zh": "該市推出週末汽車禁令，這項措施旨在隨著車流持續增加而減少污染。"
+    },
+    {
+     "en": "The company froze hiring, a step meant to save money as sales slow down.",
+     "zh": "該公司凍結招聘，這項舉措是為了在銷售放緩時節省開支。"
+    }
+   ],
+   "tip": "同位語前後常各有一個逗號；拿掉逗號中間的補充後，主句要能獨立成句、語意完整。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "Bees make **honey** from flowers.",
+    "opts": [
+     "蜂蜜",
+     "牛奶",
+     "麵包"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "He took a **pill** after lunch.",
+    "opts": [
+     "糖果",
+     "藥丸",
+     "玩具"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Don't tell anyone. It's a **secret**.",
+    "opts": [
+     "秘密的",
+     "公開的",
+     "危險的"
+    ],
+    "ok": 0
+   }
+  ],
+  "B1": [
+   {
+    "q": "Washing your hands can **reduce** the risk of getting sick.",
+    "opts": [
+     "增加",
+     "減少",
+     "忘記"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The police **arrested** the thief near the bank.",
+    "opts": [
+     "釋放",
+     "追捕",
+     "逮捕"
+    ],
+    "ok": 2
+   },
+   {
+    "q": "He **bet** $100 on the horse race.",
+    "opts": [
+     "下注",
+     "捐出",
+     "借了"
+    ],
+    "ok": 0
+   }
+  ],
+  "B2": [
+   {
+    "q": "The company was accused of **fraud** after it took customers' money.",
+    "opts": [
+     "詐欺",
+     "慈善",
+     "廣告"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The **jury** found the man not guilty.",
+    "opts": [
+     "法官",
+     "陪審團",
+     "律師"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The country's main **exports** include oil and gas.",
+    "opts": [
+     "進口品",
+     "稅金",
+     "出口產品"
+    ],
+    "ok": 2
+   }
+  ],
+  "C1": [
+   {
+    "q": "The court **convicted** him of stealing state secrets.",
+    "opts": [
+     "判…無罪",
+     "判…有罪",
+     "起訴"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "New roads, bridges and power lines are all part of the **infrastructure**.",
+    "opts": [
+     "基礎設施",
+     "選舉制度",
+     "醫療保險"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The report **cited** three studies to support its claim.",
+    "opts": [
+     "反駁",
+     "刪除",
+     "引用"
+    ],
+    "ok": 2
+   }
+  ]
+ }
+}
