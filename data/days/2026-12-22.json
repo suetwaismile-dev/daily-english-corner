@@ -1,0 +1,905 @@
+{
+ "date": "2026-12-22",
+ "news_label": "12 月 15–20 日的國際與科學消息",
+ "news": [
+  {
+   "id": "scorpion",
+   "tag": "科學 Science",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"巨大蠍子化石插圖\"><rect width=\"320\" height=\"110\" fill=\"#f3e3c3\"/><rect y=\"82\" width=\"320\" height=\"28\" fill=\"#c9a66b\"/><ellipse cx=\"160\" cy=\"70\" rx=\"70\" ry=\"16\" fill=\"#6b4f2a\"/><ellipse cx=\"160\" cy=\"70\" rx=\"50\" ry=\"10\" fill=\"#8a6a3d\"/><path d=\"M230 70 Q262 60 262 36 Q262 22 250 26\" stroke=\"#6b4f2a\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M250 26 l-8 -6 l2 10z\" fill=\"#3e2c16\"/><path d=\"M90 66 Q66 56 56 44\" stroke=\"#6b4f2a\" stroke-width=\"7\" fill=\"none\"/><path d=\"M90 76 Q66 86 56 96\" stroke=\"#6b4f2a\" stroke-width=\"7\" fill=\"none\"/><path d=\"M50 38 l10 2 l-4 10 M50 102 l10 -2 l-4 -10\" stroke=\"#3e2c16\" stroke-width=\"5\" fill=\"none\"/><g stroke=\"#6b4f2a\" stroke-width=\"3\"><path d=\"M130 82 l-8 14 M150 84 l-4 14 M170 84 l4 14 M190 82 l8 14\"/></g></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+    "date": "2026-12-15",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "A scorpion as big as a table",
+     "en": "Scientists say a very old fossil is the biggest scorpion we know. It was about one meter long, as big as a small table. This **ancient** animal lived about 415 million years ago, in what is now England and Wales. For more than 150 years, the fossils sat in a **museum**. People thought they came from a different animal. Now a team has **discovered** that it was a scorpion.",
+     "zh": "科學家說，一塊很古老的化石是目前已知最大的蠍子，大約一公尺長，像一張小桌子。牠生活在約四億一千五百萬年前、今天的英格蘭和威爾斯一帶。這些化石在博物館裡放了 150 多年，大家一直以為是別的動物，現在研究團隊才發現牠是蠍子。",
+     "words": [
+      {
+       "w": "ancient",
+       "ipa": "/ˈeɪnʃənt/",
+       "pos": "adj.",
+       "zh": "古老的、遠古的",
+       "en": "very, very old",
+       "emoji": "🏺"
+      },
+      {
+       "w": "museum",
+       "ipa": "/mjuˈziːəm/",
+       "pos": "n.",
+       "zh": "博物館",
+       "en": "a building where you can see old or important things",
+       "emoji": "🏛️"
+      },
+      {
+       "w": "discover",
+       "ipa": "/dɪˈskʌvər/",
+       "pos": "v.",
+       "zh": "發現",
+       "en": "to find or learn something for the first time",
+       "emoji": "🔍",
+       "forms": [
+        "discovered"
+       ]
+      }
+     ]
+    },
+    "B1": {
+     "title": "A giant scorpion from before the first trees",
+     "en": "A **giant** scorpion about one meter long lived around 415 million years ago, at least 50 million years before the first big forests. Its claws were more than 16 centimeters long. The animal was first described in 1871, but scientists thought it was a kind of crustacean, and its tail was missing. The fossils were a **puzzle** for more than a century. This new **discovery** suggests that some early scorpions may have lived in fresh water. The team also thinks the scorpion could grow so big because there were few large predators to compete with it.",
+     "zh": "一隻約一公尺長的巨型蠍子生活在約四億一千五百萬年前，比最早的大森林還早至少五千萬年，鉗子超過 16 公分。牠在 1871 年首次被描述時被當成甲殼類動物，尾巴也不見了，這個謎團困擾學界一百多年。新研究認為早期有些蠍子可能生活在淡水裡，而牠能長這麼大，可能是因為當時很少有大型掠食者和牠競爭。",
+     "words": [
+      {
+       "w": "giant",
+       "ipa": "/ˈdʒaɪənt/",
+       "pos": "adj.",
+       "zh": "巨大的",
+       "en": "very large",
+       "emoji": "🦂"
+      },
+      {
+       "w": "puzzle",
+       "ipa": "/ˈpʌzəl/",
+       "pos": "n.",
+       "zh": "謎、難題",
+       "en": "something that is hard to understand",
+       "emoji": "🧩"
+      },
+      {
+       "w": "discovery",
+       "ipa": "/dɪˈskʌvəri/",
+       "pos": "n.",
+       "zh": "發現",
+       "en": "finding something new",
+       "emoji": "💡"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "narwhal",
+   "tag": "北極 Arctic",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"北極海裡的海豹與魚群插圖\"><rect width=\"320\" height=\"110\" fill=\"#1e3a5f\"/><rect y=\"0\" width=\"320\" height=\"30\" fill=\"#dbeafe\"/><path d=\"M0 30 h320\" stroke=\"#ffffff\" stroke-width=\"4\"/><ellipse cx=\"90\" cy=\"68\" rx=\"46\" ry=\"14\" fill=\"#64748b\"/><path d=\"M44 68 l-18 -10 l0 20z\" fill=\"#64748b\"/><path d=\"M136 64 L176 56\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><circle cx=\"124\" cy=\"64\" r=\"2.5\" fill=\"#0f172a\"/><ellipse cx=\"238\" cy=\"80\" rx=\"34\" ry=\"13\" fill=\"#94a3b8\"/><path d=\"M204 80 l-14 -8 l0 16z\" fill=\"#94a3b8\"/><circle cx=\"262\" cy=\"76\" r=\"2.5\" fill=\"#0f172a\"/><g fill=\"#fbbf24\"><path d=\"M180 44 l10 -5 l0 10z M200 40 l10 -5 l0 10z M190 54 l10 -5 l0 10z\"/></g></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Scientists discover a hidden threat to the Arctic's elusive narwhals",
+    "date": "2026-12-17",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Seals and narwhals want the same fish",
+     "en": "Narwhals are sea animals that live in the cold Arctic. Scientists from Japan worked with local Inuit **hunters** in Greenland. They looked at what 126 seals and narwhals ate. Narwhals, ringed seals and harp seals eat many of the same fish. Narwhals eat fewer kinds of food than seals, so their **diet** is small. More **competition** for food could be a big problem for them.",
+     "zh": "獨角鯨是生活在寒冷北極的海洋動物。日本科學家和格陵蘭當地的因紐特獵人合作，研究了 126 隻海豹和獨角鯨吃了什麼。結果發現獨角鯨、環斑海豹和豎琴海豹吃很多相同的魚，而獨角鯨吃的種類比海豹少，食物競爭變多會對牠們很不利。",
+     "words": [
+      {
+       "w": "hunter",
+       "ipa": "/ˈhʌntər/",
+       "pos": "n.",
+       "zh": "獵人",
+       "en": "a person who catches wild animals",
+       "emoji": "🏹",
+       "forms": [
+        "hunters"
+       ]
+      },
+      {
+       "w": "diet",
+       "ipa": "/ˈdaɪət/",
+       "pos": "n.",
+       "zh": "日常飲食",
+       "en": "the food that a person or animal usually eats",
+       "emoji": "🐟"
+      },
+      {
+       "w": "competition",
+       "ipa": "/ˌkɑːmpəˈtɪʃən/",
+       "pos": "n.",
+       "zh": "競爭",
+       "en": "trying to get something that others also want",
+       "emoji": "🏁"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Warmer water could mean less food for narwhals",
+     "en": "Researchers studied the stomachs of 126 sea animals in a fjord in Greenland between 2022 and 2024. They found 62 kinds of prey, and polar cod was the most common. Narwhals, ringed seals and harp seals often eat the same fish, so they may have to **compete** for food. Narwhals could be in the most danger because their diet is **narrow**. As the **climate** gets warmer, harp seals are expected to move farther north.",
+     "zh": "研究人員在 2022 到 2024 年間，分析了格陵蘭一處峽灣 126 隻海洋哺乳動物的胃內容物，找到 62 種獵物，最常見的是北極鱈。獨角鯨、環斑海豹和豎琴海豹常吃同樣的魚，可能要互相爭食；獨角鯨的食性最窄，處境可能最危險。隨著氣候變暖，豎琴海豹預料會往更北的地方移動。",
+     "words": [
+      {
+       "w": "compete",
+       "ipa": "/kəmˈpiːt/",
+       "pos": "v.",
+       "zh": "競爭、爭奪",
+       "en": "to try to get something that others also want",
+       "emoji": "⚔️"
+      },
+      {
+       "w": "narrow",
+       "ipa": "/ˈnæroʊ/",
+       "pos": "adj.",
+       "zh": "狹窄的、範圍小的",
+       "en": "small in range; not wide",
+       "emoji": "↔️"
+      },
+      {
+       "w": "climate",
+       "ipa": "/ˈklaɪmət/",
+       "pos": "n.",
+       "zh": "氣候",
+       "en": "the usual weather of a place over a long time",
+       "emoji": "🌡️"
+      }
+     ]
+    },
+    "B2": {
+     "title": "Shared menus put Arctic narwhals at risk",
+     "en": "A Japanese-led study of stomach contents from 126 marine mammals in Greenland has found that narwhals, ringed seals and harp seals rely on many of the same prey. Their diets **overlap** so much that competition could grow as fish move because of warming waters. Bearded seals have a more **varied** diet and feed on animals near the sea floor, so they are in a different position. Researchers also found redfish, a species usually found farther south, in the animals' diets, and they expect harp **seals** to move north as the climate warms.",
+     "zh": "日本主導的研究分析格陵蘭 126 隻海洋哺乳動物的胃內容物，發現獨角鯨、環斑海豹和豎琴海豹依賴許多相同的獵物，食性高度重疊；海水變暖使魚類分布改變，競爭可能加劇。髭海豹食性較多樣，多吃海底動物。研究也在牠們的食物中發現通常分布在更南邊的紅魚，並預料豎琴海豹會北移。",
+     "words": [
+      {
+       "w": "overlap",
+       "ipa": "/ˌoʊvərˈlæp/",
+       "pos": "v.",
+       "zh": "重疊",
+       "en": "to cover part of the same area or thing",
+       "emoji": "🔁"
+      },
+      {
+       "w": "varied",
+       "ipa": "/ˈverid/",
+       "pos": "adj.",
+       "zh": "多樣的、各式各樣的",
+       "en": "including many different kinds",
+       "emoji": "🌈"
+      },
+      {
+       "w": "seal",
+       "ipa": "/siːl/",
+       "pos": "n.",
+       "zh": "海豹",
+       "en": "a sea animal with smooth fur that eats fish",
+       "emoji": "🦭",
+       "forms": [
+        "seals"
+       ]
+      }
+     ]
+    },
+    "C1": {
+     "title": "Narrow diets may leave narwhals exposed",
+     "en": "Working with Inuit hunters in Greenland, a team led by Monica Ogawa of Japan's National Institute of Polar Research compared the stomach contents of four Arctic marine mammals. Except for bearded seals, the species occupied largely overlapping dietary **niches**, which, the researchers say, points to a high potential for competition. Narwhals, whose diet is far less varied than that of the seals, appear especially vulnerable. Ogawa argues that dietary specialization and age structure are key to the **resilience** of these animals as warming waters change where fish are found.",
+     "zh": "日本國立極地研究所的小川 Monica 團隊與格陵蘭因紐特獵人合作，比較四種北極海洋哺乳動物的胃內容物。除了髭海豹，其餘物種的食物生態位大幅重疊，代表競爭的可能性很高；食性遠比海豹單一的獨角鯨尤其脆弱。小川認為，食性專一程度和年齡結構，是這些動物在海水變暖、魚群分布改變時能否撐下去的關鍵。",
+     "words": [
+      {
+       "w": "niche",
+       "ipa": "/niːʃ/",
+       "pos": "n.",
+       "zh": "生態位；合適的位置",
+       "en": "the role and place of a species in its environment",
+       "emoji": "🧭",
+       "forms": [
+        "niches"
+       ]
+      },
+      {
+       "w": "resilience",
+       "ipa": "/rɪˈzɪliəns/",
+       "pos": "n.",
+       "zh": "恢復力、韌性",
+       "en": "the ability to recover or cope after difficulties",
+       "emoji": "💪"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "voice",
+   "tag": "健康 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"聲波與大腦插圖\"><rect width=\"320\" height=\"110\" fill=\"#ede9fe\"/><circle cx=\"80\" cy=\"55\" r=\"30\" fill=\"#f9a8d4\"/><path d=\"M64 48 q8 -10 16 0 q8 -10 16 0 M62 62 q10 8 20 0 q10 8 18 0\" stroke=\"#be185d\" stroke-width=\"3\" fill=\"none\"/><g stroke=\"#7c3aed\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M140 55 v0 M156 45 v20 M172 30 v50 M188 40 v30 M204 22 v66 M220 38 v34 M236 48 v14 M252 34 v42 M268 50 v10\"/></g></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Your voice may reveal how fast your brain and body are aging",
+    "date": "2026-12-18",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Your voice can show your age",
+     "en": "Scientists say your **voice** may **reveal** how fast your body and brain are getting older. A computer listened to 2,928 people from five countries in Latin America. It guessed each person's age from the way they spoke. Some voices sounded older than the person's real age. These people were more likely to show signs of an older brain and a weaker memory. The test is not ready for doctors yet, but one day it could help them check aging in a cheaper way.",
+     "zh": "科學家說，你的聲音可能透露你的身體和大腦老化得多快。電腦聽了拉丁美洲五個國家 2,928 人說話，從說話方式猜每個人的年齡。有些人的聲音聽起來比實際年齡老，這些人也比較可能出現大腦老化和記憶變差的跡象。這個測試還不能給醫生使用，但將來可能成為比較便宜的檢查方法。",
+     "words": [
+      {
+       "w": "voice",
+       "ipa": "/vɔɪs/",
+       "pos": "n.",
+       "zh": "聲音、嗓音",
+       "en": "the sound you make when you speak or sing",
+       "emoji": "🗣️",
+       "forms": [
+        "voices"
+       ]
+      },
+      {
+       "w": "reveal",
+       "ipa": "/rɪˈviːl/",
+       "pos": "v.",
+       "zh": "透露、顯示",
+       "en": "to show something that was hidden",
+       "emoji": "🔓"
+      }
+     ]
+    },
+    "B1": {
+     "title": "A 'speech clock' that listens for aging",
+     "en": "An international team led from Trinity College Dublin used machine learning to study the speech of 2,928 **participants** in Argentina, Chile, Colombia, Mexico and Peru. The computer listened to things like speaking speed, **pauses** and pitch, and then guessed each person's age. The scientists called the difference between real age and speech age the speech age **gap**. The bigger this gap was, the more signs of aging the scientists found in the brain and body. Healthy people had the smallest gaps, while people with Alzheimer's disease had larger ones. The tool cannot be used to diagnose illness yet.",
+     "zh": "都柏林聖三一學院帶領的國際團隊，用機器學習分析阿根廷、智利、哥倫比亞、墨西哥和秘魯 2,928 名參與者的說話方式，例如語速、停頓和音高，再推算每個人的年齡。實際年齡和「聲音年齡」之間的差距越大，大腦和身體的老化跡象就越多。健康的人差距最小，阿茲海默症患者則較大。這個工具目前還不能用來診斷疾病。",
+     "words": [
+      {
+       "w": "participant",
+       "ipa": "/pɑːrˈtɪsəpənt/",
+       "pos": "n.",
+       "zh": "參與者",
+       "en": "a person who takes part in something",
+       "emoji": "🙋",
+       "forms": [
+        "participants"
+       ]
+      },
+      {
+       "w": "pause",
+       "ipa": "/pɔːz/",
+       "pos": "n.",
+       "zh": "停頓",
+       "en": "a short stop when speaking or doing something",
+       "emoji": "⏸️",
+       "forms": [
+        "pauses"
+       ]
+      },
+      {
+       "w": "gap",
+       "ipa": "/ɡæp/",
+       "pos": "n.",
+       "zh": "差距；空隙",
+       "en": "a difference between two things",
+       "emoji": "📏",
+       "forms": [
+        "gaps"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "romania",
+   "tag": "黑海 Black Sea",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"黑海上的船與無人機插圖\"><rect width=\"320\" height=\"110\" fill=\"#94a3b8\"/><rect y=\"70\" width=\"320\" height=\"40\" fill=\"#1e3a8a\"/><path d=\"M0 74 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0\" stroke=\"#93c5fd\" stroke-width=\"2\" fill=\"none\"/><path d=\"M60 70 h120 l-14 18 h-96z\" fill=\"#334155\"/><rect x=\"130\" y=\"52\" width=\"30\" height=\"18\" fill=\"#475569\"/><path d=\"M150 40 q6 -14 0 -24 q14 10 8 26z\" fill=\"#f97316\"/><path d=\"M240 30 l30 6 l-30 6 l6 -6z\" fill=\"#cbd5e1\"/><path d=\"M226 36 l14 0\" stroke=\"#cbd5e1\" stroke-width=\"3\"/></svg>",
+   "source": {
+    "name": "CBS News",
+    "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+    "date": "2026-12-20",
+    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+   },
+   "levels": {
+    "B2": {
+     "title": "Romania blames Russia for drone attacks on ships",
+     "en": "Romania's President Nicusor Dan has said that Russian drones sent from Crimea attacked three commercial ships in the Black Sea on Friday. He said the drones' paths proved where they came from, while Moscow has repeatedly denied any role. One tanker caught fire about 7 miles south of the port of Sulina, and its **crew** were later all accounted for. On Saturday, Romanian F-16 pilots shot down a drone that had entered the country's airspace. Drones have **violated** Romanian airspace many times during the war in Ukraine, and the authorities have **attributed** many of these incursions to Russia.",
+     "zh": "羅馬尼亞總統丹（Nicusor Dan）說，週五攻擊黑海三艘商船的無人機，是從克里米亞發射的俄羅斯無人機，並以飛行軌跡為證；莫斯科一再否認涉入。其中一艘油輪在蘇利納港以南約 7 英里處起火，船員後來全數確認平安。週六，羅馬尼亞 F-16 飛行員擊落一架闖入領空的無人機。烏克蘭戰爭期間無人機多次侵犯羅馬尼亞領空，當局把其中許多歸咎於俄羅斯。",
+     "words": [
+      {
+       "w": "crew",
+       "ipa": "/kruː/",
+       "pos": "n.",
+       "zh": "（船、飛機的）全體工作人員",
+       "en": "the people who work on a ship or plane",
+       "emoji": "⚓"
+      },
+      {
+       "w": "violate",
+       "ipa": "/ˈvaɪəleɪt/",
+       "pos": "v.",
+       "zh": "侵犯；違反",
+       "en": "to break a rule or enter a place without permission",
+       "emoji": "🚫",
+       "forms": [
+        "violated"
+       ]
+      },
+      {
+       "w": "attribute",
+       "ipa": "/əˈtrɪbjuːt/",
+       "pos": "v.",
+       "zh": "把…歸因於",
+       "en": "to say that something was caused or done by someone",
+       "emoji": "👉",
+       "forms": [
+        "attributed"
+       ],
+       "note": "attribute A to B：把 A 歸因於 B"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Black Sea attacks raise fears of escalation",
+     "en": "What worries many in Europe is that Moscow may be seeking **escalation** with the continent in order to weaken its support for Ukraine. Romania's president, Nicusor Dan, said there was no doubt that the drones which struck three commercial vessels on Friday had been sent from the Crimean Peninsula, citing their trajectories and earlier examinations of drone debris. Moscow has repeatedly denied involvement. The Friday attacks were the latest in a string of **maritime** incidents off Romania and Bulgaria, both NATO members, which have left dozens dead or missing since October. A day later, Romanian F-16 pilots shot down a drone that had entered the country's airspace over the Black Sea.",
+     "zh": "歐洲不少人擔心，莫斯科可能有意和歐洲升高衝突，藉此削弱歐洲對烏克蘭的支持。羅馬尼亞總統丹表示，週五擊中三艘商船的無人機毫無疑問來自克里米亞半島，依據是飛行軌跡和先前對殘骸的檢驗；莫斯科一再否認。這是自十月以來，北約成員國羅馬尼亞和保加利亞外海一連串海上事件的最新一起，已造成數十人死亡或失蹤。隔天，羅馬尼亞 F-16 擊落一架闖入其黑海領空的無人機。",
+     "words": [
+      {
+       "w": "escalation",
+       "ipa": "/ˌeskəˈleɪʃən/",
+       "pos": "n.",
+       "zh": "（衝突的）升級、加劇",
+       "en": "a situation becoming more serious or violent",
+       "emoji": "📈",
+       "est": true
+      },
+      {
+       "w": "maritime",
+       "ipa": "/ˈmærɪtaɪm/",
+       "pos": "adj.",
+       "zh": "海上的、海事的",
+       "en": "connected with the sea or ships",
+       "emoji": "🚢",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "brazil",
+   "tag": "巴西 Brazil",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"水壩與乾涸河道插圖\"><rect width=\"320\" height=\"110\" fill=\"#fde68a\"/><rect y=\"0\" width=\"320\" height=\"110\" fill=\"#fde68a\"/><path d=\"M0 50 h110 v60 h-110z\" fill=\"#3b82f6\"/><path d=\"M110 30 h26 l14 80 h-40z\" fill=\"#9ca3af\"/><path d=\"M150 96 q60 -12 170 0 v14 h-170z\" fill=\"#d6b77a\"/><path d=\"M170 100 q40 -6 80 0\" stroke=\"#60a5fa\" stroke-width=\"3\" fill=\"none\"/><path d=\"M190 90 l8 -6 l8 6 M260 92 l6 -5 l6 5\" stroke=\"#92400e\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"270\" cy=\"26\" r=\"14\" fill=\"#f59e0b\"/></svg>",
+   "source": {
+    "name": "PBS News (AP)",
+    "title": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
+    "date": "2026-12-20",
+    "url": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand"
+   },
+   "levels": {
+    "B2": {
+     "title": "A dam, a dry river and rising power demand",
+     "en": "Belo Monte, one of the world's largest hydropower plants, supplies about 10% of Brazil's electricity. To do this, it **diverts** water from the Xingu River and can reduce the flow by up to 80% along a 130-kilometer stretch where more than two dozen Indigenous **communities** live. Local people say water sources have dried up and many fish have died. Prosecutors have warned that this year's strong El Niño could make the **drought** worse. The government says the dam is becoming more important as wind and solar power grow and data centers use more electricity, while critics question whether it is really clean energy.",
+     "zh": "巴西亞馬遜的貝盧蒙特水電站是全球最大的水電站之一，供應巴西約一成電力。它把興古河的水引走，在一段 130 公里、住著二十多個原住民社群的河段，河水流量最多可減少八成。當地人說水源乾涸、魚群大量死亡；檢察官警告今年強烈的聖嬰現象可能讓乾旱更嚴重。政府說隨著風電、太陽能和資料中心用電增加，水壩越來越重要；批評者則質疑它是否真算乾淨能源。",
+     "words": [
+      {
+       "w": "divert",
+       "ipa": "/daɪˈvɜːrt/",
+       "pos": "v.",
+       "zh": "使改道、引走",
+       "en": "to make something go a different way",
+       "emoji": "↪️",
+       "forms": [
+        "diverts"
+       ]
+      },
+      {
+       "w": "community",
+       "ipa": "/kəˈmjuːnəti/",
+       "pos": "n.",
+       "zh": "社群、社區",
+       "en": "a group of people who live in the same area",
+       "emoji": "🏘️",
+       "forms": [
+        "communities"
+       ]
+      },
+      {
+       "w": "drought",
+       "ipa": "/draʊt/",
+       "pos": "n.",
+       "zh": "乾旱",
+       "en": "a long time with little or no rain",
+       "emoji": "🏜️"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Brazil weighs a river's health against the power grid",
+     "en": "For Josiel Jacinto Pereira Juruna, an **Indigenous** leader living less than 10 kilometers from the Belo Monte dam, the question is simple: “Why should we be **sacrificed**?” Officials counter that the plant, which supplies about a tenth of Brazil's electricity, is increasingly important for grid stability as wind and solar expand and demand from data centers climbs. An independent monitoring group formed by local communities and scientists wants at least 70% of the river's flow to stay in the Volta Grande, but the dam's operator has proposed a revised plan that, the group argues, could let less water through during the high-water season than current rules require. A senior energy official warned that diverting less water would push up electricity rates.",
+     "zh": "住在貝盧蒙特水壩不到 10 公里外的原住民領袖 Juruna 問得直接：「為什麼要犧牲我們？」官員則認為，這座供應巴西約十分之一電力的電廠，在風電、太陽能擴張和資料中心用電攀升之際，對電網穩定越來越重要。由當地社群和科學家組成的獨立監測團體要求至少七成河水留在 Volta Grande 河段，但他們認為營運商提出的修訂計畫，在豐水期放流的水可能比現行規定還少。能源官員則警告，少引水會推高電價。",
+     "words": [
+      {
+       "w": "indigenous",
+       "ipa": "/ɪnˈdɪdʒənəs/",
+       "pos": "adj.",
+       "zh": "原住民的；本地固有的",
+       "en": "belonging to the people who first lived in a place",
+       "emoji": "🌿",
+       "est": true
+      },
+      {
+       "w": "sacrifice",
+       "ipa": "/ˈsækrɪfaɪs/",
+       "pos": "v.",
+       "zh": "犧牲",
+       "en": "to give up something or someone for another purpose",
+       "emoji": "⚖️",
+       "forms": [
+        "sacrificed"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ontario",
+   "tag": "美國 United States",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"湖泊地圖與法槌插圖\"><rect width=\"320\" height=\"110\" fill=\"#ecfeff\"/><path d=\"M40 60 q30 -30 90 -20 q60 10 90 -6 q30 -10 50 14 q-20 30 -80 26 q-70 -4 -110 6 q-40 4 -40 -20z\" fill=\"#38bdf8\"/><path d=\"M30 92 h260\" stroke=\"#0f766e\" stroke-width=\"3\"/><rect x=\"222\" y=\"62\" width=\"44\" height=\"16\" rx=\"3\" fill=\"#92400e\" transform=\"rotate(-25 244 70)\"/><rect x=\"240\" y=\"72\" width=\"8\" height=\"34\" fill=\"#a16207\" transform=\"rotate(-25 244 70)\"/></svg>",
+   "source": {
+    "name": "PBS News (AP)",
+    "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+    "date": "2026-12-20",
+    "url": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario"
+   },
+   "levels": {
+    "B2": {
+     "title": "Two local governments sue over 'Lake America'",
+     "en": "The city of Rochester and Monroe County in upstate New York have filed a **lawsuit** against President Donald Trump over his order to rename Lake Ontario \"Lake America\". Trump signed the **executive** order in August, during a trade war with Canada. The two governments call the change \"**petty** and unlawful\". They say that the president not only lacked the authority but also skipped a legal requirement to ask the public, tribal governments and Canada for their views. The name Ontario comes from a Huron word meaning \"lake of shining waters\".",
+     "zh": "紐約州北部的羅徹斯特市和門羅郡，就川普把安大略湖改名為「美國湖」一事提告。川普在八月和加拿大貿易戰期間簽署這項行政命令。兩地政府稱這次改名「小氣又違法」，並主張總統不但沒有這項權力，還跳過了必須徵詢公眾、部落政府和加拿大意見的法定程序。「安大略」一名來自休倫族語，意思是「閃耀之水的湖」。",
+     "words": [
+      {
+       "w": "lawsuit",
+       "ipa": "/ˈlɔːsuːt/",
+       "pos": "n.",
+       "zh": "訴訟",
+       "en": "a case brought to a court of law",
+       "emoji": "⚖️"
+      },
+      {
+       "w": "executive",
+       "ipa": "/ɪɡˈzekjətɪv/",
+       "pos": "adj.",
+       "zh": "行政的",
+       "en": "connected with the part of government that carries out laws",
+       "emoji": "🏛️",
+       "note": "executive order：行政命令"
+      },
+      {
+       "w": "petty",
+       "ipa": "/ˈpeti/",
+       "pos": "adj.",
+       "zh": "小氣的、心胸狹窄的；瑣碎的",
+       "en": "unkind about small things; not important",
+       "emoji": "🙄"
+      }
+     ]
+    },
+    "C1": {
+     "title": "A fight over a lake's name tests presidential power",
+     "en": "Monroe County Executive Adam Bello says the lawsuit is about the rule of law and the limits of presidential power, arguing that his community was \"denied a voice in a decision that directly affects us.\" Filed on Friday, the case asks a court to declare Trump's executive order unlawful and to **nullify** the renaming of Lake Ontario, the smallest of the Great Lakes. The **plaintiffs** argue that the order skipped required **consultation** with the public, tribal governments and Canada. Google and Apple have already relabeled the lake on their digital maps, while a White House spokesperson said Trump was putting America First.",
+     "zh": "門羅郡郡長 Adam Bello 說，這場訴訟關乎法治和總統權力的界線，並指當地社區「在一個直接影響我們的決定中被剝奪了發言權」。案件週五提出，要求法院宣告川普的行政命令違法，並讓五大湖中最小的安大略湖改名無效。原告主張，這道命令跳過了必須與公眾、部落政府和加拿大進行的諮詢。Google 和 Apple 已在數位地圖上改了標示；白宮發言人則說川普是在落實「美國優先」。",
+     "words": [
+      {
+       "w": "nullify",
+       "ipa": "/ˈnʌlɪfaɪ/",
+       "pos": "v.",
+       "zh": "使無效、取消",
+       "en": "to make something have no legal force",
+       "emoji": "❌",
+       "est": true
+      },
+      {
+       "w": "plaintiff",
+       "ipa": "/ˈpleɪntɪf/",
+       "pos": "n.",
+       "zh": "原告",
+       "en": "the person or group who brings a case to court",
+       "emoji": "👩‍⚖️",
+       "forms": [
+        "plaintiffs"
+       ],
+       "est": true
+      },
+      {
+       "w": "consultation",
+       "ipa": "/ˌkɑːnsəlˈteɪʃən/",
+       "pos": "n.",
+       "zh": "諮詢、徵求意見",
+       "en": "asking people for their opinion before deciding",
+       "emoji": "💬"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "Sudden Impact",
+   "zh_title": "撥雲見日",
+   "genre": "動作 Action",
+   "classic": true,
+   "year": 1983,
+   "meta": "導演 Clint Eastwood・Clint Eastwood",
+   "plot_zh": "硬派警探哈利．卡拉漢追查一連串槍殺案，逐漸發現背後藏著一段復仇故事。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"雨夜街燈插圖\"><rect width=\"96\" height=\"132\" fill=\"#1f2937\"/><rect x=\"62\" y=\"20\" width=\"4\" height=\"96\" fill=\"#9ca3af\"/><path d=\"M52 20 h24 l-6 10 h-12z\" fill=\"#fbbf24\"/><path d=\"M58 30 l-20 86 h56 l-20 -86z\" fill=\"#fbbf24\" opacity=\"0.18\"/><g stroke=\"#93c5fd\" stroke-width=\"1\"><path d=\"M10 10 l-4 12 M24 30 l-4 12 M14 56 l-4 12 M30 78 l-4 12 M86 50 l-4 12\"/></g><rect y=\"116\" width=\"96\" height=\"16\" fill=\"#111827\"/></svg>",
+   "lines": [
+    {
+     "en": "Go ahead, make my day.",
+     "zh": "來啊，讓我今天開心一下。",
+     "speaker": "Harry Callahan（Clint Eastwood）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 6 名",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "A2": [
+     {
+      "w": "ahead",
+      "ipa": "/əˈhed/",
+      "pos": "adv.",
+      "zh": "向前；（go ahead）請便、來吧",
+      "en": "go ahead: start or do something, often said to let someone act"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Sunset Blvd.",
+   "zh_title": "日落大道",
+   "genre": "劇情 Drama",
+   "classic": true,
+   "year": 1950,
+   "meta": "導演 Billy Wilder・Gloria Swanson、William Holden",
+   "plot_zh": "一名落魄編劇誤入過氣默片女星的豪宅，被捲進她重返銀幕的執念。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"落日與老式攝影機插圖\"><rect width=\"96\" height=\"132\" fill=\"#7c2d12\"/><circle cx=\"48\" cy=\"54\" r=\"24\" fill=\"#fb923c\"/><rect y=\"66\" width=\"96\" height=\"66\" fill=\"#431407\"/><rect x=\"28\" y=\"84\" width=\"34\" height=\"20\" rx=\"3\" fill=\"#d6d3d1\"/><circle cx=\"36\" cy=\"80\" r=\"7\" fill=\"#a8a29e\"/><circle cx=\"54\" cy=\"80\" r=\"7\" fill=\"#a8a29e\"/><path d=\"M62 90 l12 -6 v20 l-12 -6z\" fill=\"#d6d3d1\"/><path d=\"M40 104 l-8 18 M50 104 l8 18\" stroke=\"#d6d3d1\" stroke-width=\"3\"/></svg>",
+   "lines": [
+    {
+     "en": "All right, Mr. DeMille, I'm ready for my close-up.",
+     "zh": "好了，迪米爾先生，我準備好拍特寫了。",
+     "speaker": "Norma Desmond（Gloria Swanson）"
+    },
+    {
+     "en": "I am big! It's the pictures that got small.",
+     "zh": "我還是大明星！是電影變小了。",
+     "speaker": "Norma Desmond（Gloria Swanson）"
+    },
+    {
+     "en": "We didn't need dialogue. We had faces.",
+     "zh": "我們不需要對白，我們有臉孔。",
+     "speaker": "Norma Desmond（Gloria Swanson）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 7、24 名；台詞文字取自：AFI 官網百大台詞榜、AFI 百大台詞 400 句入圍名單（Filmsite 整理）",
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/",
+   "words": {
+    "B1": [
+     {
+      "w": "dialogue",
+      "ipa": "/ˈdaɪəlɔːɡ/",
+      "pos": "n.",
+      "zh": "對白、對話",
+      "en": "the words that characters speak in a film or play"
+     }
+    ],
+    "B2": [
+     {
+      "w": "picture",
+      "ipa": "/ˈpɪktʃər/",
+      "pos": "n.",
+      "zh": "（the pictures）電影",
+      "en": "old-fashioned: films or the cinema",
+      "note": "這裡的 pictures 指電影，不是照片",
+      "match": "pictures"
+     }
+    ],
+    "C1": [
+     {
+      "w": "close-up",
+      "ipa": "/ˈkloʊs ʌp/",
+      "pos": "n.",
+      "zh": "特寫鏡頭",
+      "en": "a photo or film shot taken from very near",
+      "est": true
+     }
+    ]
+   }
+  }
+ ],
+ "movie_note": "兩部經典老片的台詞都來自美國電影學會（AFI）的百大台詞名單。",
+ "pattern": {
+  "A2": {
+   "sentence": "It was about one meter long, as big as a small table.",
+   "name": "as + 形容詞 + as …",
+   "name_zh": "同級比較：說「和…一樣…」",
+   "parts": [
+    {
+     "t": "It",
+     "r": "主語"
+    },
+    {
+     "t": "was",
+     "r": "動詞・過去式"
+    },
+    {
+     "t": "about one meter long,",
+     "r": "補語・長度",
+     "n": "數字 + 單位 + long：…長"
+    },
+    {
+     "t": "as big as a small table.",
+     "r": "同級比較",
+     "n": "as big as：和…一樣大"
+    }
+   ],
+   "explain": "as + 形容詞原級 + as 用來說兩樣東西「一樣」大、高、快。前面的 one meter long 則是英文說長度的固定順序：數字、單位，最後才是 long。",
+   "examples": [
+    {
+     "en": "My little brother is as tall as me now.",
+     "zh": "我弟弟現在和我一樣高了。"
+    },
+    {
+     "en": "This bag is as heavy as a big book.",
+     "zh": "這個包包和一本厚書一樣重。"
+    }
+   ],
+   "tip": "as 和 as 中間要用原級：as big as，不能說 as bigger as。"
+  },
+  "B1": {
+   "sentence": "The bigger this gap was, the more signs of aging the scientists found in the brain and body.",
+   "name": "The + 比較級 …, the + 比較級 …",
+   "name_zh": "越…就越…",
+   "parts": [
+    {
+     "t": "The bigger",
+     "r": "the + 比較級（條件）"
+    },
+    {
+     "t": "this gap was,",
+     "r": "主語 + 動詞"
+    },
+    {
+     "t": "the more signs of aging",
+     "r": "the + 比較級 + 名詞（結果）",
+     "n": "more 後面可以直接接名詞"
+    },
+    {
+     "t": "the scientists found",
+     "r": "主語 + 動詞・過去式"
+    },
+    {
+     "t": "in the brain and body.",
+     "r": "地點"
+    }
+   ],
+   "explain": "兩個「the + 比較級」放在一起，表示一邊增加，另一邊也跟著增加，也就是中文的「越…越…」。注意比較級要放在句子最前面，主語和動詞放在後面。",
+   "examples": [
+    {
+     "en": "The more you practice, the easier it gets.",
+     "zh": "你練習得越多，就越容易。"
+    },
+    {
+     "en": "The earlier we leave, the less traffic we will meet.",
+     "zh": "我們越早出發，遇到的車就越少。"
+    }
+   ],
+   "tip": "不要漏掉 the：說 The more you read, the more you learn，不說 More you read, more you learn。"
+  },
+  "B2": {
+   "sentence": "They say that the president not only lacked the authority but also skipped a legal requirement to ask the public, tribal governments and Canada for their views.",
+   "name": "not only A but also B",
+   "name_zh": "不但…而且…：一次列出兩個理由",
+   "parts": [
+    {
+     "t": "They say",
+     "r": "主語 + 動詞"
+    },
+    {
+     "t": "that the president",
+     "r": "that 子句・主語"
+    },
+    {
+     "t": "not only lacked the authority",
+     "r": "not only + 動詞片語 A"
+    },
+    {
+     "t": "but also skipped a legal requirement",
+     "r": "but also + 動詞片語 B",
+     "n": "A 和 B 詞性要一致，這裡都是過去式動詞"
+    },
+    {
+     "t": "to ask the public, tribal governments and Canada for their views.",
+     "r": "不定詞・說明 requirement 的內容",
+     "n": "ask sb for sth：向某人徵求某物"
+    }
+   ],
+   "explain": "not only A but also B 把兩點並列，而且強調第二點更進一步。A 和 B 必須是同一種結構，這句兩邊都是「過去式動詞 + 受詞」，讀起來才平衡。",
+   "examples": [
+    {
+     "en": "The new café not only serves good coffee but also stays open late.",
+     "zh": "那家新咖啡館不但咖啡好喝，而且營業到很晚。"
+    },
+    {
+     "en": "She not only finished the report but also checked every number twice.",
+     "zh": "她不但寫完報告，還把每個數字都核對了兩次。"
+    }
+   ],
+   "tip": "Not only 放句首時要倒裝：Not only did he lack the authority, but he also…。"
+  },
+  "C1": {
+   "sentence": "What worries many in Europe is that Moscow may be seeking escalation with the continent in order to weaken its support for Ukraine.",
+   "name": "What 子句當主語 + is + that 子句",
+   "name_zh": "準分裂句：先吊胃口，再說重點",
+   "parts": [
+    {
+     "t": "What worries many in Europe",
+     "r": "What 子句・主語",
+     "n": "「讓歐洲很多人擔心的事」"
+    },
+    {
+     "t": "is",
+     "r": "動詞"
+    },
+    {
+     "t": "that Moscow may be seeking escalation with the continent",
+     "r": "that 子句・補語（重點）",
+     "n": "may be + V-ing：可能正在…"
+    },
+    {
+     "t": "in order to weaken its support for Ukraine.",
+     "r": "目的",
+     "n": "in order to：為了"
+    }
+   ],
+   "explain": "What 子句先把「擔心的事」當作話題丟出來，再用 is that… 揭曉內容，比直接說 Many in Europe worry that… 更有強調效果。新聞和評論常用這種句型突顯真正的焦點。",
+   "examples": [
+    {
+     "en": "What surprised me most was that nobody complained.",
+     "zh": "最讓我驚訝的是，沒有人抱怨。"
+    },
+    {
+     "en": "What we need now is a plan that everyone can follow.",
+     "zh": "我們現在需要的，是一個大家都能照著做的計畫。"
+    }
+   ],
+   "tip": "What 子句當主語時動詞通常用單數：What worries them is…，不是 are。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "Scientists found the bones of an **ancient** animal.",
+    "opts": [
+     "古老的",
+     "可愛的",
+     "生病的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "We visited a **museum** to see very old things.",
+    "opts": [
+     "醫院",
+     "博物館",
+     "超市"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Narwhals and seals may face more **competition** for food.",
+    "opts": [
+     "禮物",
+     "天氣",
+     "競爭"
+    ],
+    "ok": 2
+   }
+  ],
+  "B1": [
+   {
+    "q": "The old fossil was a **puzzle** for scientists for many years.",
+    "opts": [
+     "謎、難題",
+     "玩具",
+     "獎品"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "Harp seals may move north as the **climate** gets warmer.",
+    "opts": [
+     "季節",
+     "氣候",
+     "地圖"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "There was a long **pause** before she answered.",
+    "opts": [
+     "笑聲",
+     "問題",
+     "停頓"
+    ],
+    "ok": 2
+   }
+  ],
+  "B2": [
+   {
+    "q": "The tanker's **crew** were all accounted for.",
+    "opts": [
+     "船員",
+     "貨物",
+     "乘客的行李"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The dam **diverts** water from the river.",
+    "opts": [
+     "淨化",
+     "引走、使改道",
+     "儲存"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Two local governments filed a **lawsuit** against the president.",
+    "opts": [
+     "請願信",
+     "抗議遊行",
+     "訴訟"
+    ],
+    "ok": 2
+   }
+  ],
+  "C1": [
+   {
+    "q": "Officials fear further **escalation** in the Black Sea.",
+    "opts": [
+     "升級、加劇",
+     "和解",
+     "調查"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The species occupy overlapping dietary **niches**.",
+    "opts": [
+     "遷徙路線",
+     "生態位",
+     "棲息洞穴"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The plaintiffs want the court to **nullify** the order.",
+    "opts": [
+     "延後",
+     "公布",
+     "使無效"
+    ],
+    "ok": 2
+   }
+  ]
+ }
+}
