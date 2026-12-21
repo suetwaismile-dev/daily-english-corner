@@ -1,0 +1,4 @@
+{
+ "_说明": "新片台词待审清单。每周六由 auto_update.py --propose-new 自动加入，每句都已在 source_url 网页上逐字核对过。审核方法：觉得某部可以，就把它的 \"status\" 从 \"pending\" 改成 \"approved\"；不要的改成 \"rejected\"（留着可以防止下次再被提议）。只有 approved 的条目会在下一次每日运行时并入 quotes_bank.json。",
+ "pending": []
+}

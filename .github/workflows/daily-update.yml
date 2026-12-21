@@ -1,0 +1,99 @@
+name: Smile Words daily update
+
+# 放到 daily-english-corner 仓库的 .github/workflows/daily-update.yml
+on:
+  schedule:
+    - cron: '0 0 * * *'   # UTC 00:00 = 北京时间 08:00（GitHub 定时任务可能延迟几分钟到几十分钟）
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '指定日期 YYYY-MM-DD（留空 = 北京时间今天）'
+        required: false
+        default: ''
+      propose:
+        description: '顺便跑一次「新片台词提议」（平时只在星期六自动跑）'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      HAS_MAIL: ${{ secrets.QQ_SMTP_USER != '' && secrets.QQ_SMTP_PASS != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python deps
+        run: pip install --no-cache-dir google-genai trafilatura
+
+      - name: Generate today's day file (Gemini + RSS, validate & retry)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}   # 可选：在 Settings → Variables 设定，留空则脚本自动选可用 flash
+          TZ: Asia/Shanghai
+          TARGET_DATE: ${{ inputs.date }}
+        run: python3 tools/auto_update.py
+
+      # 每周六（北京时间）让 Gemini 提议 1–2 部新片台词，逐句到来源页核对后放进 tools/pending_quotes.json 等用户审核。
+      # 不是星期六时脚本自己会跳过；这一步出错也不影响当天网站更新。
+      - name: Propose new-film quotes for review (weekly)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TZ: Asia/Shanghai
+        run: |
+          if [ "${{ inputs.propose }}" = "true" ]; then
+            python3 tools/auto_update.py --propose-new --force
+          else
+            python3 tools/auto_update.py --propose-new
+          fi
+
+      - name: Final build check
+        run: python3 tools/build.py
+
+      - name: Commit and push
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data index.html archive tools/quotes_bank.json tools/pending_quotes.json
+          if git diff --cached --quiet; then
+            echo "没有新变更，跳过提交"
+            exit 0
+          fi
+          D="${{ inputs.date }}"
+          [ -z "$D" ] && D=$(TZ=Asia/Shanghai date +%F)
+          git commit -m "Daily update $D"
+          # 过渡期 WorkBuddy 也可能推送，先 rebase 再推，避免 non-fast-forward 失败
+          git pull --rebase origin main
+          git push origin main
+
+      # 可选：失败时发邮件。只有在仓库 Secrets 里配了 QQ_SMTP_USER / QQ_SMTP_PASS（QQ 邮箱 SMTP 授权码）才会执行，没配就自动跳过
+      - name: Notify failure by mail
+        if: failure() && env.HAS_MAIL == 'true'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.qq.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.QQ_SMTP_USER }}
+          password: ${{ secrets.QQ_SMTP_PASS }}
+          from: ${{ secrets.QQ_SMTP_USER }}
+          to: suetwaismile@qq.com
+          subject: '[Smile Words] 今日自动更新失败，需要手动处理'
+          body: "GitHub Actions 运行失败：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

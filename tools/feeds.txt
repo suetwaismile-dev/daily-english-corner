@@ -1,0 +1,15 @@
+# category<TAB>url
+# category: science / health / world （只影響篩選權重，可自行增減）
+science	https://www.sciencedaily.com/rss/top/science.xml
+health	https://www.sciencedaily.com/rss/health_medicine.xml
+science	https://phys.org/rss-feed/
+world	https://feeds.bbci.co.uk/news/world/rss.xml
+world	https://www.aljazeera.com/xml/rss/all.xml
+world	https://rss.dw.com/rdf/rss-en-world
+world	https://www.pbs.org/newshour/feeds/rss/world
+world	https://www.cbsnews.com/latest/rss/world
+world	https://feeds.skynews.com/feeds/rss/world.xml
+world	https://www.france24.com/en/rss
+world	https://www.japantimes.co.jp/feed/
+world	https://www.straitstimes.com/news/world/rss.xml
+world	https://www.abc.net.au/news/feed/51120/rss.xml
