@@ -1,0 +1,886 @@
+{
+ "date": "2026-12-23",
+ "news_label": "12 月 20–21 日的國際消息",
+ "news": [
+  {
+   "id": "bees",
+   "tag": "動物 Animals",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"蜜蜂與花朵插圖\"><rect width=\"320\" height=\"110\" fill=\"#fef3c7\"/><rect y=\"86\" width=\"320\" height=\"24\" fill=\"#86efac\"/><g fill=\"#f472b6\"><circle cx=\"70\" cy=\"70\" r=\"10\"/><circle cx=\"84\" cy=\"62\" r=\"10\"/><circle cx=\"84\" cy=\"78\" r=\"10\"/><circle cx=\"98\" cy=\"70\" r=\"10\"/></g><circle cx=\"84\" cy=\"70\" r=\"7\" fill=\"#facc15\"/><path d=\"M84 80 v20\" stroke=\"#16a34a\" stroke-width=\"3\"/><ellipse cx=\"190\" cy=\"50\" rx=\"22\" ry=\"14\" fill=\"#facc15\"/><path d=\"M178 38 v24 M190 36 v28 M202 38 v24\" stroke=\"#1f2937\" stroke-width=\"5\"/><ellipse cx=\"184\" cy=\"32\" rx=\"12\" ry=\"8\" fill=\"#e0f2fe\" opacity=\"0.9\"/><ellipse cx=\"198\" cy=\"32\" rx=\"12\" ry=\"8\" fill=\"#e0f2fe\" opacity=\"0.9\"/><circle cx=\"214\" cy=\"48\" r=\"7\" fill=\"#1f2937\"/><path d=\"M150 60 q-20 10 -40 4\" stroke=\"#92400e\" stroke-width=\"2\" stroke-dasharray=\"4 4\" fill=\"none\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+    "date": "2026-12-21",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Better food for bees",
+     "en": "Bees are small **insects**, but they help farmers a lot. They get important food from flowers. Bees cannot make this food on their own. Scientists in England made a new bee food with yeast. Bees with the new food **raised** up to 15 times more young bees than other bees.",
+     "zh": "蜜蜂是小昆蟲，卻對農夫幫助很大。牠們從花朵取得重要的養分，自己做不出來。英國的科學家用酵母做出新的蜜蜂食物，吃這種食物的蜂群，養大的幼蜂最多是其他蜂群的 15 倍。",
+     "words": [
+      {
+       "w": "insect",
+       "ipa": "/ˈɪnsekt/",
+       "pos": "n.",
+       "zh": "昆蟲",
+       "en": "a very small animal with six legs",
+       "emoji": "🐞",
+       "forms": [
+        "insects"
+       ]
+      },
+      {
+       "w": "raise",
+       "ipa": "/reɪz/",
+       "pos": "v.",
+       "zh": "養育、撫養",
+       "en": "to take care of young animals or children until they grow up",
+       "emoji": "🐣",
+       "forms": [
+        "raised"
+       ]
+      }
+     ]
+    },
+    "B1": {
+     "title": "Yeast gives bees the nutrients they were missing",
+     "en": "Bees need special fats called sterols, which they normally get from pollen, but they cannot make them themselves. A team led by the University of Oxford changed a type of yeast so that it makes six of these **nutrients**. The yeast was dried into a powder and added to bee food. In three-month trials inside closed **greenhouses**, colonies on the new food raised up to 15 times as many young bees. This matters because more than 70% of leading **crops** benefit from animals that carry pollen.",
+     "zh": "蜜蜂需要一種叫固醇的脂質，平常從花粉取得，自己無法製造。牛津大學帶領的團隊改造酵母，讓它做出六種這類養分，再把酵母曬乾磨粉加進蜂糧。在密閉溫室裡為期三個月的試驗中，吃新蜂糧的蜂群養大的幼蜂最多多出 15 倍。這很重要，因為七成以上的主要農作物都靠動物傳粉。",
+     "words": [
+      {
+       "w": "nutrient",
+       "ipa": "/ˈnuːtriənt/",
+       "pos": "n.",
+       "zh": "養分、營養素",
+       "en": "a substance that plants or animals need to live and grow",
+       "emoji": "🥦",
+       "forms": [
+        "nutrients"
+       ]
+      },
+      {
+       "w": "greenhouse",
+       "ipa": "/ˈɡriːnhaʊs/",
+       "pos": "n.",
+       "zh": "溫室",
+       "en": "a glass building where plants are grown",
+       "emoji": "🏡",
+       "forms": [
+        "greenhouses"
+       ]
+      },
+      {
+       "w": "crop",
+       "ipa": "/krɑːp/",
+       "pos": "n.",
+       "zh": "農作物",
+       "en": "a plant that farmers grow for food",
+       "emoji": "🌾",
+       "forms": [
+        "crops"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ozone",
+   "tag": "環境 Environment",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"地球與南極臭氧洞插圖\"><rect width=\"320\" height=\"110\" fill=\"#0f172a\"/><g fill=\"#fff\"><circle cx=\"30\" cy=\"20\" r=\"1.5\"/><circle cx=\"280\" cy=\"18\" r=\"1.5\"/><circle cx=\"250\" cy=\"90\" r=\"1.5\"/><circle cx=\"60\" cy=\"88\" r=\"1.5\"/></g><circle cx=\"160\" cy=\"55\" r=\"44\" fill=\"#2563eb\"/><path d=\"M126 40 q14 -10 30 0 q10 8 24 2 l6 14 q-20 10 -36 2 q-14 -6 -26 4z\" fill=\"#22c55e\"/><ellipse cx=\"160\" cy=\"88\" rx=\"26\" ry=\"9\" fill=\"#a855f7\" opacity=\"0.75\"/><ellipse cx=\"160\" cy=\"92\" rx=\"14\" ry=\"5\" fill=\"#f1f5f9\"/><rect x=\"232\" y=\"26\" width=\"18\" height=\"10\" fill=\"#cbd5e1\"/><rect x=\"216\" y=\"28\" width=\"14\" height=\"6\" fill=\"#38bdf8\"/><rect x=\"252\" y=\"28\" width=\"14\" height=\"6\" fill=\"#38bdf8\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+    "date": "2026-12-21",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "A big hole in the sky over Antarctica",
+     "en": "Every year, a hole opens in the ozone high above Antarctica. This year the hole is very big. It is about 31% bigger than the **average**. It covers a larger **area** than Antarctica itself. Scientists say this is not a big worry. The hole usually closes by the end of December, and the sky goes back to **normal**.",
+     "zh": "每年南極上空的臭氧層都會出現一個破洞，今年的特別大，比平均大約 31%，面積比整個南極大陸還大。科學家說不必太擔心，破洞通常在 12 月底前會合上，一切回到正常。",
+     "words": [
+      {
+       "w": "average",
+       "ipa": "/ˈævərɪdʒ/",
+       "pos": "n.",
+       "zh": "平均",
+       "en": "the usual amount, found by adding numbers and dividing",
+       "emoji": "📊"
+      },
+      {
+       "w": "area",
+       "ipa": "/ˈeriə/",
+       "pos": "n.",
+       "zh": "面積；地區",
+       "en": "the size of a surface, or a part of a place",
+       "emoji": "🗺️"
+      },
+      {
+       "w": "normal",
+       "ipa": "/ˈnɔːrməl/",
+       "pos": "adj.",
+       "zh": "正常的",
+       "en": "usual and expected",
+       "emoji": "✅"
+      }
+     ]
+    },
+    "B1": {
+     "title": "One of the largest ozone holes in 48 years",
+     "en": "The ozone hole over Antarctica in 2026 is one of the biggest in 48 years. On September 20 it covered about 27.3 million square kilometers. It was measured by a European **satellite** called Sentinel-5P. A strong, long-lasting wind system around the pole kept the cold **atmosphere** good for destroying ozone. Still, the European Space Agency says the long-term **recovery** of the ozone is on track.",
+     "zh": "2026 年南極上空的臭氧洞是 48 年來最大之一，9 月 20 日面積約 2730 萬平方公里，由歐洲的 Sentinel-5P 衛星測得。極地周圍一股強勁又持久的氣流，讓寒冷的大氣一直適合臭氧被破壞。不過歐洲太空總署表示，臭氧的長期復原仍在正軌上。",
+     "words": [
+      {
+       "w": "satellite",
+       "ipa": "/ˈsætəlaɪt/",
+       "pos": "n.",
+       "zh": "人造衛星",
+       "en": "a machine sent into space to go around the Earth",
+       "emoji": "🛰️"
+      },
+      {
+       "w": "atmosphere",
+       "ipa": "/ˈætməsfɪr/",
+       "pos": "n.",
+       "zh": "大氣層",
+       "en": "the air around the Earth",
+       "emoji": "🌍"
+      },
+      {
+       "w": "recovery",
+       "ipa": "/rɪˈkʌvəri/",
+       "pos": "n.",
+       "zh": "恢復、復原",
+       "en": "the process of getting better again",
+       "emoji": "📈"
+      }
+     ]
+    },
+    "B2": {
+     "title": "Large ozone hole is 'not necessarily cause for alarm'",
+     "en": "Antarctica's 2026 **ozone** hole grew to one of the largest sizes seen in 48 years, just a year after it was the fifth-smallest since 1992. By September 20 it was about 31% larger than the average for that date over the previous two decades. An unusually strong polar vortex kept conditions right for ozone loss for longer than normal. The European Space Agency says natural changes from year to year explain the size, and that the hole should **shrink** and close by the end of December.",
+     "zh": "南極 2026 年的臭氧洞是 48 年來最大之一，而前一年它還是 1992 年以來第五小。到 9 月 20 日，面積比過去 20 年同一天的平均大約 31%。異常強勁的極地渦旋讓臭氧流失的條件維持得比平常久。歐洲太空總署說，這是每年的自然變化造成的，破洞應該會縮小，並在 12 月底前合上。",
+     "words": [
+      {
+       "w": "ozone",
+       "ipa": "/ˈoʊzoʊn/",
+       "pos": "n.",
+       "zh": "臭氧",
+       "en": "a gas high above the Earth that protects us from the sun’s harmful light",
+       "emoji": "☀️"
+      },
+      {
+       "w": "shrink",
+       "ipa": "/ʃrɪŋk/",
+       "pos": "v.",
+       "zh": "縮小",
+       "en": "to become smaller",
+       "emoji": "🤏"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "christmas",
+   "tag": "文化 Culture",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"日曆與星星插圖\"><rect width=\"320\" height=\"110\" fill=\"#1e3a5f\"/><circle cx=\"250\" cy=\"30\" r=\"14\" fill=\"#fde68a\"/><g fill=\"#fde68a\"><circle cx=\"40\" cy=\"20\" r=\"2\"/><circle cx=\"90\" cy=\"40\" r=\"1.5\"/><circle cx=\"290\" cy=\"70\" r=\"2\"/></g><rect x=\"110\" y=\"20\" width=\"100\" height=\"78\" rx=\"6\" fill=\"#fff\"/><rect x=\"110\" y=\"20\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#dc2626\"/><text x=\"160\" y=\"80\" font-size=\"34\" text-anchor=\"middle\" fill=\"#1f2937\" font-family=\"sans-serif\">25</text><path d=\"M60 98 l20 -50 l20 50z\" fill=\"#15803d\"/><rect x=\"76\" y=\"98\" width=\"8\" height=\"8\" fill=\"#78350f\"/></svg>",
+   "source": {
+    "name": "PBS NewsHour",
+    "title": "Why is Christmas celebrated on Dec. 25?",
+    "date": "2026-12-20",
+    "url": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25"
+   },
+   "levels": {
+    "A2": {
+     "title": "Why is Christmas on December 25?",
+     "en": "The Bible does not say that Jesus was born on December 25. Some churches have Christmas on January 6 or 7. The oldest **calendar** with Christmas on December 25 is from the year 354, in the fourth **century**. Some people think Christians wanted to **replace** old Roman festivals.",
+     "zh": "聖經並沒有說耶穌在 12 月 25 日出生，有些教會在 1 月 6 日或 7 日過聖誕。最早把聖誕節寫在 12 月 25 日的日曆來自公元 354 年，也就是四世紀。有人認為基督徒想用聖誕節取代古羅馬的節慶。",
+     "words": [
+      {
+       "w": "calendar",
+       "ipa": "/ˈkælɪndər/",
+       "pos": "n.",
+       "zh": "日曆、曆法",
+       "en": "a list of the days, weeks and months of a year",
+       "emoji": "📅"
+      },
+      {
+       "w": "century",
+       "ipa": "/ˈsentʃəri/",
+       "pos": "n.",
+       "zh": "世紀、百年",
+       "en": "a period of 100 years",
+       "emoji": "💯"
+      },
+      {
+       "w": "replace",
+       "ipa": "/rɪˈpleɪs/",
+       "pos": "v.",
+       "zh": "取代",
+       "en": "to put something new in the place of something else",
+       "emoji": "🔄"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Where did the Christmas date come from?",
+     "en": "Only two of the four Gospels talk about Jesus' birth, and none of them gives a date. Some **scholars** in the 12th century said Christians chose December 25 to compete with Roman festivals, such as one for the Sun god. Many modern scholars give another reason. Early Christians believed Jesus died on March 25, and nine months later is December 25. Today, some churches still **observe** Christmas on January 6 or 7.",
+     "zh": "四福音書中只有兩本提到耶穌出生，而且都沒寫日期。12 世紀有些學者說，基督徒選 12 月 25 日是為了和羅馬節慶（例如太陽神的節日）競爭。不少現代學者則提出另一個說法：早期基督徒相信耶穌死於 3 月 25 日，往後推九個月就是 12 月 25 日。現在仍有教會在 1 月 6 或 7 日過聖誕。",
+     "words": [
+      {
+       "w": "scholar",
+       "ipa": "/ˈskɑːlər/",
+       "pos": "n.",
+       "zh": "學者",
+       "en": "a person who studies a subject in great detail",
+       "emoji": "🎓",
+       "forms": [
+        "scholars"
+       ]
+      },
+      {
+       "w": "observe",
+       "ipa": "/əbˈzɜːrv/",
+       "pos": "v.",
+       "zh": "慶祝、遵守（節日、習俗）",
+       "en": "to celebrate a holiday or follow a custom",
+       "emoji": "🕯️"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ebola",
+   "tag": "剛果 Congo",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"疫苗與醫療十字插圖\"><rect width=\"320\" height=\"110\" fill=\"#ecfeff\"/><rect x=\"60\" y=\"30\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#ef4444\"/><rect x=\"78\" y=\"38\" width=\"14\" height=\"34\" fill=\"#fff\"/><rect x=\"68\" y=\"48\" width=\"34\" height=\"14\" fill=\"#fff\"/><g transform=\"rotate(-30 210 55)\"><rect x=\"160\" y=\"47\" width=\"80\" height=\"16\" rx=\"3\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/><rect x=\"240\" y=\"51\" width=\"16\" height=\"8\" fill=\"#0369a1\"/><rect x=\"256\" y=\"54\" width=\"22\" height=\"2\" fill=\"#64748b\"/><rect x=\"150\" y=\"45\" width=\"10\" height=\"20\" fill=\"#0369a1\"/></g></svg>",
+   "source": {
+    "name": "PBS NewsHour (AP)",
+    "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+    "date": "2026-12-21",
+    "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says"
+   },
+   "levels": {
+    "B1": {
+     "title": "Fighting makes Ebola harder to stop",
+     "en": "More than 13,500 people in Congo have caught Ebola since May, and about half of them have died. There is no approved vaccine or **treatment** for this type of the virus yet. The head of the World Health Organization says the **infection** has stopped spreading in four peaceful provinces. But in four others with armed **conflict**, it is still spreading fast. Health workers have been attacked 138 times.",
+     "zh": "自 5 月以來，剛果已有超過 13,500 人感染伊波拉，約一半死亡。這種病毒目前還沒有核准的疫苗或療法。世界衛生組織總幹事說，在四個和平的省份，感染已停止擴散；但在另外四個有武裝衝突的省份，仍擴散得很快。醫護人員已遭攻擊 138 次。",
+     "words": [
+      {
+       "w": "treatment",
+       "ipa": "/ˈtriːtmənt/",
+       "pos": "n.",
+       "zh": "治療、療法",
+       "en": "medicine or care that helps a sick person get better",
+       "emoji": "💊"
+      },
+      {
+       "w": "infection",
+       "ipa": "/ɪnˈfekʃən/",
+       "pos": "n.",
+       "zh": "感染",
+       "en": "an illness caused by bacteria or a virus",
+       "emoji": "🦠"
+      },
+      {
+       "w": "conflict",
+       "ipa": "/ˈkɑːnflɪkt/",
+       "pos": "n.",
+       "zh": "衝突、戰鬥",
+       "en": "fighting between groups or countries",
+       "emoji": "⚔️"
+      }
+     ]
+    },
+    "B2": {
+     "title": "WHO chief: Ebola may last until a vaccine is ready",
+     "en": "WHO chief Tedros Adhanom Ghebreyesus said that violence in eastern Congo had fuelled the fastest-growing Ebola **outbreak** on record. More than 90% of new cases are in Ituri and North Kivu, two **provinces** where **rebel** groups are fighting. Early results on a **vaccine** are expected in early 2027. Officials also fear the virus could reach the capital, Kinshasa, more than 1,000 kilometres away.",
+     "zh": "世衛總幹事譚德塞說，剛果東部的暴力讓這次伊波拉疫情成為有紀錄以來擴散最快的一次。九成以上的新病例在伊圖里和北基伍兩省，那裡有叛軍在作戰。疫苗的初步結果預計 2027 年初出爐。官員也擔心病毒會傳到一千多公里外的首都金夏沙。",
+     "words": [
+      {
+       "w": "outbreak",
+       "ipa": "/ˈaʊtbreɪk/",
+       "pos": "n.",
+       "zh": "（疾病）爆發",
+       "en": "a time when a disease suddenly starts to spread"
+      },
+      {
+       "w": "province",
+       "ipa": "/ˈprɑːvɪns/",
+       "pos": "n.",
+       "zh": "省",
+       "en": "one of the large areas that some countries are divided into",
+       "forms": [
+        "provinces"
+       ]
+      },
+      {
+       "w": "rebel",
+       "ipa": "/ˈrebəl/",
+       "pos": "n.",
+       "zh": "叛軍、反抗者",
+       "en": "a person who fights against the government"
+      },
+      {
+       "w": "vaccine",
+       "ipa": "/vækˈsiːn/",
+       "pos": "n.",
+       "zh": "疫苗",
+       "en": "a substance put into the body to protect it from a disease"
+      }
+     ]
+    },
+    "C1": {
+     "title": "'What we lack is peace': Tedros on Congo's Ebola crisis",
+     "en": "The WHO's chief, who has now visited Congo three times since the outbreak was declared in May, says transmission has stopped in the four provinces free of armed conflict but continues in the four where fighting goes on. He described the attacks on health workers, 138 so far, as relentless, while doctors report a level of **hostility** and **mistrust** they had never met before. Even so, he praised the **unprecedented** speed of scientific **collaboration**, with three vaccine and treatment trials already under way.",
+     "zh": "世衛總幹事自 5 月宣布疫情以來已三度訪問剛果。他說，在沒有武裝衝突的四個省份傳播已停止，但在仍有戰鬥的四個省份持續。他形容針對醫護人員的攻擊（至今 138 起）從未停歇，醫生也說遇到前所未見的敵意與不信任。儘管如此，他稱讚科學合作的速度前所未有，三項疫苗和療法試驗已在進行中。",
+     "words": [
+      {
+       "w": "hostility",
+       "ipa": "/hɑːˈstɪləti/",
+       "pos": "n.",
+       "zh": "敵意",
+       "en": "unfriendly or angry behaviour toward someone"
+      },
+      {
+       "w": "mistrust",
+       "ipa": "/mɪsˈtrʌst/",
+       "pos": "n.",
+       "zh": "不信任",
+       "en": "a feeling that you cannot trust someone",
+       "est": true
+      },
+      {
+       "w": "unprecedented",
+       "ipa": "/ʌnˈpresɪdentɪd/",
+       "pos": "adj.",
+       "zh": "前所未有的",
+       "en": "never having happened before",
+       "est": true
+      },
+      {
+       "w": "collaboration",
+       "ipa": "/kəˌlæbəˈreɪʃən/",
+       "pos": "n.",
+       "zh": "合作",
+       "en": "the act of working together with others"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "greenland",
+   "tag": "格陵蘭 Greenland",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"冰雪島嶼插圖\"><rect width=\"320\" height=\"110\" fill=\"#bfdbfe\"/><rect y=\"70\" width=\"320\" height=\"40\" fill=\"#1d4ed8\"/><path d=\"M90 72 l30 -40 l20 18 l24 -30 l40 52z\" fill=\"#f8fafc\"/><path d=\"M120 32 l10 12 l-14 4z M164 20 l12 16 l-16 2z\" fill=\"#e2e8f0\"/><path d=\"M230 76 l12 -14 l14 14z\" fill=\"#f1f5f9\"/><g stroke=\"#fff\" stroke-width=\"2\"><path d=\"M30 86 h30 M250 92 h40\"/></g></svg>",
+   "source": {
+    "name": "PBS NewsHour (AP)",
+    "title": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro",
+    "date": "2026-12-21",
+    "url": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro"
+   },
+   "levels": {
+    "B2": {
+     "title": "Greenland's leader feared being taken by the U.S.",
+     "en": "Greenland's Prime Minister, Jens-Frederik Nielsen, told Danish broadcaster DR that he had feared the U.S. might capture him, as it captured Venezuela's president in January. Greenland is a Danish **territory** and a NATO ally, and President Trump has long wanted to take control of it. A U.S. official called Nielsen's comments **absurd**. Greenland's government has also told people to be ready to **cope** for five days without electricity.",
+     "zh": "格陵蘭總理尼爾森告訴丹麥廣播公司 DR，他曾擔心美國會像一月抓走委內瑞拉總統那樣抓走他。格陵蘭是丹麥領土、也是北約盟友，川普總統一直想取得控制權。一名美國官員說尼爾森的說法荒謬。格陵蘭政府也要民眾做好五天沒電也能應付的準備。",
+     "words": [
+      {
+       "w": "territory",
+       "ipa": "/ˈterətɔːri/",
+       "pos": "n.",
+       "zh": "領土",
+       "en": "land that belongs to or is controlled by a country"
+      },
+      {
+       "w": "absurd",
+       "ipa": "/əbˈsɜːrd/",
+       "pos": "adj.",
+       "zh": "荒謬的",
+       "en": "completely silly or unreasonable"
+      },
+      {
+       "w": "cope",
+       "ipa": "/koʊp/",
+       "pos": "v.",
+       "zh": "應付、對付",
+       "en": "to deal successfully with something difficult"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Greenland planned for the worst",
+     "en": "Watching the U.S. seize Nicolás Maduro, Greenland's leaders began to fear that Washington might use force against the **semiautonomous** island, whose **annexation** Trump has openly sought. Asked whether the government had prepared for a **scenario** in which the prime minister himself was taken, Nielsen replied, \"Of course we have.\" Múte B. Egede had been prime minister when Trump first stepped up his talk of taking the island. It was this fear that led him and Egede, his predecessor and now foreign minister, to avoid being in the same place at the same time.",
+     "zh": "看到美國抓走馬杜洛後，格陵蘭領導人開始擔心華府會對這個半自治島嶼動武，而川普一直公開想併吞它。被問到政府是否準備過總理本人被抓的情況，尼爾森說：「當然有。」前總理埃格德在川普開始加碼要取得格陵蘭時正擔任總理。正是這種恐懼，讓尼爾森和他的前任、現任外交部長埃格德避免同時出現在同一個地方。",
+     "words": [
+      {
+       "w": "semiautonomous",
+       "ipa": "/ˌsemiɔːˈtɑːnəməs/",
+       "pos": "adj.",
+       "zh": "半自治的",
+       "en": "partly able to govern itself",
+       "est": true
+      },
+      {
+       "w": "annexation",
+       "ipa": "/ˌænekˈseɪʃən/",
+       "pos": "n.",
+       "zh": "併吞",
+       "en": "taking control of another country or area and making it part of your own",
+       "est": true
+      },
+      {
+       "w": "scenario",
+       "ipa": "/səˈnærioʊ/",
+       "pos": "n.",
+       "zh": "設想的情況",
+       "en": "a description of what might happen"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "kerch",
+   "tag": "烏克蘭 Ukraine",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"海上鐵路橋插圖\"><rect width=\"320\" height=\"110\" fill=\"#e0e7ff\"/><rect y=\"74\" width=\"320\" height=\"36\" fill=\"#3b82f6\"/><path d=\"M110 60 q50 -40 100 0\" stroke=\"#475569\" stroke-width=\"6\" fill=\"none\"/><rect x=\"0\" y=\"58\" width=\"320\" height=\"6\" fill=\"#334155\"/><g fill=\"#334155\"><rect x=\"40\" y=\"64\" width=\"6\" height=\"20\"/><rect x=\"110\" y=\"64\" width=\"6\" height=\"20\"/><rect x=\"204\" y=\"64\" width=\"6\" height=\"20\"/><rect x=\"274\" y=\"64\" width=\"6\" height=\"20\"/></g><rect x=\"20\" y=\"44\" width=\"60\" height=\"14\" rx=\"3\" fill=\"#dc2626\"/><rect x=\"82\" y=\"46\" width=\"40\" height=\"12\" rx=\"3\" fill=\"#f87171\"/></svg>",
+   "source": {
+    "name": "PBS NewsHour (AP)",
+    "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+    "date": "2026-12-21",
+    "url": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says"
+   },
+   "levels": {
+    "B2": {
+     "title": "Trains run again on the Crimea bridge",
+     "en": "Rail traffic on the Kerch Bridge, which links Russia to Crimea, **resumed** on Monday, a day after a Ukrainian attack. Train service had been **suspended** on Sunday while experts checked the structure. Ukraine said it fired more than 200 drones and rockets at the bridge, a claim the AP could not **independently** check. The 19-kilometre bridge is a **symbolic** link for Russia, which seized Crimea in 2014.",
+     "zh": "連接俄羅斯和克里米亞的刻赤大橋，在烏克蘭攻擊後隔天（週一）恢復鐵路通行。週日專家檢查橋體時火車曾暫停。烏克蘭說向大橋發射了 200 多架無人機和火箭，美聯社無法獨立查證。這座 19 公里長的大橋，對 2014 年奪取克里米亞的俄羅斯具有象徵意義。",
+     "words": [
+      {
+       "w": "resume",
+       "ipa": "/rɪˈzuːm/",
+       "pos": "v.",
+       "zh": "恢復、重新開始",
+       "en": "to start again after stopping",
+       "forms": [
+        "resumed"
+       ]
+      },
+      {
+       "w": "suspend",
+       "ipa": "/səˈspend/",
+       "pos": "v.",
+       "zh": "暫停",
+       "en": "to stop something for a short time",
+       "forms": [
+        "suspended"
+       ]
+      },
+      {
+       "w": "independently",
+       "ipa": "/ˌɪndɪˈpendəntli/",
+       "pos": "adv.",
+       "zh": "獨立地",
+       "en": "without help or control from others"
+      },
+      {
+       "w": "symbolic",
+       "ipa": "/sɪmˈbɑːlɪk/",
+       "pos": "adj.",
+       "zh": "象徵性的",
+       "en": "representing an important idea"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Bridge strikes as peace talks wait for the new year",
+     "en": "Ukraine's General Staff said the bridge was hit more than 20 times, damaging the arch of its railway section, though the claim could not be independently **verified**. In Zaporizhzhia, where Russia is accused of trying to paralyse the city by striking bridges, housing and energy **infrastructure**, six people were killed in a day. Meanwhile, the Kremlin said it expects **trilateral** talks with Ukraine and the U.S. to continue after New Year's Day.",
+     "zh": "烏克蘭總參謀部說大橋被擊中 20 多次，鐵路段的拱橋受損，但說法無法獨立查證。在札波羅熱，俄羅斯被指攻擊橋梁、住宅和能源基礎設施，企圖癱瘓城市，一天內有六人死亡。同時克里姆林宮表示，預計與烏克蘭、美國的三方會談將在元旦後繼續。",
+     "words": [
+      {
+       "w": "verify",
+       "ipa": "/ˈverɪfaɪ/",
+       "pos": "v.",
+       "zh": "查證、核實",
+       "en": "to check that something is true",
+       "est": true,
+       "forms": [
+        "verified"
+       ]
+      },
+      {
+       "w": "infrastructure",
+       "ipa": "/ˈɪnfrəstrʌktʃər/",
+       "pos": "n.",
+       "zh": "基礎設施",
+       "en": "the basic systems a country needs, such as roads, bridges and power",
+       "est": true
+      },
+      {
+       "w": "trilateral",
+       "ipa": "/ˌtraɪˈlætərəl/",
+       "pos": "adj.",
+       "zh": "三方的",
+       "en": "involving three countries or groups",
+       "est": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "Superman",
+   "zh_title": "超人",
+   "genre": "超級英雄 Superhero",
+   "classic": true,
+   "year": 1978,
+   "meta": "導演 Richard Donner・Christopher Reeve、Margot Kidder",
+   "plot_zh": "來自氪星的嬰兒在地球長大，成為守護人類的超人，同時以記者克拉克．肯特的身分生活。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"藍天與城市高樓插圖\"><rect width=\"96\" height=\"132\" fill=\"#1d4ed8\"/><circle cx=\"70\" cy=\"26\" r=\"10\" fill=\"#fde68a\"/><g fill=\"#1e293b\"><rect x=\"6\" y=\"80\" width=\"18\" height=\"52\"/><rect x=\"28\" y=\"64\" width=\"16\" height=\"68\"/><rect x=\"48\" y=\"90\" width=\"20\" height=\"42\"/><rect x=\"72\" y=\"72\" width=\"18\" height=\"60\"/></g><path d=\"M20 46 l30 -8 l-6 10z\" fill=\"#ef4444\"/><g fill=\"#fde68a\"><rect x=\"32\" y=\"70\" width=\"3\" height=\"3\"/><rect x=\"38\" y=\"78\" width=\"3\" height=\"3\"/><rect x=\"76\" y=\"80\" width=\"3\" height=\"3\"/></g></svg>",
+   "lines": [
+    {
+     "en": "I'm here to fight for truth, justice, and the American way.",
+     "zh": "我來這裡，是為了捍衛真理、正義和美國精神。",
+     "speaker": "Superman（Christopher Reeve）"
+    }
+   ],
+   "source": "台詞文字取自：AFI 百大台詞 400 句入圍名單（Filmsite 整理）",
+   "source_url": "https://www.filmsite.org/afi400quotes.html",
+   "words": {
+    "A2": [
+     {
+      "w": "truth",
+      "ipa": "/truːθ/",
+      "pos": "n.",
+      "zh": "真理、真相",
+      "en": "the facts about something; what is true"
+     }
+    ],
+    "B1": [
+     {
+      "w": "justice",
+      "ipa": "/ˈdʒʌstɪs/",
+      "pos": "n.",
+      "zh": "正義、公平",
+      "en": "fair treatment of people"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "zh_title": "神鬼奇航：鬼盜船魔咒",
+   "genre": "奇幻冒險 Adventure",
+   "classic": true,
+   "year": 2003,
+   "meta": "導演 Gore Verbinski・Johnny Depp、Orlando Bloom、Keira Knightley",
+   "plot_zh": "古怪的海盜傑克．史派羅和鐵匠威爾聯手，追趕一艘被詛咒的海盜船，救回被擄走的伊莉莎白。",
+   "poster": "<svg viewBox=\"0 0 96 132\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"海上帆船插圖\"><rect width=\"96\" height=\"132\" fill=\"#0c4a6e\"/><circle cx=\"20\" cy=\"22\" r=\"8\" fill=\"#e2e8f0\"/><rect y=\"96\" width=\"96\" height=\"36\" fill=\"#082f49\"/><path d=\"M18 92 h60 l-8 12 h-44z\" fill=\"#78350f\"/><rect x=\"46\" y=\"30\" width=\"3\" height=\"62\" fill=\"#451a03\"/><path d=\"M49 34 l24 22 h-24z\" fill=\"#f5f5f4\"/><path d=\"M46 38 l-22 30 h22z\" fill=\"#e7e5e4\"/><path d=\"M49 30 l10 4 l-10 4z\" fill=\"#111827\"/><path d=\"M6 110 q10 -6 20 0 t20 0 t20 0 t20 0\" stroke=\"#7dd3fc\" stroke-width=\"2\" fill=\"none\"/></svg>",
+   "lines": [
+    {
+     "en": "Gentlemen, my lady. You will always remember this as the day that you almost caught Captain Jack Sparrow!",
+     "zh": "各位先生、這位小姐，你們會永遠記得今天——差一點就抓到傑克．史派羅船長的這一天！",
+     "speaker": "Jack Sparrow（Johnny Depp）"
+    }
+   ],
+   "source": "台詞文字取自：Filmsite「2000 年代經典台詞」",
+   "source_url": "https://www.filmsite.org/2000squotes.html",
+   "words": {
+    "A2": [
+     {
+      "w": "captain",
+      "ipa": "/ˈkæptɪn/",
+      "pos": "n.",
+      "zh": "船長",
+      "en": "the person in charge of a ship"
+     }
+    ],
+    "B1": [
+     {
+      "w": "gentleman",
+      "ipa": "/ˈdʒentlmən/",
+      "pos": "n.",
+      "zh": "紳士、先生（尊稱）",
+      "en": "a polite way to talk to or about a man",
+      "match": "Gentlemen",
+      "forms": [
+       "gentlemen"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "movie_note": "兩部電影的台詞都取自 Filmsite 整理的經典台詞名單。",
+ "pattern": {
+  "A2": {
+   "sentence": "Scientists in England made a new bee food with yeast.",
+   "name": "過去式（規則／不規則動詞）",
+   "name_zh": "用過去式說已經發生的事",
+   "parts": [
+    {
+     "t": "Scientists in England",
+     "r": "主語"
+    },
+    {
+     "t": "made",
+     "r": "動詞・過去式",
+     "n": "make 的過去式是 made（不規則）"
+    },
+    {
+     "t": "a new bee food",
+     "r": "受詞"
+    },
+    {
+     "t": "with yeast.",
+     "r": "方式・用什麼做"
+    }
+   ],
+   "explain": "科學家做出新食物這件事已經完成，所以用過去式。make 是不規則動詞，過去式不是 maked，而是 made。",
+   "examples": [
+    {
+     "en": "My mother made a cake for my birthday.",
+     "zh": "媽媽為我的生日做了一個蛋糕。"
+    },
+    {
+     "en": "We took the bus to school yesterday.",
+     "zh": "我們昨天搭公車上學。"
+    }
+   ],
+   "tip": "常見的不規則動詞要背：make → made、take → took、go → went。"
+  },
+  "B1": {
+   "sentence": "It was measured by a European satellite called Sentinel-5P.",
+   "name": "被動語態：be + 過去分詞 + by",
+   "name_zh": "被動式：強調「東西被怎樣」",
+   "parts": [
+    {
+     "t": "It",
+     "r": "主語（臭氧洞）"
+    },
+    {
+     "t": "was measured",
+     "r": "動詞・過去式被動",
+     "n": "was + measured（過去分詞）"
+    },
+    {
+     "t": "by a European satellite",
+     "r": "by + 做這件事的人／東西"
+    },
+    {
+     "t": "called Sentinel-5P.",
+     "r": "過去分詞片語・說明 satellite 的名字"
+    }
+   ],
+   "explain": "重點是臭氧洞「被測量」，不是衛星做了什麼，所以把臭氧洞放在主語，用 be + 過去分詞。做動作的一方用 by 帶出。",
+   "examples": [
+    {
+     "en": "This song was written by my favourite singer.",
+     "zh": "這首歌是我最喜歡的歌手寫的。"
+    },
+    {
+     "en": "The window was broken by a football.",
+     "zh": "窗戶被一顆足球打破了。"
+    }
+   ],
+   "tip": "別漏掉 be 動詞：說 It was measured，不說 It measured（那是「它測量」）。"
+  },
+  "B2": {
+   "sentence": "WHO chief Tedros Adhanom Ghebreyesus said that violence in eastern Congo had fuelled the fastest-growing Ebola outbreak on record.",
+   "name": "間接引述：said that + 過去完成式",
+   "name_zh": "轉述別人的話時，時態往前推一格",
+   "parts": [
+    {
+     "t": "WHO chief Tedros Adhanom Ghebreyesus",
+     "r": "主語"
+    },
+    {
+     "t": "said",
+     "r": "動詞・過去式（轉述動詞）"
+    },
+    {
+     "t": "that violence in eastern Congo",
+     "r": "that 子句・主語"
+    },
+    {
+     "t": "had fuelled",
+     "r": "動詞・過去完成式",
+     "n": "原話是 has fuelled，轉述時往前推成 had fuelled"
+    },
+    {
+     "t": "the fastest-growing Ebola outbreak on record.",
+     "r": "受詞・最高級"
+    }
+   ],
+   "explain": "用 said 轉述時，原本的現在完成式 has fuelled 往前推成過去完成式 had fuelled，表示在他說話之前就已經發生。新聞常用這種寫法轉述官員的話。",
+   "examples": [
+    {
+     "en": "She said that she had already eaten lunch.",
+     "zh": "她說她已經吃過午餐了。"
+    },
+    {
+     "en": "My friend told me that he had lost his phone.",
+     "zh": "朋友告訴我他把手機弄丟了。"
+    }
+   ],
+   "tip": "如果說的內容現在仍然成立，也可以不推時態，例如 He said the earth is round。"
+  },
+  "C1": {
+   "sentence": "It was this fear that led him and Egede, his predecessor and now foreign minister, to avoid being in the same place at the same time.",
+   "name": "分裂句：It was … that …",
+   "name_zh": "用 It was … that 把重點挑出來強調",
+   "parts": [
+    {
+     "t": "It was this fear",
+     "r": "It was + 被強調的部分"
+    },
+    {
+     "t": "that led him and Egede,",
+     "r": "that 子句・動詞 led + 受詞"
+    },
+    {
+     "t": "his predecessor and now foreign minister,",
+     "r": "同位語・插入說明 Egede 的身分"
+    },
+    {
+     "t": "to avoid being in the same place at the same time.",
+     "r": "lead sb to do・avoid + 動名詞"
+    }
+   ],
+   "explain": "原句可以說 This fear led him…，改成 It was this fear that… 是把「這種恐懼」挑出來強調，意思是「正是這種恐懼」。中間的 his predecessor and now foreign minister 是插入的同位語，補充身分。",
+   "examples": [
+    {
+     "en": "It was my sister who taught me to swim.",
+     "zh": "教我游泳的正是我姊姊。"
+    },
+    {
+     "en": "It was only last week that I found my keys.",
+     "zh": "直到上週我才找到鑰匙。"
+    }
+   ],
+   "tip": "強調人時可以用 who：It was Tom who called，不是 It was Tom which called。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "A bee is a small **insect**.",
+    "opts": [
+     "昆蟲",
+     "鳥",
+     "魚"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The oldest **calendar** with this date is from the year 354.",
+    "opts": [
+     "日曆",
+     "教堂",
+     "書信"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The hole is bigger than the **average**.",
+    "opts": [
+     "平均",
+     "最大",
+     "今年"
+    ],
+    "ok": 0
+   }
+  ],
+  "B1": [
+   {
+    "q": "Bees cannot make these **nutrients** themselves.",
+    "opts": [
+     "養分",
+     "毒素",
+     "花朵"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The hole was measured by a **satellite**.",
+    "opts": [
+     "人造衛星",
+     "氣球",
+     "望遠鏡"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "There is no approved **treatment** for this virus yet.",
+    "opts": [
+     "療法",
+     "病例",
+     "檢查"
+    ],
+    "ok": 0
+   }
+  ],
+  "B2": [
+   {
+    "q": "Rail traffic **resumed** on Monday.",
+    "opts": [
+     "恢復",
+     "暫停",
+     "延誤"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "A U.S. official called the comments **absurd**.",
+    "opts": [
+     "荒謬的",
+     "重要的",
+     "真誠的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "It is the fastest-growing **outbreak** on record.",
+    "opts": [
+     "疫情爆發",
+     "經濟衰退",
+     "戰爭"
+    ],
+    "ok": 0
+   }
+  ],
+  "C1": [
+   {
+    "q": "Doctors faced **hostility** they had never met before.",
+    "opts": [
+     "敵意",
+     "讚美",
+     "疲勞"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The government had prepared for that **scenario**.",
+    "opts": [
+     "設想的情況",
+     "預算",
+     "選舉"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "Russia struck energy **infrastructure** in the city.",
+    "opts": [
+     "基礎設施",
+     "軍隊",
+     "居民"
+    ],
+    "ok": 0
+   }
+  ]
+ }
+}
