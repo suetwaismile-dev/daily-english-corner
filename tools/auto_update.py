@@ -554,7 +554,7 @@ class Gemini:
         self.client = genai.Client(api_key=key)
         env_model = os.environ.get("GEMINI_MODEL", "").strip()
         self.models = ([env_model] if env_model else []) + [
-            "gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-2.5-flash"]
+            "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
         self.model = None
         self.calls = 0
         self._busy = {}  # 每个模型遇到 503 过载的次数
@@ -572,7 +572,7 @@ class Gemini:
 
     def ask_json(self, system, prompt, temperature=0.6, search=False):
         last = ""
-        for attempt in range(8):
+        for attempt in range(12):
             model = self.model or self.models[0]
             try:
                 resp = self._generate(model, system, prompt, temperature, search)
@@ -596,7 +596,8 @@ class Gemini:
                 last = msg[:300]
                 low = msg.lower()
                 if ("404" in msg or "not_found" in low or "not found" in low) and len(self.models) > 1:
-                    self.models.pop(0)
+                    if model in self.models:
+                        self.models.remove(model)
                     self.model = None
                     log(f"模型 {model} 不可用，换下一个：{self.models[0]}")
                     continue
