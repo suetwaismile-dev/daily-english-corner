@@ -1255,7 +1255,7 @@ def main():
         rounds += 1
         log(f"build.py --check 未通過（第 {rounds} 輪修復），錯誤 {len(errs)} 條：")
         for e in errs[:12]:
-            log("   -", e)
+            log(f"   - {e}")
         actionable = [e for e in errs if not (e.startswith(f"{today.isoformat()}.json") and "needs 3 to 5 news stories" in e)]
         if actionable:
             try:
@@ -1272,7 +1272,7 @@ def main():
     if not ok:
         log("多輪修復後仍未通過 build.py --check：")
         for e in errs[:20]:
-            log("   -", e)
+            log(f"   - {e}")
         if args.dry_run:
             dest = os.path.join("/tmp", f"smile-words-FAILED-{today.isoformat()}.json")
             os.replace(target, dest)
