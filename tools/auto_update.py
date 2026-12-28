@@ -415,15 +415,16 @@ def _lemmas(w):
 
 def teachable(en):
     """Can the site mark at least one word of this line? build.py only takes A2–C1 words (or words that are not
-    in the lists at all, marked as estimated). A line made only of A1 words ("How do I look?") or mid-sentence
-    proper nouns ("I had a farm in Africa.") gives nothing."""
+    in the lists at all, marked as estimated). Skip short function words, A1 core words, and mid-sentence proper nouns."""
     for sent in re.split(r"(?<=[.!?])\s+", en or ""):
         for k, raw in enumerate(re.findall(r"[A-Za-z]+(?:'[a-z]+)?", sent)):
             if k > 0 and raw[0].isupper():
                 continue  # skip mid-sentence proper nouns like Africa
             w = raw.lower().split("'")[0]
+            if len(w) < 4:
+                continue  # skip short function words like in/to/of/had
             found = set().union(*[B.list_levels(x) for x in _lemmas(w)])
-            if found & set(LEVELS):
+            if (found & set(LEVELS)) and "A1" not in found:
                 return True
             if not found and len(w) >= 5:
                 return True
