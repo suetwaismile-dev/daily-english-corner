@@ -415,16 +415,42 @@ def _lemmas(w):
 
 def teachable(en):
     """Can the site mark at least one word of this line? build.py only takes A2–C1 words (or words that are not
-    in the lists at all, marked as estimated). A line made only of A1 words ("How do I look?") gives nothing."""
+    in the lists at all, marked as estimated). A line made only of A1 words ("How do I look?") or mid-sentence
+    proper nouns ("I had a farm in Africa.") gives nothing."""
     for sent in re.split(r"(?<=[.!?])\s+", en or ""):
         for k, raw in enumerate(re.findall(r"[A-Za-z]+(?:'[a-z]+)?", sent)):
+            if k > 0 and raw[0].isupper():
+                continue  # skip mid-sentence proper nouns like Africa
             w = raw.lower().split("'")[0]
             found = set().union(*[B.list_levels(x) for x in _lemmas(w)])
             if found & set(LEVELS):
                 return True
-            if not found and len(w) >= 5 and (raw[0].islower() or k == 0):
+            if not found and len(w) >= 5:
                 return True
     return False
+
+
+def level_word_hints(text, target_levels=None):
+    """Return {lv: [word, ...]} of tokens already in text whose CEFR-J/Octanove list includes lv."""
+    wanted = list(target_levels) if target_levels else list(LEVELS)
+    by_lv = {lv: [] for lv in wanted}
+    seen = {lv: set() for lv in wanted}
+    for sent in re.split(r"(?<=[.!?])\s+", text or ""):
+        for k, raw in enumerate(re.findall(r"[A-Za-z]+(?:'[a-z]+)?", sent)):
+            if k > 0 and raw[0].isupper():
+                continue
+            w = raw.lower().split("'")[0]
+            if len(w) < 3:
+                continue
+            for lem in sorted(_lemmas(w), key=len):
+                found = B.list_levels(lem)
+                if found:
+                    for lv in wanted:
+                        if lv in found and lem not in seen[lv]:
+                            seen[lv].add(lem)
+                            by_lv[lv].append(lem)
+                    break
+    return {lv: ws[:18] for lv, ws in by_lv.items() if ws}
 
 
 def pick_movies(bank, today, n=2, days_dir=None):
@@ -1064,7 +1090,14 @@ def repair(gem, today, day, errors):
             if i < len(day["news"]):
                 n = day["news"][i]
                 news_frag.append({"index": i, "tag": n.get("tag", ""), "levels": n.get("levels", {})})
-                parts.append(f"[news {i}] " + "；".join(g["news"][i]))
+                hint_bits = []
+                for lv, blk in (n.get("levels") or {}).items():
+                    if lv in LEVELS and isinstance(blk, dict):
+                        hs = level_word_hints(blk.get("en", ""), [lv]).get(lv)
+                        if hs:
+                            hint_bits.append(f"{lv}正文裡符合詞表的現成詞: {', '.join(hs)}")
+                hint_str = ("｜提示：" + "；".join(hint_bits)) if hint_bits else ""
+                parts.append(f"[news {i}] " + "；".join(g["news"][i]) + hint_str)
         if news_frag:
             payload["news"] = news_frag
     if g["movies"]:
@@ -1075,7 +1108,10 @@ def repair(gem, today, day, errors):
                 continue
             mv_frag.append({"title": mv["title"], "lines": mv.get("lines", []), "words": mv.get("words", {}),
                             "plot_zh": mv.get("plot_zh", "")})
-            parts.append(f"[movie {title}] " + "；".join(errs))
+            all_lines = " ".join(ln.get("en", "") for ln in mv.get("lines", []))
+            hs = level_word_hints(all_lines)
+            hint_str = ("｜台詞符合詞表的詞：" + "；".join(f"{lv}: {', '.join(ws)}" for lv, ws in hs.items())) if hs else ""
+            parts.append(f"[movie {title}] " + "；".join(errs) + hint_str)
         if mv_frag:
             payload["movies"] = mv_frag
     for lv, errs in g["pattern"].items():
