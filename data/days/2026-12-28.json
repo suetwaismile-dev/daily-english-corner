@@ -1,0 +1,870 @@
+{
+ "date": "2026-12-28",
+ "news_label": "12 月 24–28 日的國際消息",
+ "news": [
+  {
+   "id": "c02",
+   "tag": "健康 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Heart and pulse line illustration for blood pressure\"><rect width=\"320\" height=\"110\" fill=\"#fdf2f2\"/><circle cx=\"160\" cy=\"55\" r=\"40\" fill=\"#fee2e2\"/><path d=\"M160 75 C140 55 130 45 145 35 C155 28 160 38 160 38 C160 38 165 28 175 35 C190 45 180 55 160 75 Z\" fill=\"#ef4444\"/><path d=\"M60 55 L120 55 L130 40 L140 70 L150 45 L160 55 L260 55\" stroke=\"#ef4444\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" opacity=\"0.5\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+    "date": "2026-12-27",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "A Simple Way to Help Blood Pressure",
+     "en": "Many people have high blood pressure. This condition can lead to a serious heart attack or a stroke. Doctors say an **inexpensive** **salt** substitute can help. It is easy to use, but very few adults in the US use it. Studies show that less than 6 percent of adults choose this simple option. Changing what you eat can keep your body healthy and strong.",
+     "zh": "美國心臟協會研究發現，替換一般食鹽的低鈉替代品能有效幫助降低血壓，但美國成年人的使用率極低。研究指出，高血壓若長期未控制，會增加心臟病與中風風險。然而截至2020年，僅有約2.5%的美國成年人使用鹽替代品。學者建議調整飲食中鈉與鉀的攝取量，這是管理血壓最簡單且低成本的方法之一。",
+     "words": [
+      {
+       "w": "inexpensive",
+       "ipa": "/ˌɪnɪkˈspensɪv/",
+       "pos": "adj.",
+       "zh": "便宜的",
+       "en": "not costing a lot of money",
+       "emoji": "🏷️"
+      },
+      {
+       "w": "salt",
+       "ipa": "/sɔːlt/",
+       "pos": "n.",
+       "zh": "鹽",
+       "en": "white substance used in food",
+       "emoji": "🧂"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Swapping Table Salt for Better Heart Health",
+     "en": "High blood pressure, also called **hypertension**, affects millions of adults in the United States. It happens when blood pushes against blood vessel walls with too much force, raising the risk of **cardiovascular** problems. A simple study found that using a salt **substitute** is an effective way to lower blood pressure. However, researchers discovered that this health option remains largely overlooked by most patients. Consuming less sodium and adding potassium can help control blood pressure before dangerous health issues occur.",
+     "zh": "根據美國心臟協會發布的研究，使用低價的食鹽替代品是控管高血壓的重要方式，但這項簡單方法卻長期被忽視。數據顯示，美國有超過1.2億名成年人患有高血壓，並造成顯著死亡人數。高血壓主要由過度攝取鈉及鉀元素不足引起。儘管鹽替代品具備心血管保健效益，美國成人使用率卻不足6%，研究人員呼籲應提升大眾對飲食調整的重視。",
+     "words": [
+      {
+       "w": "hypertension",
+       "ipa": "/ˌhaɪpərˈtenʃn/",
+       "pos": "n.",
+       "zh": "高血壓",
+       "en": "abnormally high blood pressure",
+       "emoji": "🩸",
+       "est": true
+      },
+      {
+       "w": "cardiovascular",
+       "ipa": "/ˌkɑːrdioʊˈvæskjələr/",
+       "pos": "adj.",
+       "zh": "心血管的",
+       "en": "relating to heart and blood vessels",
+       "emoji": "🫀",
+       "est": true
+      },
+      {
+       "w": "substitute",
+       "ipa": "/ˈsʌbstɪtuːt/",
+       "pos": "n.",
+       "zh": "替代品",
+       "en": "something used instead of another",
+       "emoji": "🔄"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c05",
+   "tag": "科學 Science",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Skin-inspired protective coating layers\"><rect width=\"320\" height=\"110\" fill=\"#f0fdf4\"/><path d=\"M0 70 Q 80 60 160 70 T 320 70 L 320 110 L 0 110 Z\" fill=\"#bbf7d0\"/><path d=\"M0 50 Q 80 40 160 50 T 320 50 L 320 70 Q 240 60 160 70 T 0 70 Z\" fill=\"#4ade80\"/><path d=\"M160 20 C160 20 178 38 178 48 C178 57 170 65 160 65 C150 65 142 57 142 48 C142 38 160 20 160 20 Z\" fill=\"#3b82f6\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+    "date": "2026-12-27",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "New Coating Inspired by Human Skin",
+     "en": "Scientists in China made a new protective **coating**. They got the idea from human skin. Many fire-retardant materials easily absorb water and break down in high **humidity**. This new spray material is waterproof and stops fire effectively. It can slow down the growth of flames on cardboard and fabrics. Tests show this smart creation can make everyday items safer from burning while staying durable in wet weather.",
+     "zh": "中國大連理工大學研究團隊受人類皮膚結構啟發，研發出一款兼具防水與高防護力的新型防火噴塗塗層。傳統阻燃材料常因吸水而降低耐久性與效果，新材料模仿皮膚表皮與真皮雙層結構，外層能強力排斥水分，內層則能抑制火勢與熱量釋放。此技術未來可廣泛應用於布料、紙板及柔性裝置，提升各類日常物品的防火安全性。",
+     "words": [
+      {
+       "w": "coating",
+       "ipa": "/ˈkoʊtɪŋ/",
+       "pos": "n.",
+       "zh": "塗層",
+       "en": "a layer covering a surface",
+       "emoji": "🛡️",
+       "est": true
+      },
+      {
+       "w": "humidity",
+       "ipa": "/hjuːˈmɪdəti/",
+       "pos": "n.",
+       "zh": "潮濕",
+       "en": "the amount of moisture in air",
+       "emoji": "💧",
+       "est": true
+      }
+     ]
+    },
+    "B1": {
+     "title": "Scientists Create Fireproof Spray from Skin Structure",
+     "en": "Conventional flame-retardant materials often lose their power when exposed to high **moisture**. To solve this problem, researchers designed a **biomimetic** coating modeled on the two main layers of human skin. The outer layer helps repel water, while the inner layer works to extinguish flames and suppress heat release. This durable spray can protect a wide range of materials, including flexible devices and paper products, making fire protection much more effective in damp environments.",
+     "zh": "大連理工大學科學家發表於《Nano Research》的最新研究，解決了傳統防火材料易受潮失效的缺陷。團隊模仿人類皮膚的構造，開發出具備雙層結構的仿生塗層。該材料結合矽奈米絲等成分，兼具優異的撥水性與滅火能力，不僅能顯著減緩火勢擴散，還能降低熱量釋放。這項創新噴霧可應用於織物、電子產品等多元領域，為防護材質帶來全新變革。",
+     "words": [
+      {
+       "w": "moisture",
+       "ipa": "/ˈmɔɪstʃər/",
+       "pos": "n.",
+       "zh": "水分",
+       "en": "small drops of water in air",
+       "emoji": "💦"
+      },
+      {
+       "w": "biomimetic",
+       "ipa": "/ˌbaɪoʊmɪˈmetɪk/",
+       "pos": "adj.",
+       "est": true,
+       "zh": "仿生的",
+       "en": "imitating biological structures or processes",
+       "emoji": "🌿"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c06",
+   "tag": "健康 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Medical test tube and checkmark for detection\"><rect width=\"320\" height=\"110\" fill=\"#f0f9ff\"/><circle cx=\"160\" cy=\"55\" r=\"42\" fill=\"#e0f2fe\"/><rect x=\"135\" y=\"32\" width=\"18\" height=\"46\" rx=\"9\" fill=\"#0284c7\"/><path d=\"M130 32 H158\" stroke=\"#0369a1\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M175 52 L185 62 L202 40\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+    "date": "2026-12-26",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "A Simple Stool Test for Cancer Detection",
+     "en": "Colorectal cancer is a serious disease around the world. A new test uses **bacteria** in stool samples to find cancer early. Scientists used a smart computer tool to look at tiny changes in gut micro-organisms. This simple method can detect ninety percent of cancer cases without needing a painful medical check. It helps doctors find the illness early, making medical care cheaper and easier for **patients**.",
+     "zh": "瑞士日內瓦大學研究團隊開發出一種新型糞便檢測技術，利用人工智慧分析腸道細菌微小差異，能以高達90%的準確率診斷出大腸直腸癌。大腸直腸癌是全球第二大癌症死因，傳統大腸鏡檢查因費用高且具侵入性，常讓人怯步。此項非侵入性檢測方法便宜且方便，有助於實現早期篩檢與早期治療，未來也可望應用於其他疾病分析。",
+     "words": [
+      {
+       "w": "bacteria",
+       "ipa": "/bækˈtɪriə/",
+       "pos": "n.",
+       "zh": "細菌",
+       "en": "tiny living organisms",
+       "emoji": "🦠",
+       "est": true
+      },
+      {
+       "w": "patient",
+       "forms": [
+        "patients"
+       ],
+       "ipa": "/ˈpeɪʃnt/",
+       "pos": "n.",
+       "zh": "病人",
+       "en": "person receiving medical care",
+       "emoji": "🏥"
+      }
+     ]
+    },
+    "B1": {
+     "title": "New Gut Bacteria Test Offers Alternative to Colonoscopy",
+     "en": "Colorectal cancer is a leading cause of cancer death, yet many people avoid screening due to the **discomfort** and expense of a colonoscopy. Researchers at the University of Geneva developed a **microbial** catalog by analyzing gut bacteria from stool samples. Using **machine learning**, their system detected 90% of cancer cases accurately. This non-invasive test could make screening more **accessible** and affordable for patients worldwide, allowing doctors to identify tumors before they reach an advanced stage.",
+     "zh": "發表於《Cell Host & Microbe》的研究指出，日內瓦大學團隊利用機器學習建構了詳細的腸道細菌目錄，藉由分析糞便樣本中微生物菌群的變化來偵測大腸直腸癌。該檢測法準確率達九成，表現幾乎與大腸鏡相當。由於傳統檢查不適感與費用較高，許多患者延誤診斷；新技術提供更易取得且無負擔的篩檢管道，有助於降低癌症死亡率。",
+     "words": [
+      {
+       "w": "discomfort",
+       "ipa": "/dɪsˈkʌmfərt/",
+       "pos": "n.",
+       "zh": "不適感",
+       "en": "feeling of slight pain",
+       "emoji": "😣"
+      },
+      {
+       "w": "microbial",
+       "ipa": "/maɪˈkroʊbiəl/",
+       "pos": "adj.",
+       "zh": "微生物的",
+       "en": "relating to microorganisms",
+       "emoji": "🔬",
+       "est": true
+      },
+      {
+       "w": "machine learning",
+       "ipa": "/məˈʃiːn ˈlɜːrnɪŋ/",
+       "pos": "n.",
+       "est": true,
+       "zh": "機器學習",
+       "en": "AI learning from data",
+       "emoji": "🤖"
+      },
+      {
+       "w": "accessible",
+       "ipa": "/əkˈsesəbl/",
+       "pos": "adj.",
+       "zh": "易取得的",
+       "en": "easy to reach or get",
+       "emoji": "🔓"
+      }
+     ]
+    },
+    "B2": {
+     "title": "Non-Invasive Stool Screening Accurately Detects Colorectal Cancer",
+     "en": "Colorectal cancer remains the second leading cause of cancer deaths globally, largely because early diagnosis is hindered by the **invasive** nature and financial cost of colonoscopies. To address this challenge, scientists at the University of Geneva created a highly detailed **microbiome** profile using advanced computational tools. By evaluating subtle variations among bacterial subgroups in stool samples, the system successfully identified 90 percent of colorectal cancer cases. This breakthrough provides a promising, lower-cost **diagnostic** alternative that could dramatically increase early screening participation and improve patient outcomes.",
+     "zh": "日內瓦大學科學家利用計算工具深入研析人體腸道菌相，成功建立起高精準度的大腸直腸癌篩檢模型。研究團隊透過分析糞便數據中的細菌次分群差異，在臨床實驗中達到90%的癌症偵測率。大腸直腸癌往往在晚期才被發現，而大腸鏡的侵入性與高昂費用是主要推廣障礙。這項創新診斷技術大幅降低了檢測門檻，為早期預防與個性化醫療開闢了新方向。",
+     "words": [
+      {
+       "w": "invasive",
+       "ipa": "/ɪnˈveɪsɪv/",
+       "pos": "adj.",
+       "zh": "侵入性的",
+       "en": "entering the body in medical procedures",
+       "emoji": "🩺",
+       "est": true
+      },
+      {
+       "w": "microbiome",
+       "ipa": "/ˈmaɪkroʊbaɪoʊm/",
+       "pos": "n.",
+       "est": true,
+       "zh": "微生物群系",
+       "en": "community of microorganisms",
+       "emoji": "🧬"
+      },
+      {
+       "w": "diagnostic",
+       "ipa": "/ˌdaɪəɡˈnɑːstɪk/",
+       "pos": "adj.",
+       "zh": "診斷的",
+       "en": "used for identifying illness",
+       "emoji": "📋",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c03",
+   "tag": "醫療 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Immune cell blocking protein\"><rect width=\"320\" height=\"110\" fill=\"#faf5ff\"/><circle cx=\"105\" cy=\"55\" r=\"32\" fill=\"#9333ea\"/><circle cx=\"215\" cy=\"55\" r=\"32\" fill=\"#f43f5e\" opacity=\"0.75\"/><rect x=\"150\" y=\"35\" width=\"20\" height=\"40\" rx=\"5\" fill=\"#eab308\"/><path d=\"M150 45 L138 55 L150 65\" stroke=\"#9333ea\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Blocking just one protein supercharges the immune system against cancer",
+    "date": "2026-12-26",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm"
+   },
+   "levels": {
+    "B1": {
+     "title": "Blocking One Protein Helps Immune Cells Fight Cancer",
+     "en": "Scientists at Hebrew University have found a new way to boost immune **capacity** against cancer. T cells are white blood cells that find and destroy harmful tumor cells. By blocking a single protein named Ant2, researchers altered the internal **metabolism** of these immune cells. This change allowed T cells to produce energy more efficiently, increasing their endurance and fighting power. The discovery could lead to new medical treatments that help the immune system eliminate tumors naturally.",
+     "zh": "希伯來大學研究團隊發現，阻斷T細胞內名為Ant2的單一蛋白質，可以改變免疫細胞的能量代謝模式，從而大幅提升其對抗癌症的能力。T細胞是人體免疫系統消滅腫瘤的核心，透過重塑其內部化學反應，T細胞的耐力與殺傷力獲得顯著增強。這項發現為開發新型癌症療法奠定了基礎，未來有望透過強化自體免疫機制來有效對抗腫瘤。",
+     "words": [
+      {
+       "w": "capacity",
+       "ipa": "/kəˈpæsəti/",
+       "pos": "n.",
+       "zh": "能力",
+       "en": "ability to do something",
+       "emoji": "🔋"
+      },
+      {
+       "w": "metabolism",
+       "ipa": "/məˈtæbəlɪzəm/",
+       "pos": "n.",
+       "zh": "新陳代謝",
+       "en": "chemical processes producing energy",
+       "emoji": "⚡",
+       "est": true
+      }
+     ]
+    },
+    "B2": {
+     "title": "Metabolic Reprogramming of T Cells Supercharges Cancer Defense",
+     "en": "Researchers at Hebrew University and international partner institutions have discovered a novel strategy to strengthen cancer **immunotherapy**. By targeted **inhibition** of a protein known as Ant2, scientists successfully rewired the metabolic pathways of T cells. These white blood cells rely on chemical processes to convert nutrients into cellular energy. Blocking Ant2 altered this energy production, transforming T cells into more resilient fighters capable of sustained attacks on tumor cells. This biological **intervention** offers a promising foundation for next-generation treatments that enhance the body's native ability to eradicate malignant tumors.",
+     "zh": "希伯來大學與國際機構合作研究發現，對T細胞進行代謝重塑能顯著增強其抗癌效能。研究人員透過抑制蛋白質Ant2，改變了T細胞將營養素轉化為能量的機制，使這些白血球展現出更強的持續作戰能力與腫瘤破壞力。這項生物學突破揭示了透過干預細胞代謝來補強免疫系統的可能性，為次世代癌症免疫療法開闢了全新的研發途徑。",
+     "words": [
+      {
+       "w": "immunotherapy",
+       "ipa": "/ˌɪmjənoʊˈθerəpi/",
+       "pos": "n.",
+       "est": true,
+       "zh": "免疫療法",
+       "en": "treatment boosting immune system",
+       "emoji": "💉"
+      },
+      {
+       "w": "inhibition",
+       "ipa": "/ˌɪnhɪˈbɪʃn/",
+       "pos": "n.",
+       "zh": "抑制",
+       "en": "restricting a process",
+       "emoji": "🚫",
+       "est": true
+      },
+      {
+       "w": "intervention",
+       "ipa": "/ˌɪntərˈvenʃn/",
+       "pos": "n.",
+       "zh": "干預措施",
+       "en": "action taken to improve situation",
+       "emoji": "🛠️",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "Ant2 Protein Blockade Enhances T-Cell Metabolic Fitness Against Tumors",
+     "en": "An international research team has demonstrated that targeting a cellular protein called Ant2 can dramatically **reprogram** T-cell metabolism, significantly boosting their anti-tumor efficacy. T cells rely on metabolic **pathways** to extract bioenergy from nutrients. By disrupting Ant2 function, researchers altered these internal biochemical mechanisms, endowing immune cells with superior stamina and heightened cytotoxicity against cancer cells. This **paradigm** shift in cell manipulation highlights how altering basic metabolic machinery can overcome cellular exhaustion. The findings lay crucial groundwork for innovative therapeutic **regimens** designed to optimize endogenous immune responses against recalcitrant malignancies.",
+     "zh": "發表於《Nature》的跨國研究指出，科學家透過精準調控T細胞內Ant2蛋白質的表達，成功實現細胞代謝途徑的重塑。T細胞在面臨腫瘤微環境時常出現功能衰竭，而阻斷Ant2能最佳化其生物能量供給，極大化提升殺傷毒性與免疫持久力。這項範式轉移等級的發現證明，微調免疫細胞基礎代謝機制能有效突破傳統療法的瓶頸，為難治型惡性腫瘤提供了全新的治療策略。",
+     "words": [
+      {
+       "w": "reprogram",
+       "ipa": "/ˌriːˈproʊɡræm/",
+       "pos": "v.",
+       "zh": "重塑",
+       "en": "to alter operational methods",
+       "emoji": "⚙️",
+       "est": true
+      },
+      {
+       "w": "pathway",
+       "forms": [
+        "pathways"
+       ],
+       "ipa": "/ˈpæθweɪ/",
+       "pos": "n.",
+       "zh": "代謝途徑",
+       "en": "chemical reaction sequence in cells",
+       "emoji": "🗺️",
+       "est": true
+      },
+      {
+       "w": "paradigm",
+       "ipa": "/ˈpærədaɪm/",
+       "pos": "n.",
+       "zh": "範例",
+       "en": "a typical model or pattern",
+       "emoji": "📐",
+       "est": true
+      },
+      {
+       "w": "regimen",
+       "forms": [
+        "regimens"
+       ],
+       "ipa": "/ˈredʒɪmən/",
+       "pos": "n.",
+       "zh": "治療方案",
+       "en": "a prescribed medical plan",
+       "emoji": "📝",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c01",
+   "tag": "國際 World",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Microchip beside bill with decline cross mark\"><rect width=\"320\" height=\"110\" fill=\"#f8fafc\"/><rect x=\"75\" y=\"30\" width=\"50\" height=\"50\" rx=\"6\" fill=\"#334155\"/><path d=\"M75 42 H65 M75 55 H65 M75 68 H65 M125 42 H135 M125 55 H135 M125 68 H135\" stroke=\"#64748b\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"180\" y=\"25\" width=\"50\" height=\"60\" rx=\"4\" fill=\"#cbd5e1\"/><path d=\"M195 45 L215 65 M215 45 L195 65\" stroke=\"#ef4444\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+   "source": {
+    "name": "BBC News",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "date": "2026-12-28",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+   },
+   "levels": {
+    "B2": {
+     "title": "Trump Declines to Sign AI Chip Export Bill",
+     "en": "US President Donald Trump announced he will not sign a **unanimous** congressional bill imposing tighter restrictions on AI chip shipments to China. Calling the measure unnecessary and hostile, Trump argued it would inflict serious damage on US-China relations. Although he refused to sign the Export Controls Modernization Act, he will allow the **legislation** to become law without his signature. The bill aims to consolidate separate regulations to prevent advanced semiconductor technology from reaching geopolitical adversaries. Beijing strongly criticized the US action, warning that such measures threaten global supply chain **stability**.",
+     "zh": "美國總統川普宣布將不會簽署國會一致通過的《出口管制現代化法案》，該法案旨在嚴格限制對中國等競爭對手出口人工智慧晶片製造設備。川普表示該法案沒有必要且具敵意，可能嚴重損害美中關係，但他選擇讓法案在無簽署情況下自動生效。中國外交部對此表達強烈不滿，批評美國將經貿科技問題政治化，並警告此舉將衝擊全球半導體供應鏈的穩定性。",
+     "words": [
+      {
+       "w": "unanimous",
+       "ipa": "/juˈnænɪməs/",
+       "pos": "adj.",
+       "zh": "全體一致的",
+       "en": "fully agreed by everyone",
+       "emoji": "🙋",
+       "est": true
+      },
+      {
+       "w": "legislation",
+       "ipa": "/ˌledʒɪsˈleɪʃn/",
+       "pos": "n.",
+       "zh": "法案",
+       "en": "a law or group of laws",
+       "emoji": "📜"
+      },
+      {
+       "w": "stability",
+       "ipa": "/stəˈbɪləti/",
+       "pos": "n.",
+       "zh": "穩定性",
+       "en": "the state of being steady",
+       "emoji": "⚖️"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Trump Allows AI Chip Legislation to Pass Without Signature",
+     "en": "President Donald Trump has declined to sign the Export Controls Modernization Act, characterizing the **bipartisan** congressional measure as hostile and damaging to diplomatic ties with China. The comprehensive bill seeks to restrict foreign access to advanced semiconductor equipment, asking international allies to align with American technology policy. Rather than issuing a formal veto, Trump opted to let the law move forward without his signature, reversing a previous commitment. The decision drew sharp rebuke from Chinese officials, who accused Washington of weaponizing trade controls and disrupting economic order. Furthermore, Trump sparked policy concerns by publicly referring to Taiwan as part of China, breaking with long-standing American **diplomatic** protocols.",
+     "zh": "美國總統川普對國會跨黨派通過的《出口管制現代化法案》採取不簽署態度，任由法案自動生效。該法案整合五項獨立法案，旨在限制半導體設備輸出至敵對國家並要求盟國配合。川普稱此法案對中方具挑釁意味，同時在公開發文中打破長期外交政策，稱台灣為中國的一部分。中國外交部隨後抨擊美國破壞國際經貿秩序，警告管制措施將嚴重影響全球科技供應鏈安全。",
+     "words": [
+      {
+       "w": "bipartisan",
+       "ipa": "/ˌbaɪpɑːrtɪˈzæn/",
+       "pos": "adj.",
+       "zh": "跨黨派的",
+       "en": "supported by two political parties",
+       "emoji": "🤝",
+       "est": true
+      },
+      {
+       "w": "diplomatic",
+       "ipa": "/ˌdɪpləˈmætɪk/",
+       "pos": "adj.",
+       "zh": "外交的",
+       "en": "relating to international relations",
+       "emoji": "🕊️",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c21",
+   "tag": "政治 Politics",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Precision target crosshair\"><rect width=\"320\" height=\"110\" fill=\"#1e293b\"/><circle cx=\"160\" cy=\"55\" r=\"35\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"55\" r=\"18\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\"/><path d=\"M160 12 V30 M160 80 V98 M117 55 H135 M185 55 H203\" stroke=\"#ef4444\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"75,70 95,58 88,52\" fill=\"#94a3b8\"/></svg>",
+   "source": {
+    "name": "CBS News",
+    "title": "U.S. launches strikes against Cuba, Trump announces",
+    "date": "2026-12-28",
+    "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+   },
+   "levels": {
+    "B2": {
+     "title": "US Launches Precision Airstrikes Against Cuba",
+     "en": "The United States military has executed targeted airstrikes against naval facilities in Havana, Cuba, President Donald Trump announced. According to administration officials, the operation destroyed four warehouse units housing underwater and aerial drones capable of threatening American **homeland** security. Defence Secretary Pete Hegseth stated that the military action was carried out by stealth fighter jets from positions outside Cuban **airspace**. While American authorities emphasized that the strikes were **localized** with no further action planned, the move marks a dramatic increase in regional tensions following months of strict economic measures.",
+     "zh": "美國總統川普宣布美軍已對古巴首都哈瓦那的港口設施展開精準空襲，摧毀了據稱用於研發與測試攻擊型水下及空中無人機的軍事倉庫。國防部長赫格塞斯表示，此次任務由F-35戰鬥機在古巴領空外執行，旨在消除對美國本土的潛在威脅。美方官員強調作戰屬局部性質，暫無後續打擊計畫，但此舉已使該地區局勢急速升溫。",
+     "words": [
+      {
+       "w": "homeland",
+       "ipa": "/ˈhoʊmlænd/",
+       "pos": "n.",
+       "zh": "祖國",
+       "en": "one's native country",
+       "emoji": "🏙️",
+       "est": true
+      },
+      {
+       "w": "airspace",
+       "ipa": "/ˈer-speɪs/",
+       "pos": "n.",
+       "zh": "領空",
+       "en": "the air above a nation",
+       "emoji": "✈️",
+       "est": true
+      },
+      {
+       "w": "localize",
+       "forms": [
+        "localized"
+       ],
+       "ipa": "/ˈloʊkəlaɪz/",
+       "pos": "v.",
+       "zh": "局限於特定區域",
+       "en": "restrict to a particular place",
+       "emoji": "📍",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "US Military Conducts Targeted Airstrikes on Cuban Drone Facilities",
+     "en": "President Donald Trump announced that US military forces conducted precision airstrikes against naval shipyards in Havana, destroying facilities allegedly used for assembling attack drones. Launched from positions outside Cuban airspace, the strike targeted specific military **installations** without causing broader infrastructure damage, according to defense officials. The action represents a significant **unilateral** military measure, escalating tensions after months of severe economic pressure and naval exercises in the region. Congressional leaders expressed concern over the abrupt military action, which occurred without prior legislative consultation. Meanwhile, Washington insisted the operation was **circumscribed** and aimed solely at neutralizing potential asymmetric threats to regional security.",
+     "zh": "美國國防部於週一凌晨對古巴哈瓦那的軍事基地發動空襲，總統川普聲稱此舉旨在摧毀威脅美國安全的無人機與飛機設施。此項單方面軍事行動由美軍南方司令部指揮，使用F-35戰機進行局限性打擊。儘管美方官員表示無意擴大衝突，但在國會主導權即將交接前夕發動攻擊，引發民主黨人的強烈質疑。美中與美古外交緊張局勢因這次打擊行動再度達到新高峰。",
+     "words": [
+      {
+       "w": "installation",
+       "forms": [
+        "installations"
+       ],
+       "ipa": "/ˌɪnstəˈleɪʃn/",
+       "pos": "n.",
+       "zh": "軍事設施",
+       "en": "a military base or facility",
+       "emoji": "🏭",
+       "est": true
+      },
+      {
+       "w": "unilateral",
+       "ipa": "/ˌjuːnɪˈlætrəl/",
+       "pos": "adj.",
+       "zh": "單方面的",
+       "en": "done by one party without agreement",
+       "emoji": "👤",
+       "est": true
+      },
+      {
+       "w": "circumscribe",
+       "forms": [
+        "circumscribed"
+       ],
+       "ipa": "/ˈsɜːrkəmskraɪb/",
+       "pos": "v.",
+       "zh": "限制",
+       "en": "restrict within defined boundaries",
+       "emoji": "⭕",
+       "est": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "The King and I",
+   "zh_title": "國王與我",
+   "genre": "歌舞 Musical",
+   "meta": "導演 Walter Lang・Deborah Kerr、Yul Brynner",
+   "plot_zh": "英國女教師受邀前往暹羅擔任皇室教師，與性格霸道的國王展開文化衝突與深厚情誼。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"The King and I poster\"><rect width=\"96\" height=\"132\" fill=\"#2c1a4d\"/><circle cx=\"48\" cy=\"52\" r=\"30\" fill=\"#ffd700\" opacity=\"0.15\"/><path d=\"M24 75 L30 45 L42 60 L48 35 L54 60 L66 45 L72 75 Z\" fill=\"#f5a623\"/><circle cx=\"48\" cy=\"30\" r=\"4\" fill=\"#ffffff\"/><circle cx=\"30\" cy=\"42\" r=\"3\" fill=\"#e74c3c\"/><circle cx=\"66\" cy=\"42\" r=\"3\" fill=\"#e74c3c\"/><rect x=\"24\" y=\"78\" width=\"48\" height=\"6\" rx=\"2\" fill=\"#d4af37\"/><text x=\"48\" y=\"112\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#ffd700\" text-anchor=\"middle\">TKAI</text></svg>",
+   "lines": [
+    {
+     "en": "Et cetera, et cetera, et cetera.",
+     "zh": "等等，等等，等等。",
+     "speaker": "King Mongkut（Yul Brynner）"
+    }
+   ],
+   "source": "台詞文字取自：AFI 百大台詞 400 句入圍名單（Filmsite 整理）",
+   "words": {
+    "C1": [
+     {
+      "w": "etcetera",
+      "match": "cetera",
+      "ipa": "/ɛt ˈsɛtərə/",
+      "pos": "adv.",
+      "zh": "等等；諸如此類",
+      "en": "and so on",
+      "emoji": "💬",
+      "est": true
+     }
+    ]
+   },
+   "classic": true,
+   "year": 1956,
+   "source_url": "https://www.filmsite.org/afi400quotes.html"
+  },
+  {
+   "title": "Animal Crackers",
+   "genre": "喜劇 Comedy",
+   "meta": "導演 Victor Heerman・The Marx Brothers",
+   "plot_zh": "非洲探險家受邀出席莊園晚宴，在名畫失竊案中引發一連串荒謬搞笑的無厘頭混亂。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"Animal Crackers poster\"><rect width=\"96\" height=\"132\" fill=\"#1b365d\"/><circle cx=\"48\" cy=\"60\" r=\"32\" fill=\"#f4e04d\" opacity=\"0.2\"/><circle cx=\"34\" cy=\"48\" r=\"12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\"/><circle cx=\"62\" cy=\"48\" r=\"12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\"/><line x1=\"46\" y1=\"48\" x2=\"50\" y2=\"48\" stroke=\"#ffffff\" stroke-width=\"3\"/><path d=\"M30 70 Q48 62 66 70 L64 80 Q48 74 32 80 Z\" fill=\"#ffffff\"/><rect x=\"43\" y=\"85\" width=\"10\" height=\"20\" fill=\"#e74c3c\" rx=\"1\"/><text x=\"48\" y=\"120\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#f4e04d\" text-anchor=\"middle\">AC</text></svg>",
+   "lines": [
+    {
+     "en": "One morning I shot an elephant in my pajamas. How he got in my pajamas, I don't know.",
+     "zh": "有天早上我穿著睡衣射中了一頭大象。至於牠怎麼跑進我的睡衣裡，我就不知道了。（雙關笑話）",
+     "speaker": "Capt. Spaulding（Groucho Marx）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 53 名",
+   "words": {
+    "A2": [
+     {
+      "w": "elephant",
+      "ipa": "/ˈɛlɪfənt/",
+      "pos": "n.",
+      "zh": "大象",
+      "en": "a very large mammal with trunk",
+      "emoji": "🐘"
+     }
+    ],
+    "B1": []
+   },
+   "classic": true,
+   "year": 1930,
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/"
+  }
+ ],
+ "pattern": {
+  "A2": {
+   "sentence": "It is easy to use, but very few adults in the US use it.",
+   "name": "It is + adj + to V, but...",
+   "name_zh": "虛主詞 It 句型與轉折連接詞 but",
+   "parts": [
+    {
+     "t": "It",
+     "r": "虛主詞",
+     "n": "形式主詞，指代後面的 to use"
+    },
+    {
+     "t": "is easy to use,",
+     "r": "系動詞與形容詞補語"
+    },
+    {
+     "t": "but",
+     "r": "對等連接詞",
+     "n": "引導轉折子句"
+    },
+    {
+     "t": "very few adults in the US",
+     "r": "第二子句主詞"
+    },
+    {
+     "t": "use it.",
+     "r": "動詞與受詞"
+    }
+   ],
+   "explain": "用虛主詞 It 開頭能先強調「這件事很簡單（easy to use）」，後面再用連接詞 but 引出令人意外的事實。這是在對比客觀條件與實際行為時非常常見且好用的句型。",
+   "examples": [
+    {
+     "en": "It is simple to learn Spanish, but many students quit early.",
+     "zh": "學西班牙文很簡單，但許多學生很早就放棄了。"
+    },
+    {
+     "en": "It is convenient to order food online, but I prefer cooking at home.",
+     "zh": "線上點餐很方便，但我比較喜歡在家做飯。"
+    }
+   ],
+   "tip": "注意 but 前後連接的是兩個完整的子句，動詞要記得根據各自的主詞進行時態與單複數變化。"
+  },
+  "B1": {
+   "sentence": "T cells are white blood cells that find and destroy harmful tumor cells.",
+   "name": "Noun + that + Relative Clause",
+   "name_zh": "關係代名詞 that 引導的形容詞子句",
+   "parts": [
+    {
+     "t": "T cells",
+     "r": "主詞"
+    },
+    {
+     "t": "are white blood cells",
+     "r": "系動詞與名詞補語"
+    },
+    {
+     "t": "that find and destroy harmful tumor cells.",
+     "r": "關係子句",
+     "n": "修飾先行詞 white blood cells"
+    }
+   ],
+   "explain": "利用關係代名詞 that 所引導的關係子句來補充說明前面的名詞（white blood cells）。在科學或醫學新聞中，這種結構常用來精準定義某個專有名詞的功能與特性。",
+   "examples": [
+    {
+     "en": "Volunteers are people that help others without asking for money.",
+     "zh": "志工是指不求回報幫助他人的人。"
+    },
+    {
+     "en": "Sensors are devices that detect changes in light or temperature.",
+     "zh": "感測器是能偵測光線或溫度變化的裝置。"
+    }
+   ],
+   "tip": "關係子句中的動詞（find and destroy）單複數必須與先行詞（white blood cells）保持一致。"
+  },
+  "B2": {
+   "sentence": "Calling the measure unnecessary and hostile, Trump argued it would inflict serious damage on US-China relations.",
+   "name": "V-ing..., Subject + Verb + (that)...",
+   "name_zh": "現在分詞構句表示補充說明與態度",
+   "parts": [
+    {
+     "t": "Calling the measure unnecessary and hostile,",
+     "r": "分詞構句",
+     "n": "表示說話者的態度與前提"
+    },
+    {
+     "t": "Trump",
+     "r": "主要子句主詞"
+    },
+    {
+     "t": "argued",
+     "r": "主要子句動詞"
+    },
+    {
+     "t": "it would inflict serious damage on US-China relations.",
+     "r": "賓語子句",
+     "n": "省略連接詞 that"
+    }
+   ],
+   "explain": "將主要主詞（Trump）發出的第一個動作簡化為分詞短語（Calling...）置於句首，省去重複的主詞與連接詞，能讓新聞標題或報導顯得更精煉流暢。",
+   "examples": [
+    {
+     "en": "Describing the product as revolutionary, the CEO announced its official release date.",
+     "zh": "執行長稱這款產品具革命性，並宣布了其官方發售日期。"
+    },
+    {
+     "en": "Fearing further disruption, the government suspended all public transportation.",
+     "zh": "由於擔心進一步混亂，政府暫停了所有大眾運輸服務。"
+    }
+   ],
+   "tip": "分詞構句中的 V-ing 邏輯主詞必須與主要子句的主詞一致，否則會變成懸垂分詞。"
+  },
+  "C1": {
+   "sentence": "Launched from positions outside Cuban airspace, the strike targeted specific military installations without causing broader infrastructure damage, according to defense officials.",
+   "name": "V-ed..., Subject + Verb..., according to...",
+   "name_zh": "過去分詞修飾、介詞補語與新聞插入語複合句",
+   "parts": [
+    {
+     "t": "Launched from positions outside Cuban airspace,",
+     "r": "過去分詞短語",
+     "n": "修飾主詞 the strike"
+    },
+    {
+     "t": "the strike",
+     "r": "主要子句主詞"
+    },
+    {
+     "t": "targeted specific military installations",
+     "r": "主要子句動詞與受詞"
+    },
+    {
+     "t": "without causing broader infrastructure damage,",
+     "r": "介詞短語",
+     "n": "說明動作條件或結果"
+    },
+    {
+     "t": "according to defense officials.",
+     "r": "新聞插入語/消息來源"
+    }
+   ],
+   "explain": "句首以被動語態的過去分詞短語開頭，開門見山說明行動方式；中段描述核心事件與影響範圍；句尾再附上責任消息來源（according to...），是標準的高階政治與軍事報導寫作結構。",
+   "examples": [
+    {
+     "en": "Developed during the late nineteenth century, the technique revolutionized medical surgery without requiring prolonged hospital stays, according to historical records.",
+     "zh": "根據歷史記載，這項研發於十九世紀末的技術徹底革新了外科手術，且不需要長期住院。"
+    },
+    {
+     "en": "Signed by all major leaders in Paris, the treaty established global emission targets without imposing binding penalties, according to official diplomats.",
+     "zh": "根據官方外交人員的說法，這份在巴黎由所有主要領袖簽署的條約確立了全球排放目標，但未施加強制懲罰。"
+    }
+   ],
+   "tip": "過去分詞短語作修飾時，必須確定主要子句的主詞是該動作的「承受者」（如 the strike 被 launched）。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "This jacket is completely **waterproof**.",
+    "opts": [
+     "防水的",
+     "保暖的",
+     "柔軟的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "Wash your hands to remove **bacteria**.",
+    "opts": [
+     "病毒",
+     "灰塵",
+     "細菌"
+    ],
+    "ok": 2
+   },
+   {
+    "q": "The doctor is checking on the **patient**.",
+    "opts": [
+     "護理師",
+     "病人",
+     "醫生"
+    ],
+    "ok": 1
+   }
+  ],
+  "B1": [
+   {
+    "q": "Regular exercise is good for your **cardiovascular** health.",
+    "opts": [
+     "呼吸系統的",
+     "心血管的",
+     "消化系統的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "These boots are very **durable** and long-lasting.",
+    "opts": [
+     "昂貴的",
+     "時尚的",
+     "耐用的"
+    ],
+    "ok": 2
+   },
+   {
+    "q": "Plants need **moisture** to grow well.",
+    "opts": [
+     "水分",
+     "陽光",
+     "肥料"
+    ],
+    "ok": 0
+   }
+  ],
+  "B2": [
+   {
+    "q": "Scientists made a major **breakthrough** in cancer research.",
+    "opts": [
+     "重大突破",
+     "錯誤記錄",
+     "技術轉移"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The local economy proved to be highly **resilient**.",
+    "opts": [
+     "脆弱的",
+     "強韌的",
+     "波動的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The government passed new **legislation** to protect the environment.",
+    "opts": [
+     "條約",
+     "法案",
+     "政策聲明"
+    ],
+    "ok": 1
+   }
+  ],
+  "C1": [
+   {
+    "q": "The bill received strong **bipartisan** support in Congress.",
+    "opts": [
+     "跨黨派的",
+     "單一黨派的",
+     "民眾的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The official issued a sharp **rebuke** against the misconduct.",
+    "opts": [
+     "讚揚",
+     "警告",
+     "譴責"
+    ],
+    "ok": 2
+   },
+   {
+    "q": "The country took **unilateral** action without consulting its allies.",
+    "opts": [
+     "雙邊的",
+     "單方面的",
+     "秘密的"
+    ],
+    "ok": 1
+   }
+  ]
+ },
+ "movie_note": "經典喜劇大師馬克思兄弟的雙關笑話至今仍是影史名台詞！"
+}
