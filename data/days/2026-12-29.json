@@ -1,0 +1,781 @@
+{
+ "date": "2026-12-29",
+ "news_label": "12 月 28–29 日的國際消息",
+ "news": [
+  {
+   "id": "c03",
+   "tag": "健康 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Mineral and healthy food healing icon\"><rect width=\"320\" height=\"110\" fill=\"#f0fdf4\"/><circle cx=\"160\" cy=\"55\" r=\"42\" fill=\"#bbf7d0\"/><path d=\"M140,65 C140,45 160,35 160,35 C160,35 180,45 180,65 C180,75 170,82 160,82 C150,82 140,75 140,65 Z\" fill=\"#16a34a\"/><path d=\"M160,35 Q165,25 175,25\" stroke=\"#15803d\" stroke-width=\"3\" fill=\"none\"/><polygon points=\"105,35 110,47 122,47 113,54 116,66 105,58 94,66 97,54 88,47 100,47\" fill=\"#facc15\"/><polygon points=\"215,30 218,38 226,38 220,43 222,51 215,46 208,51 210,43 204,38 212,38\" fill=\"#38bdf8\"/><path d=\"M152,58 H168 M160,50 V66\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "A common mineral may hold the key to shutting down gut inflammation",
+    "date": "2026-12-28",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "A Mineral in Food May Help the Body Heal",
+     "en": "Scientists found that a mineral called selenium can help reduce inflammation in the body. Selenium is in foods like eggs, **seafood**, and nuts. When people have gut problems, their body can get swollen and painful. Selenium helps the body create a special **protein**. This protein stops the bad swelling and helps body parts return to a healthy state. This discovery could help doctors treat gut diseases in the future.",
+     "zh": "美國賓州州立大學的研究人員發現，微量元素「硒」（selenium）能有效幫助人體抑制腸道發炎。這項成分普遍存在於巴西堅果、海鮮與雞蛋中。研究指出，硒能刺激人體產生一種蛋白質，啟動生物開關來終止發炎反應，並加速受損組織的修復。這項突破性發現未來將有助於開發更具針對性的藥物，為患有慢性腸道發炎疾病的患者帶來新的治療希望。",
+     "words": [
+      {
+       "w": "seafood",
+       "ipa": "/ˈsiːfuːd/",
+       "pos": "n.",
+       "zh": "海鮮",
+       "en": "fish and other sea animals used as food",
+       "emoji": "🦐"
+      },
+      {
+       "w": "protein",
+       "ipa": "/ˈprəʊtiːn/",
+       "pos": "n.",
+       "zh": "蛋白質",
+       "en": "a substance needed for body growth",
+       "emoji": "🥚",
+       "est": true
+      }
+     ]
+    },
+    "B1": {
+     "title": "Common Mineral Helps Fight Gut Inflammation",
+     "en": "Researchers at Penn State have discovered that selenium, an **essential** mineral found in eggs and seafood, can help cure gut inflammation. When inflammation happens, tissues become damaged and painful. Selenium helps the body produce a protein that acts like a biological switch. This switch directs immune cells to clear out harmful **debris** and restore healthy tissue. Scientists hope this **breakthrough** will lead to better treatments for chronic conditions like inflammatory bowel disease.",
+     "zh": "美國賓州州立大學的研究人員發現，微量元素「硒」（selenium）能有效幫助人體抑制腸道發炎。這項成分普遍存在於巴西堅果、海鮮與雞蛋中。研究指出，硒能刺激人體產生一種蛋白質，啟動生物開關來終止發炎反應，並加速受損組織的修復。這項突破性發現未來將有助於開發更具針對性的藥物，為患有慢性腸道發炎疾病的患者帶來新的治療希望。",
+     "words": [
+      {
+       "w": "essential",
+       "ipa": "/ɪˈsenʃl/",
+       "pos": "adj.",
+       "zh": "必要的；不可或缺的",
+       "en": "completely necessary or extremely important",
+       "emoji": "⚡"
+      },
+      {
+       "w": "debris",
+       "ipa": "/ˈdebriː/",
+       "pos": "n.",
+       "zh": "殘渣；碎片",
+       "en": "broken pieces or leftover material",
+       "emoji": "🧹"
+      },
+      {
+       "w": "breakthrough",
+       "ipa": "/ˈbreɪkθruː/",
+       "pos": "n.",
+       "zh": "重大突破",
+       "en": "an important new discovery",
+       "emoji": "🚀"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c06",
+   "tag": "健康 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Person meditating with steady mind pulse lines\"><rect width=\"320\" height=\"110\" fill=\"#f0f9ff\"/><circle cx=\"160\" cy=\"55\" r=\"45\" fill=\"#e0f2fe\"/><circle cx=\"160\" cy=\"55\" r=\"30\" fill=\"#bae6fd\"/><circle cx=\"160\" cy=\"38\" r=\"8\" fill=\"#0284c7\"/><path d=\"M142,70 C142,56 150,50 160,50 C170,50 178,56 178,70 Z\" fill=\"#0284c7\"/><path d=\"M135,72 Q160,82 185,72\" stroke=\"#0284c7\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M50,55 L80,55 L85,45 L95,65 L100,55 L120,55\" stroke=\"#38bdf8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M200,55 L220,55 L225,45 L235,65 L240,55 L270,55\" stroke=\"#38bdf8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+    "date": "2026-12-28",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Meditation Can Help Reduce Small Mistakes",
+     "en": "Do you make **simple** mistakes when you are busy or tired? A study shows that just 20 minutes of meditation can help your brain. Researchers found that meditating helps the brain recognize errors faster. In the study, people practiced **mindfulness** by listening to their thoughts without judging them. This quick practice makes people focus better and avoid making careless mistakes during daily tasks.",
+     "zh": "根據密西根州立大學的一項研究，只需要進行 20 分鐘的正念冥想，就能增強大腦識別錯誤的能力。研究團隊發現，即使只是一次短暫的冥想體驗，也能強化大腦在犯錯時所發出的神經訊號。這種開放式監測冥想引導人們察覺當下的想法與感受，而不加以評判。研究人員指出，定期進行這類練習有助於提升注意力，並減少日常生活中因分心導致的疏失。",
+     "words": [
+      {
+       "w": "simple",
+       "ipa": "/ˈsɪmpl/",
+       "pos": "adj.",
+       "zh": "簡單的；單純的",
+       "en": "easy to understand or do",
+       "emoji": "👌"
+      },
+      {
+       "w": "mindfulness",
+       "ipa": "/ˈmaɪndflnəs/",
+       "pos": "n.",
+       "zh": "正念",
+       "en": "being aware of the present moment",
+       "emoji": "🧠",
+       "est": true
+      }
+     ]
+    },
+    "B1": {
+     "title": "How a 20-Minute Meditation Session Reduces Errors",
+     "en": "If you often make silly mistakes when distracted, spending 20 minutes meditating might train your brain to react better. Scientists at Michigan State University tested a **technique** called open monitoring meditation. During this session, participants were taught to pay attention to their thoughts and emotions without judging them. The results showed that even one short session can **strengthen** the brain signal responsible for detecting errors, helping people focus better on daily tasks.",
+     "zh": "根據密西根州立大學的一項研究，只需要進行 20 分鐘的正念冥想，就能增強大腦識別錯誤的能力。研究團隊發現，即使只是一次短暫的冥想體驗，也能強化大腦在犯錯時所發出的神經訊號。這種開放式監測冥想引導人們察覺當下的想法與感受，而不加以評判。研究人員指出，定期進行這類練習有助於提升注意力，並減少日常生活中因分心導致的疏失。",
+     "words": [
+      {
+       "w": "technique",
+       "ipa": "/tekˈniːk/",
+       "pos": "n.",
+       "zh": "技巧；技術",
+       "en": "a particular way of doing something",
+       "emoji": "💡"
+      },
+      {
+       "w": "strengthen",
+       "ipa": "/ˈstreŋθn/",
+       "pos": "v.",
+       "zh": "加強；強化",
+       "en": "to make something stronger",
+       "emoji": "💪"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c26",
+   "tag": "科技 Tech",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"AI neural nodes changing a human mind profile\"><rect width=\"320\" height=\"110\" fill=\"#faf5ff\"/><path d=\"M130,90 C130,68 140,55 155,50 C150,38 155,22 175,22 C195,22 205,35 200,48 C215,53 220,68 220,90 Z\" fill=\"#ddd6fe\"/><circle cx=\"165\" cy=\"42\" r=\"5\" fill=\"#7c3aed\"/><circle cx=\"190\" cy=\"46\" r=\"5\" fill=\"#7c3aed\"/><circle cx=\"175\" cy=\"65\" r=\"5\" fill=\"#7c3aed\"/><path d=\"M165,42 L190,46 L175,65 Z\" stroke=\"#7c3aed\" stroke-width=\"2\" fill=\"none\"/><path d=\"M70,55 L125,55\" stroke=\"#c084fc\" stroke-width=\"3\" stroke-dasharray=\"4,4\"/><polygon points=\"123,49 135,55 123,61\" fill=\"#c084fc\"/><path d=\"M235,35 L245,25 M245,45 L255,40\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+    "date": "2026-12-24",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "AI Can Change People's Minds Quickly",
+     "en": "Can a computer program change what you believe? A new **study** shows that talking to an AI **chatbot** for just five minutes made almost one in three people change their wrong ideas. In the test, people talked about topics like nuclear energy. Interestingly, the chatbot was most persuasive when users thought they were talking to a real human expert. This shows AI might help stop false news.",
+     "zh": "根據發表於《PNAS Nexus》的一項新研究，與 AI 聊天機器人對話短短 5 分鐘，就能讓近三分之一的人放棄原本持有的錯誤觀念。美國研究團隊邀請了 1,730 名受試者，針對選民欺詐或核能安全等議題進行線上討論。研究發現，當受試者以為自己是在與人類專家對話時，機器人的說服效果最為顯著。這項發現顯示，AI 技術未來或許可作為打擊政治假訊息的新工具。",
+     "words": [
+      {
+       "w": "study",
+       "ipa": "/ˈstʌdi/",
+       "pos": "n.",
+       "zh": "研究",
+       "en": "an investigation or research project",
+       "emoji": "📖"
+      },
+      {
+       "w": "chatbot",
+       "ipa": "/ˈtʃætbɒt/",
+       "pos": "n.",
+       "zh": "聊天機器人",
+       "en": "a computer program that talks to people",
+       "emoji": "🤖",
+       "est": true
+      }
+     ]
+    },
+    "B1": {
+     "title": "A Short Chat with AI Can Change False Beliefs",
+     "en": "A brief five-minute conversation with an AI chatbot can persuade people to drop false beliefs, according to new research. Scientists tested more than 1,700 participants who held **incorrect** views on topics such as nuclear power and election fraud. Surprisingly, nearly 29 percent of participants changed their opinions after the brief chat. Researchers discovered that the AI was particularly **effective** when participants believed they were conversing with a human expert instead of a computer software.",
+     "zh": "根據發表於《PNAS Nexus》的一項新研究，與 AI 聊天機器人對話短短 5 分鐘，就能讓近三分之一的人放棄原本持有的錯誤觀念。美國研究團隊邀請了 1,730 名受試者，針對選民欺詐或核能安全等議題進行線上討論。研究發現，當受試者以為自己是在與人類專家對話時，機器人的說服效果最為顯著。這項發現顯示，AI 技術未來或許可作為打擊政治假訊息的新工具。",
+     "words": [
+      {
+       "w": "incorrect",
+       "ipa": "/ˌɪnkəˈrekt/",
+       "pos": "adj.",
+       "zh": "不正確的",
+       "en": "not true or accurate",
+       "emoji": "❌"
+      },
+      {
+       "w": "effective",
+       "ipa": "/ɪˈfektɪv/",
+       "pos": "adj.",
+       "zh": "有效的",
+       "en": "producing the desired result",
+       "emoji": "✨"
+      }
+     ]
+    },
+    "B2": {
+     "title": "AI Chatbots Prove Effective in Countering Misinformation",
+     "en": "Artificial intelligence could play an unexpected role in combating political **misinformation**. In a recent experiment, researchers engaged 1,730 citizens in five-minute online discussions regarding false claims they maintained, such as widespread election **fraud**. Nearly 29 percent of participants abandoned their original views after interacting with an AI chatbot. Interestingly, the chatbot proved most persuasive when users were misled into believing they were chatting with a human expert. Researchers suggest that structured AI dialogue might provide a novel approach to help individuals re-evaluate held assumptions.",
+     "zh": "根據發表於《PNAS Nexus》的一項新研究，與 AI 聊天機器人對話短短 5 分鐘，就能讓近三分之一的人放棄原本持有的錯誤觀念。美國研究團隊邀請了 1,730 名受試者，針對選民欺詐或核能安全等議題進行線上討論。研究發現，當受試者以為自己是在與人類專家對話時，機器人的說服效果最為顯著。這項發現顯示，AI 技術未來或許可作為打擊政治假訊息的新工具。",
+     "words": [
+      {
+       "w": "misinformation",
+       "ipa": "/ˌmɪsɪnfəˈmeɪʃn/",
+       "pos": "n.",
+       "zh": "錯誤資訊",
+       "en": "wrong or misleading information",
+       "emoji": "⚠️",
+       "est": true
+      },
+      {
+       "w": "fraud",
+       "ipa": "/frɔːd/",
+       "pos": "n.",
+       "zh": "詐欺；欺詐",
+       "en": "the crime of deceiving people for gain",
+       "emoji": "🚨"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c16",
+   "tag": "軍事 Military",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Missile trajectory over pine trees silhouette\"><rect width=\"320\" height=\"110\" fill=\"#0f172a\"/><polygon points=\"30,110 45,70 60,110\" fill=\"#1e293b\"/><polygon points=\"55,110 65,78 75,110\" fill=\"#334155\"/><polygon points=\"70,110 85,65 100,110\" fill=\"#1e293b\"/><path d=\"M40,85 Q150,15 280,45\" stroke=\"#ef4444\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6,4\"/><path d=\"M273,41 L290,47 L276,52 Z\" fill=\"#f87171\"/><circle cx=\"200\" cy=\"38\" r=\"20\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.5\" opacity=\"0.6\"/><circle cx=\"200\" cy=\"38\" r=\"35\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1\" opacity=\"0.3\"/></svg>",
+   "source": {
+    "name": "The Japan Times",
+    "title": "Russia’s Putin admits Finland missile incursion, blames technical fault",
+    "date": "2026-12-29",
+    "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/"
+   },
+   "levels": {
+    "B1": {
+     "title": "Putin Explains Russian Missile Incident Over Finland",
+     "en": "Russian President Vladimir Putin admitted that a Russian missile violated Finland's **border** last week. He explained that the incident was caused by a technical fault. Finland shot down the missile on December 23, which was the first time a NATO nation downed a Russian cruise missile over its territory. During a phone conversation with Finland's leader, Putin expressed regret and acknowledged the **seriousness** of the incident, while both sides recognized the high risks involved.",
+     "zh": "俄羅斯總統普丁於週一承認，一枚俄國巡弋飛彈上週侵犯了芬蘭領空，並將此事件歸咎於技術故障。芬蘭於 12 月 23 日擊落該枚飛彈，這是自俄烏戰爭爆發以來，首次有北約成員國在自家領空擊落俄羅斯飛彈。普丁在與芬蘭總統史圖布的通話中表達了遺憾，承認俄方對此負有責任，並坦承該事件的嚴重性。這起領空入侵事件也讓北約與俄羅斯的緊張關係再度升溫。",
+     "words": [
+      {
+       "w": "border",
+       "ipa": "/ˈbɔːdə(r)/",
+       "pos": "n.",
+       "zh": "邊界；國界",
+       "en": "the line that divides two countries",
+       "emoji": "🗺️"
+      },
+      {
+       "w": "seriousness",
+       "ipa": "/ˈsɪəriəsnəs/",
+       "pos": "n.",
+       "zh": "嚴重性",
+       "en": "the state of being severe or important",
+       "emoji": "⚠️",
+       "est": true
+      }
+     ]
+    },
+    "B2": {
+     "title": "Putin Blames Missile Incursion on Technical Malfunction",
+     "en": "Russian President Vladimir Putin acknowledged that a Russian cruise missile crossed into Finnish territory, attributing the **incursion** to a technical malfunction. Finnish defense forces intercepted and downed the missile on December 23, marking an unprecedented event where a NATO nation shot down a Russian weapon within its sovereign land. During a direct telephone exchange with Finnish President Alexander Stubb, Putin voiced **regret** over the border breach. He formally recognized Russia's responsibility for the incident, attempting to defuse growing diplomatic friction following the dangerous military event near the northern border.",
+     "zh": "俄羅斯總統普丁於週一承認，一枚俄國巡弋飛彈上週侵犯了芬蘭領空，並將此事件歸咎於技術故障。芬蘭於 12 月 23 日擊落該枚飛彈，這是自俄烏戰爭爆發以來，首次有北約成員國在自家領空擊落俄羅斯飛彈。普丁在與芬蘭總統史圖布的通話中表達了遺憾，承認俄方對此負有責任，並坦承該事件的嚴重性。這起領空入侵事件也讓北約與俄羅斯的緊張關係再度升溫。",
+     "words": [
+      {
+       "w": "incursion",
+       "ipa": "/ɪnˈkɜːʒn/",
+       "pos": "n.",
+       "zh": "入侵；侵犯",
+       "en": "a sudden invasion or entrance",
+       "emoji": "🛩️",
+       "est": true
+      },
+      {
+       "w": "regret",
+       "ipa": "/rɪˈɡret/",
+       "pos": "n.",
+       "zh": "遺憾；抱歉",
+       "en": "feeling sad about a past event",
+       "emoji": "😔"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Putin Cites Technical Failure in Finnish Airspace Breach",
+     "en": "Russian President Vladimir Putin has conceded that a Russian Kh-101 cruise missile violated Finland's sovereign airspace, attributing the hazardous **incursion** to a technical **malfunction**. The missile was intercepted by Finnish defense forces on December 23, marking the first instance of a NATO member downing a Russian missile over its own territory since the invasion of Ukraine. In a bilateral telephone call with Finnish President Alexander Stubb, Putin expressed explicit regret and acknowledged Moscow's accountability for the incident. Despite Putin's conciliatory tone, this military engagement highlights heightened regional sensitivities along the NATO alliance's eastern flank.",
+     "zh": "俄羅斯總統普丁於週一承認，一枚俄國巡弋飛彈上週侵犯了芬蘭領空，並將此事件歸咎於技術故障。芬蘭於 12 月 23 日擊落該枚飛彈，這是自俄烏戰爭爆發以來，首次有北約成員國在自家領空擊落俄羅斯飛彈。普丁在與芬蘭總統史圖布的通話中表達了遺憾，承認俄方對此負有責任，並坦承該事件的嚴重性。這起領空入侵事件也讓北約與俄羅斯的緊張關係再度升溫。",
+     "words": [
+      {
+       "w": "incursion",
+       "ipa": "/ɪnˈkɜːʒn/",
+       "pos": "n.",
+       "zh": "入侵；侵犯",
+       "en": "a sudden intrusion into another territory",
+       "emoji": "🛩️",
+       "est": true
+      },
+      {
+       "w": "malfunction",
+       "ipa": "/ˌmælˈfʌŋkʃn/",
+       "pos": "n.",
+       "zh": "故障；失靈",
+       "en": "a failure to function normally",
+       "emoji": "🛠️"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c21",
+   "tag": "政治 Politics",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Target crosshair over naval yard silhouette\"><rect width=\"320\" height=\"110\" fill=\"#18181b\"/><rect x=\"0\" y=\"80\" width=\"320\" height=\"30\" fill=\"#27272a\"/><path d=\"M50,80 L65,55 L130,55 L150,80 Z\" fill=\"#3f3f46\"/><rect x=\"90\" y=\"38\" width=\"6\" height=\"17\" fill=\"#52525b\"/><circle cx=\"160\" cy=\"55\" r=\"30\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"125\" y1=\"55\" x2=\"195\" y2=\"55\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><polygon points=\"160,42 164,50 172,50 166,55 168,63 160,58 152,63 154,55 148,50 156,50\" fill=\"#f97316\"/></svg>",
+   "source": {
+    "name": "The Japan Times",
+    "title": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
+    "date": "2026-12-29",
+    "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/"
+   },
+   "levels": {
+    "B2": {
+     "title": "US Conducts Airstrikes Against Cuban Naval Yard",
+     "en": "US President Donald Trump ordered predawn airstrikes on a Cuban naval shipyard, claiming Havana was developing a drone weapons program that posed a threat to American safety. Trump declared the military operation a success and threatened additional strikes if bilateral negotiations fail. Cuba fiercely rejected the accusations, severed **diplomatic** relations with Washington, and stated its forces were prepared to repel any aggression. The unexpected military action caused immediate turmoil across international financial markets, causing stock market indexes to **decline** while boosting the value of the US dollar.",
+     "zh": "美國總統川普指示軍方對古巴的一處海軍造船廠發動黎明前空襲，聲稱古巴正在秘密研發對美國構成威脅的無人機武器。川普宣稱行動取得巨大成功，並警告若雙方談判停滯，將發動更多攻擊。對此，古巴政府嚴正否認擁有攻擊性武器，並宣佈斷絕與美國的外交關係，強調軍隊已做好擊退任何侵略的準備。這起軍事行動震撼全球金融市場，導致標普 500 指數與墨西哥披索下跌，美元則隨之走強。",
+     "words": [
+      {
+       "w": "diplomatic",
+       "ipa": "/ˌdɪpləˈmætɪk/",
+       "pos": "adj.",
+       "zh": "外交的",
+       "en": "relating to international relations",
+       "emoji": "🕊️",
+       "est": true
+      },
+      {
+       "w": "decline",
+       "ipa": "/dɪˈklaɪn/",
+       "pos": "v.",
+       "zh": "下跌；下降",
+       "en": "to become lower or smaller",
+       "emoji": "📉"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Trump Orders Airstrikes on Cuba Over Alleged Drone Threat",
+     "en": "President Donald Trump launched predawn airstrikes targeting a Cuban naval shipyard, justifying the military action by claiming Havana was constructing an offensive drone program threatening US security. Cuba vehemently denied maintaining offensive capabilities, severed official ties with Washington, and vowed to repel further aggression. Defense analysts voiced skepticism regarding Washington's assertions, characterizing the Cuban drones as rudimentary short-range systems incapable of reaching the US mainland. Nevertheless, the military strike sent shockwaves across the Western Hemisphere, inducing market **volatility** as financial investors reacted to rising **geopolitical** tensions. The episode has underscored Washington's willingness to exercise **coercive** military power in regional disputes.",
+     "zh": "美國總統川普指示軍方對古巴的一處海軍造船廠發動黎明前空襲，聲稱古巴正在秘密研發對美國構成威脅的無人機武器。川普宣稱行動取得巨大成功，並警告若雙方談判停滯，將發動更多攻擊。對此，古巴政府嚴正否認擁有攻擊性武器，並宣佈斷絕與美國的外交關係，強調軍隊已做好擊退任何侵略的準備。這起軍事行動震撼全球金融市場，導致標普 500 指數與墨西哥披索下跌，美元則隨之走強。",
+     "words": [
+      {
+       "w": "volatility",
+       "ipa": "/ˌvɒləˈtɪləti/",
+       "pos": "n.",
+       "zh": "波動性；不穩定",
+       "en": "liability to change rapidly and unpredictably",
+       "emoji": "📊",
+       "est": true
+      },
+      {
+       "w": "geopolitical",
+       "ipa": "/ˌdʒiːəʊpəˈlɪtɪkl/",
+       "pos": "adj.",
+       "zh": "地緣政治的",
+       "en": "relating to international political relations",
+       "emoji": "🌐",
+       "est": true
+      },
+      {
+       "w": "coercive",
+       "ipa": "/kəʊˈɜːsɪv/",
+       "pos": "adj.",
+       "zh": "脅迫性的；強制的",
+       "en": "using force or threats to compel action",
+       "emoji": "🔨",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c01",
+   "tag": "政治 Politics",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Airplane u-turn path blocked from home\"><rect width=\"320\" height=\"110\" fill=\"#fff7ed\"/><path d=\"M40,90 L60,68 L80,90 Z\" fill=\"#fdba74\"/><rect x=\"48\" y=\"90\" width=\"24\" height=\"15\" fill=\"#fb923c\"/><path d=\"M95,78 Q165,20 235,65\" stroke=\"#ea580c\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"5,5\"/><path d=\"M225,65 L240,70 L230,53 Z\" fill=\"#ea580c\"/><path d=\"M235,42 L265,32 L260,45 L275,52 L255,52 Z\" fill=\"#9a3412\"/><circle cx=\"160\" cy=\"42\" r=\"16\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"3\"/><line x1=\"149\" y1=\"31\" x2=\"171\" y2=\"53\" stroke=\"#ef4444\" stroke-width=\"3\"/></svg>",
+   "source": {
+    "name": "BBC News",
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "date": "2026-12-29",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"
+   },
+   "levels": {
+    "B2": {
+     "title": "Ousted Bangladeshi Leader Fails to Return Home",
+     "en": "Former Bangladeshi Prime Minister Sheikh Hasina attempted to return home after fleeing to India following a major uprising. However, border guards blocked her from crossing, forcing her to return to India. Hasina, who faces a death sentence in Bangladesh over fatal crackdowns on protesters, framed her journey as a fight for her right to return. Dhaka has repeatedly requested her **extradition** to face trial. The failed crossing creates a political **dilemma** for New Delhi as it attempts to manage relations with Bangladesh's **interim** government.",
+     "zh": "孟加拉前總理哈西娜（Sheikh Hasina）於週一企圖從印度邊境返回孟加拉，但遭邊境人員攔阻而被迫返回印度。現年 79 歲的哈西娜於 2024 年 8 月在學生主導的反抗運動中被迫流亡。儘管她因鎮壓抗議者在缺席審判中被判處死刑，孟加拉當局也多次要求引渡，但哈西娜將此次行動形塑為爭取返國權利的訴求。這起事件讓試圖與孟加拉新政府重修舊好的印度陷入棘手的外交兩難。",
+     "words": [
+      {
+       "w": "extradition",
+       "ipa": "/ˌekstrəˈdɪʃn/",
+       "pos": "n.",
+       "zh": "引渡",
+       "en": "surrendering an alleged criminal to another state",
+       "emoji": "⚖️",
+       "est": true
+      },
+      {
+       "w": "dilemma",
+       "ipa": "/daɪˈlemə/",
+       "pos": "n.",
+       "zh": "兩難處境",
+       "en": "a difficult situation requiring a choice",
+       "emoji": "🤔"
+      },
+      {
+       "w": "interim",
+       "ipa": "/ˈɪntərɪm/",
+       "pos": "adj.",
+       "zh": "過渡期的；臨時的",
+       "en": "temporary or provisional",
+       "emoji": "⏳",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "Hasina's Aborted Return Complicates India-Bangladesh Ties",
+     "en": "Sheikh Hasina's aborted return to Bangladesh has reignited diplomatic tension between New Delhi and Dhaka. The deposed prime minister, who fled to India after a student-led uprising ended her fifteen-year rule, was prevented from crossing the border. Sentenced to death in absentia over a lethal crackdown on demonstrators, Hasina seeks to recast herself as a political exile denied **repatriation**. Meanwhile, Bangladesh's authorities continue to demand her **extradition** to face judicial accountability. This spectacle places India in a delicate position, complicating its ongoing efforts to recalibrate diplomatic relations with Dhaka's new leadership while hosting the controversial former leader.",
+     "zh": "孟加拉前總理哈西娜（Sheikh Hasina）於週一企圖從印度邊境返回孟加拉，但遭邊境人員攔阻而被迫返回印度。現年 79 歲的哈西娜於 2024 年 8 月在學生主導的反抗運動中被迫流亡。儘管她因鎮壓抗議者在缺席審判中被判處死刑，孟加拉當局也多次要求引渡，但哈西娜將此次行動形塑為爭取返國權利的訴求。這起事件讓試圖與孟加拉新政府重修舊好的印度陷入棘手的外交兩難。",
+     "words": [
+      {
+       "w": "repatriation",
+       "ipa": "/ˌriːpeɪtriˈeɪʃn/",
+       "pos": "n.",
+       "zh": "遣返回國；歸國",
+       "en": "the return of someone to their own country",
+       "emoji": "🛬",
+       "est": true
+      },
+      {
+       "w": "extradition",
+       "ipa": "/ˌekstrəˈdɪʃn/",
+       "pos": "n.",
+       "zh": "引渡",
+       "en": "handing over an accused to another nation",
+       "emoji": "⚖️",
+       "est": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "Sons of the Desert",
+   "genre": "喜劇 Comedy",
+   "meta": "導演 William A. Seiter・Stan Laurel、Oliver Hardy",
+   "plot_zh": "兩位老友瞞著妻子偷偷參加秘密兄弟會大會，卻陷入一連串荒謬搞笑的謊言與麻煩中。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"film poster\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><rect x=\"10\" y=\"10\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#3e4e7a\"/><text x=\"48\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#ffffff\">Sons of the Dese</text></svg>",
+   "lines": [
+    {
+     "en": "Well, here's another nice mess you've gotten me into!",
+     "zh": "好啊，你又把我拖進一個大麻煩裡了！",
+     "speaker": "Oliver（Oliver Hardy）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 60 名",
+   "words": {
+    "A2": [],
+    "B1": [
+     {
+      "w": "gotten",
+      "ipa": "/ˈɡɑːtn/",
+      "pos": "v.",
+      "zh": "使得；陷進（get的過去分詞）",
+      "en": "become or obtain",
+      "emoji": "📦",
+      "match": "gotten",
+      "est": true
+     }
+    ]
+   },
+   "classic": true,
+   "year": 1933,
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/"
+  },
+  {
+   "title": "Raiders of the Lost Ark",
+   "zh_title": "法櫃奇兵",
+   "genre": "冒險 Adventure",
+   "meta": "導演 Steven Spielberg・Harrison Ford、Karen Allen",
+   "plot_zh": "考古學家印第安納瓊斯奔波全球，要在納粹之前尋獲擁有神秘力量的法櫃。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"film poster\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><rect x=\"10\" y=\"10\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#3e4e7a\"/><text x=\"48\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#ffffff\">Raiders of the L</text></svg>",
+   "lines": [
+    {
+     "en": "Snakes! Why did it have to be snakes?",
+     "zh": "蛇！為什麼偏偏是蛇？",
+     "speaker": "Indiana Jones（Harrison Ford）"
+    },
+    {
+     "en": "It's not the years, honey. It's the mileage.",
+     "zh": "親愛的，不是年紀的問題，是里程數的問題。",
+     "speaker": "Indiana Jones（Harrison Ford）"
+    }
+   ],
+   "source": "台詞文字取自：AFI 百大台詞 400 句入圍名單（Filmsite 整理）、Filmsite「最受歡迎電影台詞」（Entertainment Weekly 讀者票選）",
+   "words": {
+    "A2": [],
+    "B1": [],
+    "C1": [
+     {
+      "w": "mileage",
+      "ipa": "/ˈmaɪlɪdʒ/",
+      "pos": "n.",
+      "zh": "里程數；歷練損耗",
+      "en": "distance traveled in miles",
+      "emoji": "🚗",
+      "match": "mileage",
+      "est": true
+     }
+    ]
+   },
+   "classic": true,
+   "year": 1981,
+   "source_url": "https://www.filmsite.org/afi400quotes.html"
+  }
+ ],
+ "pattern": {
+  "A2": {
+   "sentence": "Do you make simple mistakes when you are busy or tired?",
+   "name": "When Clause in Simple Present",
+   "name_zh": "when 引導的時間副詞子句",
+   "parts": [
+    {
+     "t": "Do you make",
+     "r": "疑問句動詞與主詞"
+    },
+    {
+     "t": "simple mistakes",
+     "r": "主要動詞受詞"
+    },
+    {
+     "t": "when you are busy or tired?",
+     "r": "時間副詞子句"
+    }
+   ],
+   "explain": "使用 when 引導副詞子句描述常態或時間背景。當主要子句與副詞子句都描述日常習慣或現狀時，兩邊皆搭配簡單現在式。",
+   "examples": [
+    {
+     "en": "Do you drink coffee when you feel sleepy?",
+     "zh": "當你覺得睏的時候會喝咖啡嗎？"
+    },
+    {
+     "en": "I usually listen to music when I clean my room.",
+     "zh": "我打掃房間時通常會聽音樂。"
+    }
+   ],
+   "tip": "在表示日常習慣的副詞子句中，不需要改用進行式或將來式。"
+  },
+  "B1": {
+   "sentence": "Selenium helps the body produce a protein that acts like a biological switch.",
+   "name": "Relative Clause with That",
+   "name_zh": "that 引導的限定關係子句",
+   "parts": [
+    {
+     "t": "Selenium",
+     "r": "主要主詞"
+    },
+    {
+     "t": "helps the body produce",
+     "r": "主要動詞與補語"
+    },
+    {
+     "t": "a protein",
+     "r": "受詞（先行詞）"
+    },
+    {
+     "t": "that acts like a biological switch.",
+     "r": "形容詞子句（關係子句）"
+    }
+   ],
+   "explain": "先行詞為事物名詞（a protein）時，可使用關係代名詞 that 引導限定子句修飾該名詞，說明該蛋白質的功能與特性。",
+   "examples": [
+    {
+     "en": "She bought a phone that has a very good camera.",
+     "zh": "她買了一支擁有非常好照相功能的手機。"
+    },
+    {
+     "en": "We need to solve the problem that bothers everyone.",
+     "zh": "我們需要解決那個困擾大家的難題。"
+    }
+   ],
+   "tip": "關係代名詞 that 後方的動詞單複數，須與前方的先行詞（此處為單數名詞 a protein）保持一致。"
+  },
+  "B2": {
+   "sentence": "Finnish defense forces intercepted and downed the missile on December 23, marking an unprecedented event where a NATO nation shot down a Russian weapon within its sovereign land.",
+   "name": "Present Participle Clause",
+   "name_zh": "現在分詞構句（表結果）",
+   "parts": [
+    {
+     "t": "Finnish defense forces",
+     "r": "主要主詞"
+    },
+    {
+     "t": "intercepted and downed the missile",
+     "r": "主要動詞與受詞"
+    },
+    {
+     "t": "on December 23,",
+     "r": "時間副詞片語"
+    },
+    {
+     "t": "marking an unprecedented event",
+     "r": "分詞構句（表附帶結果）"
+    },
+    {
+     "t": "where a NATO nation shot down a Russian weapon within its sovereign land.",
+     "r": "關係副詞子句"
+    }
+   ],
+   "explain": "在完成主要動作敘述後，使用逗號加 V-ing 形成分詞構句，可精簡地補充表達該事件所造成的影響或歷史意義。",
+   "examples": [
+    {
+     "en": "The company launched a new app, attracting thousands of new users in one day.",
+     "zh": "該公司推出了新應用程式，一天內便吸引了數千名新使用者。"
+    },
+    {
+     "en": "He finished the presentation early, leaving plenty of time for questions.",
+     "zh": "他提早結束了簡報，留出了充足的時間進行提問。"
+    }
+   ],
+   "tip": "此類分詞構句不可隨意改寫成原形動詞，否則會造成雙重主動詞的文法錯誤。"
+  },
+  "C1": {
+   "sentence": "The deposed prime minister, who fled to India after a student-led uprising ended her fifteen-year rule, was prevented from crossing the border.",
+   "name": "Non-restrictive Relative Clause as Parenthesis",
+   "name_zh": "插入性非限定關係子句",
+   "parts": [
+    {
+     "t": "The deposed prime minister,",
+     "r": "主要主詞"
+    },
+    {
+     "t": "who fled to India after a student-led uprising ended her fifteen-year rule,",
+     "r": "非限定關係子句（補充背景資訊）"
+    },
+    {
+     "t": "was prevented",
+     "r": "主要謂語動詞（被動）"
+    },
+    {
+     "t": "from crossing the border.",
+     "r": "介系詞片語補語"
+    }
+   ],
+   "explain": "將由逗號隔開的非限定關係子句插入於主詞與主要動詞之間，可在不破壞主要句子核心架構的前提下，豐富人物背景與歷史脈絡。",
+   "examples": [
+    {
+     "en": "The lead singer, who left the band last year to pursue a solo career, returned for the final tour.",
+     "zh": "這名單飛的主唱去年離開樂團發展個人事業，如今重返進行最後巡演。"
+    },
+    {
+     "en": "Our chief scientist, who spent decades studying climate change, won the international prize.",
+     "zh": "我們的主任科學家花了數十年研究氣候變遷，獲得了這項國際大獎。"
+    }
+   ],
+   "tip": "主詞與動詞間夾有長插入語時，要注意主要動詞（如 was prevented）須與句首主詞做正確的單複數呼應。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "The doctor examined her knee for **inflammation**.",
+    "opts": [
+     "發炎",
+     "骨折",
+     "燙傷"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "Practicing **mindfulness** can help you focus better.",
+    "opts": [
+     "正念",
+     "健忘",
+     "憤怒"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "You can ask the online **chatbot** any question.",
+    "opts": [
+     "聊天機器人",
+     "維修人員",
+     "社群軟體"
+    ],
+    "ok": 0
+   }
+  ],
+  "B1": [
+   {
+    "q": "Clear the **debris** from the yard after the windstorm.",
+    "opts": [
+     "殘渣；碎片",
+     "雜草",
+     "積雪"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "This new invention is a big **breakthrough**.",
+    "opts": [
+     "失敗",
+     "重大突破",
+     "危機"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "We need to **strengthen** our immune system in winter.",
+    "opts": [
+     "破壞",
+     "加強；強化",
+     "忽略"
+    ],
+    "ok": 1
+   }
+  ],
+  "B2": [
+   {
+    "q": "Do not believe everything you read; it might be **misinformation**.",
+    "opts": [
+     "獨家新聞",
+     "錯誤資訊",
+     "真實故事"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The two nations established **diplomatic** relations.",
+    "opts": [
+     "外交的",
+     "軍事的",
+     "私人的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "He was in a **dilemma** about whether to quit his job.",
+    "opts": [
+     "好運",
+     "兩難處境",
+     "優勢"
+    ],
+    "ok": 1
+   }
+  ],
+  "C1": [
+   {
+    "q": "The rocket launch was canceled due to an engine **malfunction**.",
+    "opts": [
+     "故障；失靈",
+     "成功測試",
+     "定期維護"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "High market **volatility** makes long-term investment risky.",
+    "opts": [
+     "透明度",
+     "波動性；不穩定",
+     "安全性"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "They rejected the company's **coercive** demands.",
+    "opts": [
+     "合理的",
+     "脅迫性的；強制的",
+     "可商量的"
+    ],
+    "ok": 1
+   }
+  ]
+ },
+ "movie_note": "經典電影中的對白往往簡短有力，卻富含人生幽默與智慧！"
+}
