@@ -1,0 +1,765 @@
+{
+ "date": "2026-12-31",
+ "news_label": "12 月 30–31 日的國際消息",
+ "news": [
+  {
+   "id": "c02",
+   "tag": "生活日常 Lifestyle",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Calendar and target with arrow\"><rect width=\"320\" height=\"110\" fill=\"#f1f5f9\"/><rect x=\"40\" y=\"20\" width=\"70\" height=\"70\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><path d=\"M40 38 h70\" stroke=\"#ef4444\" stroke-width=\"6\"/><rect x=\"55\" y=\"50\" width=\"40\" height=\"6\" rx=\"3\" fill=\"#94a3b8\"/><rect x=\"55\" y=\"65\" width=\"25\" height=\"6\" rx=\"3\" fill=\"#cbd5e1\"/><circle cx=\"210\" cy=\"55\" r=\"35\" fill=\"#3b82f6\"/><circle cx=\"210\" cy=\"55\" r=\"25\" fill=\"#ffffff\"/><circle cx=\"210\" cy=\"55\" r=\"15\" fill=\"#ef4444\"/><circle cx=\"210\" cy=\"55\" r=\"5\" fill=\"#ffffff\"/><path d=\"M240 25 L213 52\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+    "date": "2026-12-30",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Do New Year Resolutions Really Work?",
+     "en": "Many people make New Year resolutions to **exercise** more or save money. People often believe these goals **fail** very quickly. However, a new survey from Stockholm University shows surprising results. Almost six in ten people were still following their goals after one full year. The researchers say having a flexible plan can help you keep going when life gets busy.",
+     "zh": "許多人都會在新年許下多運動或存錢等新目標，大眾也普遍認為這些決心往往很快就會破局。然而，瑞典斯德哥爾摩大學的一項最新調查打破了這個刻板觀念。研究顯示，近六成的受訪者在一整年後仍然大致堅持著自己的新年目標。研究人員指出，抱持彈性的長期策略，有助於在失去動力時持續走下去。",
+     "words": [
+      {
+       "w": "exercise",
+       "ipa": "/ˈek.sɚ.saɪz/",
+       "pos": "v.",
+       "zh": "運動；鍛鍊",
+       "en": "to do physical activity to keep healthy",
+       "emoji": "🏃"
+      },
+      {
+       "w": "fail",
+       "ipa": "/feɪl/",
+       "pos": "v.",
+       "zh": "失敗；未達成",
+       "en": "to not succeed in achieving a goal",
+       "emoji": "❌"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Study Shows Most People Keep New Year Goals",
+     "en": "Setting a New Year resolution is easy, but keeping it often feels impossible. Many people buy running shoes in January, only to leave them in the closet. Yet, psychologists at Stockholm University discovered an encouraging trend. Around 60 percent of survey respondents reported that they **maintained** their habits after a whole year. Traditional advice on strict goal-setting did not give extra help. Instead, having **patience** and adjusting to challenges when your **motivation** drops can lead to long-term success.",
+     "zh": "許下新年目標很容易，但維持下去往往令人感到困難。許多人在一月買了新慢跑鞋，幾週後卻閒置在衣櫥裡。然而，斯德哥爾摩大學的心理學家發現了令人鼓舞的現象：約六成受訪者在一年後仍能維持習慣。傳統嚴格的目標設定法並無明顯優勢，反而是保持耐心、在動力減退時彈性調整，更能帶來長遠成功。",
+     "words": [
+      {
+       "w": "maintain",
+       "ipa": "/meɪnˈteɪn/",
+       "pos": "v.",
+       "zh": "維持；保持",
+       "en": "to continue to have or do",
+       "emoji": "🔄",
+       "forms": [
+        "maintained"
+       ]
+      },
+      {
+       "w": "patience",
+       "ipa": "/ˈpeɪ.ʃəns/",
+       "pos": "n.",
+       "zh": "耐心",
+       "en": "the ability to wait calmly",
+       "emoji": "⏳"
+      },
+      {
+       "w": "motivation",
+       "ipa": "/ˌmoʊ.t̬əˈveɪ.ʃən/",
+       "pos": "n.",
+       "zh": "動力；積極性",
+       "en": "enthusiasm for doing something",
+       "emoji": "🔥"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c26",
+   "tag": "自然生態 Nature",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Ant silhouette resting on a plant leaf\"><rect width=\"320\" height=\"110\" fill=\"#f7fee7\"/><path d=\"M-10 90 Q120 80 330 30\" stroke=\"#65a30d\" stroke-width=\"8\" fill=\"none\"/><path d=\"M80 75 Q160 20 250 35 Q180 85 80 75 Z\" fill=\"#84cc16\"/><circle cx=\"160\" cy=\"48\" r=\"8\" fill=\"#362312\"/><circle cx=\"172\" cy=\"44\" r=\"6\" fill=\"#362312\"/><circle cx=\"182\" cy=\"42\" r=\"4\" fill=\"#362312\"/><path d=\"M168 46 L162 60 M172 44 L172 60 M176 43 L182 58\" stroke=\"#362312\" stroke-width=\"2\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+    "date": "2026-12-29",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Dead Ants Stay on Plants for Months",
+     "en": "Scientists found something strange in the tropical forests of Borneo. A fungus attacks ants and changes how they act. After the ants die, they **cling** to green **plants** for at least ten months. This makes dead ants gather in large groups, looking like small graveyards. These results help scientists understand how the real-life zombie fungus works in nature.",
+     "zh": "科學家在婆羅洲的熱帶雨林中發現了一項奇特現象。一種真菌會感染螞蟻並操縱牠們的行為。令人驚訝的是，螞蟻死後仍能緊緊抓在植物上長達至少十個月之久。這導致許多死去的螞蟻聚集在一起，形成詭異的群體墓地，也讓科學家更深入了解這種真實「殭屍真菌」在自然界中的生存機制。",
+     "words": [
+      {
+       "w": "cling",
+       "ipa": "/klɪŋ/",
+       "pos": "v.",
+       "zh": "緊抓；緊附",
+       "en": "to hold on tightly",
+       "emoji": "🧗",
+       "est": true
+      },
+      {
+       "w": "plant",
+       "ipa": "/plænt/",
+       "pos": "n.",
+       "zh": "植物",
+       "en": "a living thing growing in soil",
+       "emoji": "🌿",
+       "forms": [
+        "plants"
+       ]
+      }
+     ]
+    },
+    "B1": {
+     "title": "Zombie Fungus Traps Dead Ants for Months",
+     "en": "A **notorious** parasite known as the zombie-ant fungus has revealed another strange secret. Deep inside Malaysian rainforests, researchers observed that dead insects remained firmly attached to forest leaves for nearly ten months. Once the fungus enters a worker ant, it takes **control** over the host's body. These durable ant bodies create large graveyards across the vegetation. Because the bodies stay intact for so long, scientists might overestimate how fast the fungal outbreak is spreading.",
+     "zh": "著名被稱為「殭屍真菌」的寄生生物揭開了另一項驚人祕密。研究人員在馬來西亞熱帶雨林深處觀察發現，被感染死亡的螞蟻竟能在植物葉片上牢牢攀附近十個月。這種真菌侵入工蟻體內後會操縱宿主身體，長期不墜的螞蟻遺體形成大片叢林墓地，甚至可能讓科學家誤以為真菌疫情爆發的速度比實際更加廣泛。",
+     "words": [
+      {
+       "w": "notorious",
+       "ipa": "/noʊˈtɔːr.i.əs/",
+       "pos": "adj.",
+       "zh": "聲名狼藉的；惡名昭彰的",
+       "en": "famous for something bad",
+       "emoji": "☠️"
+      },
+      {
+       "w": "control",
+       "ipa": "/kənˈtroʊl/",
+       "pos": "n.",
+       "zh": "控制；主導權",
+       "en": "power over someone or something",
+       "emoji": "🕹️"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c21",
+   "tag": "文化體育 Culture & Sports",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Lifebuoy floating on ocean waves\"><rect width=\"320\" height=\"110\" fill=\"#e0f2fe\"/><circle cx=\"270\" cy=\"25\" r=\"18\" fill=\"#fde047\"/><path d=\"M0 80 Q80 70 160 80 T320 80 L320 110 L0 110 Z\" fill=\"#0284c7\"/><path d=\"M0 90 Q80 85 160 90 T320 90 L320 110 L0 110 Z\" fill=\"#0369a1\"/><circle cx=\"140\" cy=\"55\" r=\"30\" fill=\"#ef4444\"/><circle cx=\"140\" cy=\"55\" r=\"16\" fill=\"#e0f2fe\"/><path d=\"M140 25 L140 85 M110 55 L170 55\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-dasharray=\"12 18\"/></svg>",
+   "source": {
+    "name": "ABC News (Australia)",
+    "title": "Surf lifesaving exchange a three-decade friendship built on saving lives",
+    "date": "2026-12-31",
+    "url": "https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048"
+   },
+   "levels": {
+    "A2": {
+     "title": "Lifesavers from Japan Train in Australia",
+     "en": "Lifesavers from Japan **traveled** to Australia to practice together on the beach. The group meets with their partner club in Maroochydore every year. The ocean **waves** in Australia are very big and different from Japan. The two teams share swimming skills and ocean safety advice. This friendly exchange has connected the two coastal towns for thirty years.",
+     "zh": "來自日本下田市的救生員前往澳洲海灘進行聯合訓練。下田救生俱樂部每年都會與位於澳洲馬盧奇郡的姊妹俱樂部交流。澳洲海域的海浪十分強勁，與日本平靜的海灣相當不同。兩國救生員透過這項計畫互相切磋救援技巧與水上安全知識，這段跨海情誼至今已延續了三十年。",
+     "words": [
+      {
+       "w": "travel",
+       "ipa": "/ˈtræv.əl/",
+       "pos": "v.",
+       "zh": "旅行；前往",
+       "en": "to go from one place to another",
+       "emoji": "✈️",
+       "forms": [
+        "traveled"
+       ]
+      },
+      {
+       "w": "wave",
+       "ipa": "/weɪv/",
+       "pos": "n.",
+       "zh": "波浪；海浪",
+       "en": "a raised line of water on the surface of the sea",
+       "emoji": "🌊",
+       "forms": [
+        "waves"
+       ]
+      }
+     ]
+    },
+    "B1": {
+     "title": "Japanese and Australian Surf Lifesavers Celebrate Partnership",
+     "en": "Surf lifesavers from Shimoda, Japan, have gathered on Australian beaches to **sharpen** their open-water skills. Through a sister-club partnership that has lasted three decades, dozens of participants travel across borders each season. The Australian coastline brings powerful surf that challenges Japanese swimmers accustomed to quiet bays. Meanwhile, the hosts learn valuable emergency protocols and cultural perspectives. Program leaders now hope to sign a formal city **agreement** so that future lifesavers can continue learning from each other.",
+     "zh": "來自日本下田的衝浪救生員齊聚澳洲海灘，磨練開放水域的救援技能。透過長達三十年的姊妹俱樂部夥伴關係，每年都有許多救生員往返交流。澳洲海岸洶湧的海浪對習慣平靜海灣的日本隊員而言充滿挑戰，而澳洲地主隊也從中學習到不同的應變流程。組織者希望能簽訂正式城市協議，讓這項計畫代代相傳。",
+     "words": [
+      {
+       "w": "sharpen",
+       "ipa": "/ˈʃɑːr.pən/",
+       "pos": "v.",
+       "zh": "磨練；精進",
+       "en": "to improve or make more acute",
+       "emoji": "✨",
+       "est": true
+      },
+      {
+       "w": "agreement",
+       "ipa": "/əˈɡriː.mənt/",
+       "pos": "n.",
+       "zh": "協定；協議",
+       "en": "a formal arrangement or contract",
+       "emoji": "📜"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c03",
+   "tag": "醫學健康 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Medical test report with blood drop and checkmark\"><rect width=\"320\" height=\"110\" fill=\"#fcf4f6\"/><rect x=\"60\" y=\"25\" width=\"80\" height=\"65\" rx=\"6\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><path d=\"M75 40 h50 M75 55 h35 M75 70 h40\" stroke=\"#cbd5e1\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M120 60 L130 72 L150 45\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/><path d=\"M220 25 C200 55 200 70 220 85 C240 70 240 55 220 25 Z\" fill=\"#dc2626\"/><circle cx=\"213\" cy=\"65\" r=\"4\" fill=\"#ffffff\" opacity=\"0.6\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+    "date": "2026-12-30",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+   },
+   "levels": {
+    "B1": {
+     "title": "Blood Test Catches Doctor Mistakes in Alzheimer's Cases",
+     "en": "Diagnosing Alzheimer's **disease** is often tricky for doctors relying solely on regular memory evaluations. In a recent international trial involving over 3,300 individuals, medical staff made mistakes in roughly one out of four cases. Fortunately, an FDA-cleared blood test corrected nearly 75 percent of those misdiagnoses. By checking specific biological markers in the bloodstream, the test helps people receive appropriate therapies before brain **damage** becomes too severe.",
+     "zh": "僅依靠常規記憶與認知評估時，醫師在診斷阿茲海默症時往往容易出錯。在一項涵蓋超過 3,300 名受試者的跨國試驗中，醫師最初在約四分之一的病例中判斷失準。所幸，這項獲美國 FDA 核准的血液檢驗修正了其中近 75% 的誤診，透過檢測血液中的特定生物標記，能協助病患在大腦受損加劇前及早接受合適治療。",
+     "words": [
+      {
+       "w": "disease",
+       "ipa": "/dɪˈziːz/",
+       "pos": "n.",
+       "zh": "疾病",
+       "en": "an illness affecting humans, animals, or plants",
+       "emoji": "🦠"
+      },
+      {
+       "w": "damage",
+       "ipa": "/ˈdæm.ɪdʒ/",
+       "pos": "n.",
+       "zh": "損傷；損害",
+       "en": "physical harm caused to something",
+       "emoji": "⚠️"
+      }
+     ]
+    },
+    "B2": {
+     "title": "Novel Blood Test Corrects High Rate of Alzheimer's Misdiagnoses",
+     "en": "Clinical assessments alone frequently fall short when determining whether Alzheimer's disease causes cognitive **impairment**. A comprehensive study led by WashU Medicine revealed that physicians incorrectly identified the condition in roughly 25 percent of patients. However, the PrecivityAD2 blood test resolved three out of four of these errors by spotting a key biological **hallmark** in circulation. The multi-country trial demonstrates that integrating accessible molecular screening into primary care can expedite life-altering therapeutic choices.",
+     "zh": "單靠臨床常規評估，在判定認知障礙是否由阿茲海默症引起時往往力有未逮。由華盛頓大學醫學院領導的一項大型研究顯示，醫師在約 25% 的病例中出現誤診。然而，PrecivityAD2 血液檢驗透過辨識血液中的關鍵生物特徵，成功校正了四分之三的錯誤判斷。這項跨國試驗證實，將血液分子篩檢導入基層醫療能有效加速精確診斷與治療介入。",
+     "words": [
+      {
+       "w": "impairment",
+       "ipa": "/ɪmˈper.mənt/",
+       "pos": "n.",
+       "zh": "損傷；障礙",
+       "en": "weakness or deterioration in functioning",
+       "emoji": "📉",
+       "est": true
+      },
+      {
+       "w": "hallmark",
+       "ipa": "/ˈhɑːl.mɑːrk/",
+       "pos": "n.",
+       "zh": "顯著特徵；標記",
+       "en": "a typical or distinguishing feature",
+       "emoji": "🏷️",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "Assay Slashes Diagnostic Inaccuracies in Suspected Alzheimer's",
+     "en": "Differentiating neurodegenerative pathologies based exclusively on standard bedside exams remains notoriously fraught. In an extensive cohort across four nations, primary care and memory clinics misattributed cognitive decline in roughly one in four patients. The PrecivityAD2 **assay**, cleared by federal regulators, successfully rectified 75 percent of those misclassifications by identifying cerebral amyloid **pathology** via peripheral blood. Such high diagnostic **fidelity** paves the way for deploying targeted therapeutics while pathology remains manageable.",
+     "zh": "單憑臨床病史與常規檢查來鑑別神經退化性病變向來極具挑戰。一項跨越四國的大型受試群體研究發現，診所醫師在約四分之一的認知衰退患者身上出現判斷偏差。獲得監管機構許可的 PrecivityAD2 血液檢測試劑，透過檢測周邊血液成功修正了高達 75% 的誤診。如此高度的診斷真實性與精準度，為患者在病程早期爭取到關鍵的標靶治療時機。",
+     "words": [
+      {
+       "w": "assay",
+       "ipa": "/ˈæs.eɪ/",
+       "pos": "n.",
+       "zh": "化驗；檢測試驗",
+       "en": "a test analyzing a substance's components",
+       "emoji": "🧪",
+       "est": true
+      },
+      {
+       "w": "pathology",
+       "ipa": "/pəˈθɑː.lə.dʒi/",
+       "pos": "n.",
+       "zh": "病理；病變",
+       "en": "structural or functional signs of disease",
+       "emoji": "🔬",
+       "est": true
+      },
+      {
+       "w": "fidelity",
+       "ipa": "/fɪˈdel.ə.t̬i/",
+       "pos": "n.",
+       "zh": "準確度；忠實度",
+       "en": "degree of exactness and accuracy",
+       "emoji": "🎯",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c23",
+   "tag": "國際局勢 World Affairs",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Peace dove and timer icon\"><rect width=\"320\" height=\"110\" fill=\"#f8fafc\"/><circle cx=\"80\" cy=\"55\" r=\"32\" fill=\"#e2e8f0\"/><path d=\"M80 30 L80 55 L98 55\" stroke=\"#475569\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M170 65 Q190 35 220 40 Q250 45 240 65 Q220 75 190 70 Z\" fill=\"#94a3b8\"/><path d=\"M185 67 C170 50 150 45 140 50 C150 65 170 70 185 67 Z\" fill=\"#cbd5e1\"/><rect x=\"250\" y=\"50\" width=\"25\" height=\"12\" rx=\"6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"4\"/><rect x=\"280\" y=\"50\" width=\"25\" height=\"12\" rx=\"6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"4\"/></svg>",
+   "source": {
+    "name": "BBC News",
+    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "date": "2026-12-30",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+   },
+   "levels": {
+    "B2": {
+     "title": "Ukraine and Russia Begin 48-Hour Truce Amid Prisoner Swap",
+     "en": "A temporary 48-hour **ceasefire** between Russia and Ukraine took effect ahead of New Year's Day following intense missile and drone strikes. Officials arranged the pause alongside a major prisoner exchange in Belarus involving 1,400 captives across two days. Despite the brief calm, many Ukrainian civilians remain **skeptical** about lasting relief. Previous respites were quickly followed by intensified bombardments against municipal energy infrastructure, leaving thousands of families without power in freezing conditions.",
+     "zh": "在連番致命的飛彈與無人機襲擊之後，俄羅斯與烏克蘭之間為期 48 小時的跨年停火協議正式生效。官方同時在白俄羅斯展開大規模換囚行動，預計兩天內互換 1,400 名俘虜。儘管前線暫時恢復平靜，許多烏克蘭平民對停火成效依然抱持懷疑態度，擔憂短暫平靜後又將面臨針對能源設施更為猛烈的轟炸與斷電困境。",
+     "words": [
+      {
+       "w": "ceasefire",
+       "ipa": "/ˈsiːs.faɪr/",
+       "pos": "n.",
+       "zh": "停火協議",
+       "en": "an agreement to stop fighting temporarily",
+       "emoji": "🕊️",
+       "est": true
+      },
+      {
+       "w": "skeptical",
+       "ipa": "/ˈskep.tɪ.kəl/",
+       "pos": "adj.",
+       "zh": "懷疑的；抱不信任態度的",
+       "en": "doubting that something is true or useful",
+       "emoji": "🤨",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "Fragile Bilateral Truce Accompanies Large-Scale Prisoner Repatriation",
+     "en": "A 48-hour **armistice** between Kyiv and Moscow commenced following fatal barrages targeting municipal grids and border settlements. Concurrently, a coordinated handover in Belarus facilitates the **repatriation** of 1,400 combatants over forty-eight hours. While diplomatic channels brokered this temporary **respite**, civil sentiment across battered metropolitan centers remains weary. Civilians lament that these intermittent pauses merely punctuate escalated aerial offensives, offering fleeting respite rather than genuine de-escalation.",
+     "zh": "在能源電網與邊境城鎮遭遇連串致命轟炸後，基輔與莫斯科之間為期 48 小時的停火協議正式展開。在此期間，雙方在白俄羅斯協同進行 1,400 名戰俘的大規模遣返作業。雖然外交管道促成了這場短暫的休戰，飽受戰火摧殘的都市居民卻深感疲憊，痛斥這種間歇性停火只不過是更劇烈空襲爆發前的短暫喘息，並非實質的局勢降溫。",
+     "words": [
+      {
+       "w": "armistice",
+       "ipa": "/ˈɑːr.mə.stɪs/",
+       "pos": "n.",
+       "zh": "停戰協定",
+       "en": "formal agreement to suspend active hostilities",
+       "emoji": "🏳️",
+       "est": true
+      },
+      {
+       "w": "repatriation",
+       "ipa": "/ˌriː.pæt.riˈeɪ.ʃən/",
+       "pos": "n.",
+       "zh": "遣返；歸國",
+       "en": "the return of someone to their country",
+       "emoji": "✈️",
+       "est": true
+      },
+      {
+       "w": "respite",
+       "ipa": "/ˈres.pɪt/",
+       "pos": "n.",
+       "zh": "暫時休息；喘息",
+       "en": "a short period of rest or relief",
+       "emoji": "⏸️"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c25",
+   "tag": "美洲政治 Americas Politics",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Ship and shipyard crane silhouette\"><rect width=\"320\" height=\"110\" fill=\"#fff7ed\"/><path d=\"M0 90 Q80 85 160 90 T320 90 L320 110 L0 110 Z\" fill=\"#0284c7\"/><path d=\"M50 88 L70 55 L170 55 L190 88 Z\" fill=\"#334155\"/><rect x=\"100\" y=\"35\" width=\"40\" height=\"20\" fill=\"#475569\"/><path d=\"M230 88 L250 30 L270 30 L260 88\" stroke=\"#ea580c\" stroke-width=\"4\" fill=\"none\"/><path d=\"M220 38 L285 38\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M280 20 L295 35 L265 35 Z\" fill=\"#dc2626\"/></svg>",
+   "source": {
+    "name": "BBC News",
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "date": "2026-12-30",
+    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+   },
+   "levels": {
+    "B2": {
+     "title": "Cuba Condemns US Military Attack on Havana Shipyard",
+     "en": "Cuban President Miguel Díaz-Canel issued a **defiant** statement declaring his nation will never surrender after a United States military strike targeted a Havana shipyard. Washington claimed the facility was secretly manufacturing suicide attack drones. The operation has provoked sharp criticism worldwide, with international leaders pointing out clear infractions of global treaties. Even Western European allies publicly **disputed** the legal justification presented by American officials during emergency sessions at the United Nations.",
+     "zh": "美軍空襲古巴首都哈瓦那的一座造船廠後，古巴總統狄亞士-卡奈發表強硬聲明，宣稱國家絕不屈服。美方則指控該造船廠暗中研發並製造自殺式無人機。這起軍事行動引發國際社會嚴厲批評與反彈，指責其公然違反國際法；連西歐盟友也在聯合國緊急會議上，公開質疑美方提出的軍事行動合法性與理據。",
+     "words": [
+      {
+       "w": "defiant",
+       "ipa": "/dɪˈfaɪ.ənt/",
+       "pos": "adj.",
+       "zh": "違抗的；挑釁倔強的",
+       "en": "proudly refusing to obey authority",
+       "emoji": "😤",
+       "est": true
+      },
+      {
+       "w": "dispute",
+       "ipa": "/dɪˈspjuːt/",
+       "pos": "v.",
+       "zh": "質疑；爭論",
+       "en": "to question or doubt the validity of",
+       "emoji": "🗣️",
+       "forms": [
+        "disputed"
+       ]
+      }
+     ]
+    },
+    "C1": {
+     "title": "US Strike on Cuban Shipyard Sparks International Backlash",
+     "en": "Geopolitical tensions spiked sharply following an unprovoked missile raid executed by American forces against maritime facilities in Havana. Denouncing foreign **aggression**, President Miguel Díaz-Canel affirmed his administration would not capitulate to external pressure. US envoys attempted to substantiate the intervention before the UN Security Council by alleging covert development of hostile drone arsenals. However, key European partners broke ranks, expressing grave misgivings regarding the **legality** of preemptive unilateral strikes on sovereign territory.",
+     "zh": "美軍針對哈瓦那港口造船設施發動飛彈突襲後，地緣政治局勢急遽升溫。古巴總統狄亞士-卡奈強烈譴責外國侵略行為，並重申絕不向外來壓力低頭。美國特使隨後在聯合國安理會上辯解，聲稱該處秘密研發自殺攻擊無人機庫以證明突襲的正當性；然而歐洲盟友卻罕見提出異議，對這場針對主權領土發動的先發制人行動之合法性表示高度懷疑。",
+     "words": [
+      {
+       "w": "aggression",
+       "ipa": "/əˈɡreʃ.ən/",
+       "pos": "n.",
+       "zh": "侵略；攻擊行為",
+       "en": "unprovoked attack or violent hostile action",
+       "emoji": "⚔️",
+       "est": true
+      },
+      {
+       "w": "legality",
+       "ipa": "/liːˈɡæl.ə.t̬i/",
+       "pos": "n.",
+       "zh": "合法性",
+       "en": "the state of being in accordance with law",
+       "emoji": "⚖️",
+       "est": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "A Few Good Men",
+   "zh_title": "軍官與魔鬼",
+   "genre": "劇情 Drama",
+   "meta": "導演 Rob Reiner・Tom Cruise、Jack Nicholson",
+   "plot_zh": "年輕軍法官調查基地命案，在法庭上勇敢挑戰權威指揮官的冷酷辯解。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"A Few Good Men Poster\"><rect width=\"96\" height=\"132\" fill=\"#1b263b\"/><path d=\"M48 20v55M24 38h48M24 38l-8 22h16zM72 38l-8 22h16z\" stroke=\"#e0a96d\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"28\" y=\"88\" width=\"40\" height=\"8\" rx=\"2\" fill=\"#e0a96d\"/><text x=\"48\" y=\"116\" fill=\"#ffffff\" font-size=\"9\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"bold\">AFGM</text></svg>",
+   "lines": [
+    {
+     "en": "You can't handle the truth!",
+     "zh": "你承受不了真相！",
+     "speaker": "Col. Nathan Jessep（Jack Nicholson）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 29 名",
+   "words": {
+    "B1": [
+     {
+      "w": "handle",
+      "ipa": "/ˈhæn.dəl/",
+      "pos": "v.",
+      "zh": "應付；承受",
+      "en": "to deal with or cope with a situation",
+      "emoji": "🤲"
+     }
+    ]
+   },
+   "classic": true,
+   "year": 1992,
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/"
+  },
+  {
+   "title": "Jaws",
+   "zh_title": "大白鯊",
+   "genre": "驚悚 Thriller",
+   "meta": "導演 Steven Spielberg・Roy Scheider、Robert Shaw",
+   "plot_zh": "警長與專家挺身而出，在廣袤海洋中獵捕威脅小鎮安全的巨大食人白鯊。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"Jaws Poster\"><rect width=\"96\" height=\"132\" fill=\"#0f4c81\"/><path d=\"M0 75 Q 24 65, 48 75 T 96 75 L 96 132 L 0 132 Z\" fill=\"#051e3e\"/><path d=\"M50 70 C 55 45, 68 35, 75 30 C 65 50, 62 65, 62 70 Z\" fill=\"#e0e0e0\"/><polygon points=\"25,50 40,50 35,44\" fill=\"#d9534f\"/><rect x=\"20\" y=\"50\" width=\"25\" height=\"3\" fill=\"#795548\"/></svg>",
+   "lines": [
+    {
+     "en": "You're gonna need a bigger boat.",
+     "zh": "你需要一艘更大的船。",
+     "speaker": "Martin Brody（Roy Scheider）"
+    }
+   ],
+   "source": "美國電影學會（AFI）「百年百大電影台詞」第 35 名",
+   "words": {
+    "A2": [
+     {
+      "w": "need",
+      "ipa": "/niːd/",
+      "pos": "v.",
+      "zh": "需要",
+      "en": "to require something because it is essential",
+      "emoji": "🙋"
+     }
+    ]
+   },
+   "classic": true,
+   "year": 1975,
+   "source_url": "https://www.afi.com/afis-100-years-100-movie-quotes/"
+  }
+ ],
+ "pattern": {
+  "A2": {
+   "sentence": "Almost six in ten people were still following their goals after one full year.",
+   "name": "Past Continuous Tense",
+   "name_zh": "過去進行式",
+   "parts": [
+    {
+     "t": "Almost six in ten people",
+     "r": "主詞"
+    },
+    {
+     "t": "were still following",
+     "r": "動詞片語",
+     "n": "過去進行式 (were + V-ing)"
+    },
+    {
+     "t": "their goals",
+     "r": "受詞"
+    },
+    {
+     "t": "after one full year.",
+     "r": "時間副詞片語"
+    }
+   ],
+   "explain": "過去進行式由「was/were + 現在分詞 (V-ing)」構成，用來描述過去某一特定時間或一段時間內正在持續進行的動作。在此句中表示受訪者在過去長達一年的時間裡持續執行目標。",
+   "examples": [
+    {
+     "en": "They were swimming in the pool at five o'clock yesterday afternoon.",
+     "zh": "他們昨天下午五點時正在游泳池裡游泳。"
+    },
+    {
+     "en": "She was working hard while everyone else was taking a break.",
+     "zh": "當其他人在休息時，她正努力工作著。"
+    }
+   ],
+   "tip": "注意 were/was 後面動詞要接 -ing 形式，不要誤寫成原形動詞或過去式。"
+  },
+  "B1": {
+   "sentence": "Program leaders now hope to sign a formal city agreement so that future lifesavers can continue learning from each other.",
+   "name": "Adverbial Clause of Purpose (so that)",
+   "name_zh": "目的副詞子句",
+   "parts": [
+    {
+     "t": "Program leaders",
+     "r": "主詞"
+    },
+    {
+     "t": "now hope",
+     "r": "主要動詞與副詞"
+    },
+    {
+     "t": "to sign a formal city agreement",
+     "r": "不定詞短語（動詞受詞）"
+    },
+    {
+     "t": "so that",
+     "r": "連接詞",
+     "n": "引導目的子句"
+    },
+    {
+     "t": "future lifesavers can continue learning from each other.",
+     "r": "目的副詞子句"
+    }
+   ],
+   "explain": "「so that + 主詞 + 情態助動詞 (can/may/will) + 動詞」用來連接表示「為了…… / 以便於……」的目的副詞子句。這個句型常出現在需要說明某項行動背後明確動機或目的的語境中。",
+   "examples": [
+    {
+     "en": "He left home early so that he could catch the first train.",
+     "zh": "他很早出門，以便能趕上第一班火車。"
+    },
+    {
+     "en": "Please speak clearly so that everyone can understand the instructions.",
+     "zh": "請講得清楚一點，好讓大家都能聽懂說明。"
+    }
+   ],
+   "tip": "so that 引導的子句中通常會包含 can, could, may, might 或 will 等助動詞。"
+  },
+  "B2": {
+   "sentence": "Previous respites were quickly followed by intensified bombardments against municipal energy infrastructure, leaving thousands of families without power in freezing conditions.",
+   "name": "Participle Clause Expressing Result",
+   "name_zh": "分詞構句（表示結果）",
+   "parts": [
+    {
+     "t": "Previous respites",
+     "r": "主要主詞"
+    },
+    {
+     "t": "were quickly followed by intensified bombardments against municipal energy infrastructure,",
+     "r": "主要謂語與被動動詞組"
+    },
+    {
+     "t": "leaving thousands of families without power in freezing conditions.",
+     "r": "分詞構句",
+     "n": "現在分詞短語表示隨之發生的結果"
+    }
+   ],
+   "explain": "句尾使用「, + V-ing」構成的分詞短語，用來補充說明主句動作所帶來的自然結果或延伸影響。這種簡潔的句型可避免重複的主詞與連接詞（如 and this left...），是新聞英文與正式寫作中非常常見的技巧。",
+   "examples": [
+    {
+     "en": "Heavy rain hit the valley overnight, causing widespread flooding in low-lying areas.",
+     "zh": "豪雨連夜襲擊山谷，導致低窪地區大範圍積水。"
+    },
+    {
+     "en": "The company introduced new cost-cutting policies, leading to a significant increase in profits.",
+     "zh": "公司實施了新的成本精簡政策，從而使利潤顯著增長。"
+    }
+   ],
+   "tip": "V-ing 分詞短語作結果補充時，動作的發起者或主體需與主要子句的事實或全句概念相符。"
+  },
+  "C1": {
+   "sentence": "The PrecivityAD2 assay, cleared by federal regulators, successfully rectified 75 percent of those misclassifications by identifying cerebral amyloid pathology via peripheral blood.",
+   "name": "Non-finite Participle Insertion",
+   "name_zh": "插入式過去分詞修飾語",
+   "parts": [
+    {
+     "t": "The PrecivityAD2 assay,",
+     "r": "主要主詞"
+    },
+    {
+     "t": "cleared by federal regulators,",
+     "r": "插入分詞修飾語",
+     "n": "過去分詞短語，省略了 which was"
+    },
+    {
+     "t": "successfully rectified 75 percent of those misclassifications",
+     "r": "主要謂語動詞與受詞"
+    },
+    {
+     "t": "by identifying cerebral amyloid pathology via peripheral blood.",
+     "r": "介系詞片語（表手段與方式）"
+    }
+   ],
+   "explain": "在主要主詞與主要動詞之間，放入由逗號隔開的過去分詞短語（cleared by...），作為非限定修飾語，補充主詞的背景資訊（說明該檢測已獲監管機構核准）。這種嵌入式結構能把多項資訊緊湊地整合在單一長句中。",
+   "examples": [
+    {
+     "en": "The new medication, approved by health authorities last month, offers new hope to cancer patients.",
+     "zh": "這款上個月獲得衛生主管機關批准的新藥，為癌症患者帶來了新希望。"
+    },
+    {
+     "en": "The proposal, supported by most team members, was finally submitted to the board for review.",
+     "zh": "這項獲得大多數團隊成員支持的提案，終於提交給董事會進行審查。"
+    }
+   ],
+   "tip": "前後逗號必須成對出現，將插入語與主要句子結構區隔開來，確保主要動詞（rectified）與主詞（assay）的關聯清晰。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "Her work schedule is very **flexible**, so she can work from home.",
+    "opts": [
+     "有彈性的",
+     "強硬的",
+     "複雜的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "They decided to travel to a **tropical** island for their vacation.",
+    "opts": [
+     "寒帶的",
+     "熱帶的",
+     "沙漠的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Many strange creatures live deep in the **ocean**.",
+    "opts": [
+     "森林",
+     "高山",
+     "海洋"
+    ],
+    "ok": 2
+   }
+  ],
+  "B1": [
+   {
+    "q": "Teaching young children requires a lot of **patience**.",
+    "opts": [
+     "耐心",
+     "體力",
+     "勇氣"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "His main **motivation** for studying hard is to get a good job.",
+    "opts": [
+     "阻礙",
+     "動力",
+     "壓力"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "This jacket is made of **durable** material that lasts for years.",
+    "opts": [
+     "脆弱的",
+     "昂貴的",
+     "耐用的"
+    ],
+    "ok": 2
+   }
+  ],
+  "B2": [
+   {
+    "q": "The doctor was **skeptical** about the new treatment method.",
+    "opts": [
+     "懷疑的",
+     "確信的",
+     "興奮的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The scientist gave a speech to **demonstrate** how the machine works.",
+    "opts": [
+     "隱藏",
+     "展現",
+     "破壞"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "His rude words were meant to **provoke** an angry reaction.",
+    "opts": [
+     "平息",
+     "忽略",
+     "激起"
+    ],
+    "ok": 2
+   }
+  ],
+  "C1": [
+   {
+    "q": "The sound system plays music with high **fidelity**.",
+    "opts": [
+     "忠實度",
+     "雜音",
+     "速度"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "Both nations agreed to sign an **armistice** to end the fight.",
+    "opts": [
+     "宣戰聲明",
+     "停戰協定",
+     "貿易協定"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "There is no evidence to **substantiate** his claim.",
+    "opts": [
+     "反駁",
+     "忽視",
+     "證實"
+    ],
+    "ok": 2
+   }
+  ]
+ },
+ "movie_note": "經典台詞往往言簡意賅，掌握句中的核心動詞與名詞能大幅提升口語表達的精準度！"
+}
