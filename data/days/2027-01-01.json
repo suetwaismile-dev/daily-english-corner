@@ -1,0 +1,852 @@
+{
+ "date": "2027-01-01",
+ "news_label": "12 月 30 日–1 月 1 日的國際消息",
+ "news": [
+  {
+   "id": "c02",
+   "tag": "古生物 Paleontology",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Giant Ancient Crocodile\"><rect width=\"320\" height=\"110\" fill=\"#24332c\"/><circle cx=\"250\" cy=\"40\" r=\"18\" fill=\"#e07a5f\" opacity=\"0.75\"/><path d=\"M0,75 Q90,55 180,72 T320,68 L320,110 L0,110 Z\" fill=\"#1c2621\"/><rect y=\"84\" width=\"320\" height=\"26\" fill=\"#162320\"/><path d=\"M70,82 C105,73 155,74 195,83 C160,86 110,87 70,82 Z\" fill=\"#4d664c\"/><path d=\"M105,74 Q115,69 125,74 Q140,70 152,75\" stroke=\"#70926d\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"118\" cy=\"73\" r=\"2.5\" fill=\"#ffd166\"/><line x1=\"50\" y1=\"89\" x2=\"220\" y2=\"89\" stroke=\"#2a4a44\" stroke-width=\"2\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+    "date": "2026-12-31",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Giant Crocodiles of Ancient Australia",
+     "en": "Long ago, very strange crocodiles lived in Australia. They ruled the **land** and water for 50 million years. Some were giant and hunted in rivers, while others walked on land. Today, only saltwater crocodiles still live there. Scientists found old bones and tools. These discoveries show that early **humans** may have hunted them until none were left.",
+     "zh": "澳洲在很久以前曾生活著一群奇特的古代鱷魚。在長達五千萬年的時間裡，牠們是當地的頂級掠食者，有些體型巨大且在水中伏擊，有些則在陸地上行走狩獵。然而，現代澳洲只剩下鹹水鱷等少數物種。科學家研究化石與考古證據後指出，當早期人類抵達這片土地時，人類的狩獵與活動可能導致了這些古老物種最後的滅絕。",
+     "words": [
+      {
+       "w": "land",
+       "ipa": "/lænd/",
+       "pos": "n.",
+       "zh": "陸地",
+       "en": "the solid surface of the earth",
+       "emoji": "🏞️"
+      },
+      {
+       "w": "human",
+       "ipa": "/ˈhjuː.mən/",
+       "pos": "n.",
+       "zh": "人類",
+       "en": "a person",
+       "emoji": "👤",
+       "forms": [
+        "humans"
+       ]
+      }
+     ]
+    },
+    "B1": {
+     "title": "The Lost Crocodiles of Ancient Australia",
+     "en": "For over 50 million years, an unusual group of crocodilians called mekosuchines dominated Australia. These ancient creatures were the top **predators** of the region, appearing in an astonishing variety of shapes and sizes. Some were massive ambush hunters in rivers, while others actively stalked prey on land. However, fossil and archaeological evidence suggests that when early humans arrived, they likely contributed to the total **extinction** of these remarkable prehistoric animals.",
+     "zh": "澳洲在五千萬年前曾是名為「沼鱷亞科」（mekosuchines）的古鱷魚天下。牠們是當地的頂級掠食者，外形與體型非常多樣化，從體型龐大、潛伏在水中的伏擊者，到在陸地上追逐獵物的獵人都有。然而，一項回顧近十二萬九千年證據的研究顯示，早期人類的出現與活動，可能加速了這群奇特古代動物的滅絕。",
+     "words": [
+      {
+       "w": "predator",
+       "ipa": "/ˈpred.ə.t̬ɚ/",
+       "pos": "n.",
+       "zh": "掠食動物",
+       "en": "an animal that hunts others",
+       "emoji": "🐊",
+       "forms": [
+        "predators"
+       ],
+       "est": true
+      },
+      {
+       "w": "extinction",
+       "ipa": "/ɪkˈstɪŋk.ʃən/",
+       "pos": "n.",
+       "zh": "滅絕；絕種",
+       "en": "when a species completely dies",
+       "emoji": "💀"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c16",
+   "tag": "文化 Culture",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Year of the Sheep\"><rect width=\"320\" height=\"110\" fill=\"#9d2a2c\"/><circle cx=\"160\" cy=\"55\" r=\"42\" fill=\"#f4a261\" opacity=\"0.25\"/><circle cx=\"160\" cy=\"58\" r=\"22\" fill=\"#fefae0\"/><path d=\"M143,52 C130,30 108,40 115,58 C120,68 132,60 138,58\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M177,52 C190,30 212,40 205,58 C200,68 188,60 182,58\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linecap=\"round\"/><ellipse cx=\"138\" cy=\"62\" rx=\"7\" ry=\"4\" fill=\"#faedcd\"/><ellipse cx=\"182\" cy=\"62\" rx=\"7\" ry=\"4\" fill=\"#faedcd\"/><path d=\"M40,90 Q60,78 80,90 Q100,78 120,90\" stroke=\"#f4a261\" stroke-width=\"3\" fill=\"none\" opacity=\"0.5\"/></svg>",
+   "source": {
+    "name": "The Japan Times",
+    "title": "Forget the hustle, 2027 is for the sheep",
+    "date": "2027-01-01",
+    "url": "https://www.japantimes.co.jp/life/2027/01/01/lifestyle/sheep-2027-astrology-zodiac/"
+   },
+   "levels": {
+    "A2": {
+     "title": "Welcoming the Year of the Sheep",
+     "en": "Japan has welcomed 2027 as the Year of the Sheep. In the Japanese zodiac, the sheep is a **gentle** animal that loves peace. Last year was active and fast, but this new year **encourages** people to slow down. People hope to build happy families, make good friends, and work together quietly.",
+     "zh": "日本迎來了 2027 年的「羊年」。在日本的十二生肖文化中，羊被視為溫和、愛好和平且具合作精神的動物。相較於前一年如奔馬般的緊湊忙碌，占星家與傳統觀點認為，羊年提醒大家放慢腳步，重視家庭和諧與人際關係，以平靜溫和的態度攜手朝著目標穩健邁進。",
+     "words": [
+      {
+       "w": "gentle",
+       "ipa": "/ˈdʒen.t̬əl/",
+       "pos": "adj.",
+       "zh": "溫和的；輕柔的",
+       "en": "calm, kind, and not rough",
+       "emoji": "🐑"
+      },
+      {
+       "w": "encourage",
+       "ipa": "/ɪnˈkɝː.ɪdʒ/",
+       "pos": "v.",
+       "zh": "鼓勵；提倡",
+       "en": "to give hope or support to someone",
+       "emoji": "💪",
+       "forms": [
+        "encourages"
+       ]
+      }
+     ]
+    },
+    "B1": {
+     "title": "Embracing Calm in the Year of the Sheep",
+     "en": "Japan has entered 2027, celebrating the arrival of the Year of the Sheep. In Japanese culture, this gentle creature **symbolizes** domestic harmony, kindness, and peaceful cooperation. Unlike the fast, exhausting pace of the previous year, the sheep encourages people to seek balance and **nurture** their personal relationships. Astrologers suggest that this new year is an ideal time to resolve lingering conflicts, pursue shared goals, and find lasting **comfort** at home.",
+     "zh": "隨著 2027 年到來，日本迎來了象徵平靜的「羊年」。不同於去年馬年的奔馳與忙碌，溫馴的羊象徵著家庭和睦、合作與人際包容。傳統占星觀點認為，新的一年適合尋求生活平衡、悉心維繫彼此的感情，並在寧靜中化解衝突、穩步實現個人目標。",
+     "words": [
+      {
+       "w": "symbolize",
+       "ipa": "/ˈsɪm.bə.laɪz/",
+       "pos": "v.",
+       "zh": "象徵",
+       "en": "to represent something",
+       "emoji": "✨",
+       "forms": [
+        "symbolizes"
+       ],
+       "est": true
+      },
+      {
+       "w": "nurture",
+       "ipa": "/ˈnɝː.tʃɚ/",
+       "pos": "v.",
+       "zh": "呵護；培養",
+       "en": "to care for and develop",
+       "emoji": "🌱",
+       "est": true
+      },
+      {
+       "w": "comfort",
+       "ipa": "/ˈkʌm.fɚt/",
+       "pos": "n.",
+       "zh": "安慰；愜意",
+       "en": "a state of physical ease",
+       "emoji": "🛋️"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c26",
+   "tag": "醫學健康 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Strawberry Leaves and Brain Health\"><rect width=\"320\" height=\"110\" fill=\"#eef5f1\"/><path d=\"M170,30 C155,30 145,42 145,55 C145,72 160,82 175,82 C185,82 192,76 195,70 C198,76 208,82 218,82 C230,82 242,70 242,55 C242,40 228,30 215,30 C205,30 198,36 194,42 C188,34 180,30 170,30 Z\" fill=\"#f0c5cf\"/><path d=\"M194,44 Q194,75 194,80\" stroke=\"#b56576\" stroke-width=\"3\" fill=\"none\"/><path d=\"M165,48 Q175,55 168,66 M220,48 Q210,55 218,66\" stroke=\"#b56576\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M95,46 C80,46 70,60 85,82 C95,94 105,94 115,82 C130,60 120,46 105,46 Z\" fill=\"#e63946\"/><path d=\"M85,46 L100,32 L115,46 L100,42 Z\" fill=\"#2d6a4f\"/><path d=\"M100,32 C100,20 140,24 152,38\" fill=\"none\" stroke=\"#40916c\" stroke-width=\"3\" stroke-dasharray=\"4 3\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+    "date": "2026-12-30",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Strawberry Leaves May Help the Brain",
+     "en": "Farmers usually **throw** away strawberry leaves after picking the fruit. However, a new study shows these green leaves have special **powers**. They contain healthy chemicals that can protect brain cells. In tests with mice, the leaf liquid helped animals move better and stopped brain cell loss. This discovery might help doctors fight brain problems in older people.",
+     "zh": "草莓農夫在採收果實後，通常會將草莓葉直接丟棄。然而日本大阪公立大學的一項最新研究發現，這些被視為農業廢棄物的葉子富含抗氧化成分，甚至比果實本身還多。在罹患類似帕金森氏症症狀的小鼠實驗中，草莓葉萃取物成功保護了腦部神經細胞並改善運動能力，未來有望應用於預防神經退化疾病。",
+     "words": [
+      {
+       "w": "throw",
+       "ipa": "/θroʊ/",
+       "pos": "v.",
+       "zh": "丟；拋棄",
+       "en": "to get rid of something",
+       "emoji": "🗑️"
+      },
+      {
+       "w": "power",
+       "ipa": "/ˈpaʊ.ɚ/",
+       "pos": "n.",
+       "zh": "能力；力量",
+       "en": "ability or strength",
+       "emoji": "⚡",
+       "forms": [
+        "powers"
+       ]
+      }
+     ]
+    },
+    "B1": {
+     "title": "Strawberry Leaves Show Promise for Brain Health",
+     "en": "Strawberry growers often discard large amounts of leaves during harvest, viewing them as useless farm waste. However, Japanese researchers discovered that these green leaves contain high levels of beneficial **antioxidants**. In laboratory experiments, strawberry leaf extract improved movement and reduced nerve cell damage in mice showing signs of Parkinson's. This common agricultural **waste** could eventually offer a practical, natural way to support brain health as human populations continue to grow older.",
+     "zh": "果農平時常把大量的草莓葉當成垃圾丟棄，但科學家發現草莓葉其實含有豐富的抗氧化多酚。研究團隊在小鼠實驗中證實，草莓葉萃取物能有效減少神經細胞受損，並顯著改善類似帕金森氏症的運動障礙。隨著全球人口高齡化，這項發現為原本被廢棄的農產副產品帶來了全新價值，未來可能成為預防神經退化疾病的新選擇。",
+     "words": [
+      {
+       "w": "antioxidant",
+       "ipa": "/ˌæn.t̬iˈɑːk.sɪ.dənt/",
+       "pos": "n.",
+       "zh": "抗氧化劑",
+       "en": "substance that protects cells",
+       "emoji": "🍓",
+       "forms": [
+        "antioxidants"
+       ],
+       "est": true
+      },
+      {
+       "w": "waste",
+       "ipa": "/weɪst/",
+       "pos": "n.",
+       "zh": "廢棄物",
+       "en": "unwanted material or substances",
+       "emoji": "♻️"
+      }
+     ]
+    },
+    "B2": {
+     "title": "Strawberry Byproducts Offer Defense Against Parkinson's",
+     "en": "Agricultural byproducts often hold hidden therapeutic value. Scientists investigating treatments for Parkinson's disease found that discarded strawberry leaves are surprisingly rich in antioxidant polyphenols that counteract harmful **oxidative** stress in the brain. When mice with Parkinson's-like symptoms received strawberry leaf extract, they displayed reduced **neurological** damage and marked improvements in physical movement. As the global **prevalence** of neurodegenerative conditions climbs with aging demographics, repurposing discarded foliage could provide an accessible nutritional strategy to preserve vital nerve function.",
+     "zh": "農業廢棄物可能蘊藏意想不到的醫療潛力。大阪公立大學研究指出，草莓葉中的抗氧化多酚含量超越果實，有助於抵抗造成神經細胞死亡的氧化壓力。實驗顯示，草莓葉萃取液能減緩小鼠體內帕金森氏症的神經損傷並改善活動力。隨著神經退化性疾病的盛行率逐年攀升，這項研究為循環利用農業副產物以保護腦部功能開闢了新途徑。",
+     "words": [
+      {
+       "w": "oxidative",
+       "ipa": "/ˈɑːk.sə.deɪ.t̬ɪv/",
+       "pos": "adj.",
+       "zh": "氧化的",
+       "en": "relating to chemical oxidation",
+       "emoji": "⚡",
+       "est": true
+      },
+      {
+       "w": "neurological",
+       "ipa": "/ˌnʊr.əˈlɑː.dʒɪ.kəl/",
+       "pos": "adj.",
+       "zh": "神經系統的",
+       "en": "related to nerves or brain",
+       "emoji": "🧠",
+       "est": true
+      },
+      {
+       "w": "prevalence",
+       "ipa": "/ˈprev.əl.əns/",
+       "pos": "n.",
+       "zh": "盛行率；廣泛存在",
+       "en": "commonness or widespread frequency",
+       "emoji": "📈",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c01",
+   "tag": "兩岸關係 Cross-Strait",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Peaceful Cross Strait Ties\"><rect width=\"320\" height=\"110\" fill=\"#dce8f0\"/><circle cx=\"160\" cy=\"52\" r=\"32\" fill=\"#ffe8a1\" opacity=\"0.6\"/><path d=\"M0,85 Q40,80 70,110 L0,110 Z\" fill=\"#627584\"/><path d=\"M250,110 Q280,80 320,85 L320,110 Z\" fill=\"#627584\"/><rect y=\"94\" width=\"320\" height=\"16\" fill=\"#9bb7cb\"/><path d=\"M150,52 C158,45 170,47 178,54 C170,60 156,58 150,52 Z\" fill=\"#ffffff\"/><path d=\"M158,50 L146,30 C154,32 166,40 166,48 Z\" fill=\"#e2e8f0\"/><path d=\"M178,54 Q188,52 194,56\" stroke=\"#40916c\" stroke-width=\"2.5\" fill=\"none\"/></svg>",
+   "source": {
+    "name": "The Japan Times",
+    "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+    "date": "2027-01-01",
+    "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/"
+   },
+   "levels": {
+    "B1": {
+     "title": "China's Leader Calls for Peaceful Ties",
+     "en": "Chinese leader Xi Jinping gave a televised New Year address to the general public on Thursday. During the speech, he called on people in Taiwan to actively **promote** peaceful relations across the strait. Observers noted that his tone was significantly softer than in recent years, when he delivered much stronger **warnings** about national unity. Xi expressed hope that more Taiwanese citizens would participate in friendly communication and support the peaceful development of cross-strait ties.",
+     "zh": "中國國家主席習近平在新年賀詞中，向台灣民眾喊話，呼籲共同推動兩岸關係和平發展與統一。外界觀察指出，相較於過往堅稱統一進程不可阻擋的強硬立場，習近平今年的談話語調明顯緩和許多，並強調希望更多台灣同胞參與兩岸交流，引發外界對未來兩岸關係走勢的關注。",
+     "words": [
+      {
+       "w": "promote",
+       "ipa": "/prəˈmoʊt/",
+       "pos": "v.",
+       "zh": "促進；推動",
+       "en": "to encourage or support something",
+       "emoji": "🚀"
+      },
+      {
+       "w": "warning",
+       "ipa": "/ˈwɔːr.nɪŋ/",
+       "pos": "n.",
+       "zh": "告誡；警告",
+       "en": "statement about possible trouble",
+       "emoji": "⚠️",
+       "forms": [
+        "warnings"
+       ]
+      }
+     ]
+    },
+    "B2": {
+     "title": "Xi Adopts Softer Tone Toward Taiwan",
+     "en": "In his televised New Year's Eve address, Chinese President Xi Jinping adopted a noticeably milder tone regarding Taiwan compared to previous declarations. Rather than reiterating that political unification is completely inevitable, Xi appealed directly to Taiwanese citizens to engage in cross-strait exchanges and foster peaceful ties. He urged **compatriots** across the strait to contribute positively to the reunification of the nation. Political analysts view this conciliatory language as a tactical adjustment designed to project **stability** amid growing international concerns over regional security.",
+     "zh": "中國國家主席習近平在跨年電視講話中，對台論述展現了少見的溫和語氣。與以往強調統一歷史大勢不可阻擋的言辭不同，習近平此次呼籲廣大台灣「同胞」積極參與推動兩岸關係和平發展與祖國統一大業。分析人士指出，在國際地緣局勢緊張、川普言論引發多方關切之際，北京此舉被視為調整對台論調、展現某種和解姿態的策略舉措。",
+     "words": [
+      {
+       "w": "compatriot",
+       "ipa": "/kəmˈpeɪ.tri.ət/",
+       "pos": "n.",
+       "zh": "同胞",
+       "en": "person from one's own country",
+       "emoji": "🤝",
+       "forms": [
+        "compatriots"
+       ],
+       "est": true
+      },
+      {
+       "w": "stability",
+       "ipa": "/stəˈbɪl.ə.t̬i/",
+       "pos": "n.",
+       "zh": "穩定",
+       "en": "the state of being steady and not changing",
+       "emoji": "⚖️"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Xi Softens Rhetoric on Taiwan in Annual Address",
+     "en": "Chinese leader Xi Jinping struck a distinctly moderate posture in his New Year's Eve address, urging the Taiwanese public to champion peaceful relations and national reunification. This departure from his customary assertions—which previously framed political integration as an inexorable historical mandate—signaled a deliberate rhetorical recalibration. Appealing to shared historical and cultural **kinship**, Xi invited Taiwanese citizens to participate meaningfully in cross-strait development. Analysts suggest this calculated **overture** aims to ease regional tensions and project diplomatic moderation amid unpredictable global headwinds and shifting geopolitical dynamics.",
+     "zh": "中國領導人習近平在除夕發表的新年賀詞中展現罕見的溫和語調，呼籲台灣民眾共同推動兩岸和平與統一。過去習近平多強調統一進程「不可阻擋」，而編次則著重於同胞親情與和平交流，顯示出北京當局在言詞策略上的刻意調整。國際分析家指出，面對美方政局變化與多變的地緣政治風向，此番友善姿態旨在緩和台海緊張情勢，同時向國際社會釋放克制訊號。",
+     "words": [
+      {
+       "w": "kinship",
+       "ipa": "/ˈkɪn.ʃɪp/",
+       "pos": "n.",
+       "zh": "親族關係；血緣紐帶",
+       "en": "feeling of close biological connection",
+       "emoji": "🧬",
+       "est": true
+      },
+      {
+       "w": "overture",
+       "ipa": "/ˈoʊ.vɚ.tʃʊr/",
+       "pos": "n.",
+       "zh": "提議；友好姿態",
+       "en": "an approach to establish relations",
+       "emoji": "📜",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c04",
+   "tag": "美加貿易 US-Canada Trade",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Auto Tariffs and Trade Barrier\"><rect width=\"320\" height=\"110\" fill=\"#f1f5f9\"/><rect y=\"82\" width=\"320\" height=\"28\" fill=\"#64748b\"/><line x1=\"0\" y1=\"96\" x2=\"320\" y2=\"96\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-dasharray=\"14 14\"/><path d=\"M50,82 L65,65 Q75,55 95,55 L145,55 Q160,55 170,65 L185,82 Z\" fill=\"#2563eb\"/><path d=\"M92,59 L75,67 L110,67 L110,59 Z M116,59 L116,67 L155,67 L145,59 Z\" fill=\"#bfdbfe\"/><circle cx=\"85\" cy=\"82\" r=\"10\" fill=\"#1e293b\"/><circle cx=\"155\" cy=\"82\" r=\"10\" fill=\"#1e293b\"/><rect x=\"235\" y=\"50\" width=\"8\" height=\"36\" fill=\"#334155\"/><path d=\"M195,64 L275,50\" stroke=\"#dc2626\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>",
+   "source": {
+    "name": "The Japan Times",
+    "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+    "date": "2027-01-01",
+    "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/"
+   },
+   "levels": {
+    "B2": {
+     "title": "US Intensifies Auto Tariffs on Canada",
+     "en": "The White House announced a steep increase in tariffs on Canadian passenger vehicles and automotive parts, raising the rate from 25% to 35%. Although President Donald Trump avoided his earlier threat to double the duties, the decision reignited a simmering trade conflict between the two nations. The administration defended the new **levy** by claiming that Canadian actions undermine American industrial security. Economists warn that these protectionist measures will strain the highly **integrated** North American automotive supply chain and drive up vehicle production costs.",
+     "zh": "美國白宮宣布將加拿大客車及汽車零組件的進口關稅由 25% 調高至 35%，重新點燃了美加兩國間持續升溫的貿易摩擦。儘管美國總統川普並未如先前揚言般將關稅翻倍，但白宮在聲明中直指加拿大損害了美國汽車產業的國家安全。經濟專家警告，美加汽車供應鏈高度一體化，提高關稅將對兩國製造業帶來連鎖衝擊並推升汽車生產成本。",
+     "words": [
+      {
+       "w": "levy",
+       "ipa": "/ˈlev.i/",
+       "pos": "n.",
+       "zh": "徵稅；稅款",
+       "en": "an officially imposed tax",
+       "emoji": "💸",
+       "est": true
+      },
+      {
+       "w": "integrated",
+       "ipa": "/ˈɪn.t̬ə.ɡreɪ.t̬ɪd/",
+       "pos": "adj.",
+       "zh": "整合的；一體化的",
+       "en": "combined into a functioning whole",
+       "emoji": "🔗",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "US Hikes Tariffs on Canadian Automotive Imports",
+     "en": "Escalating cross-border economic friction, the Trump administration increased **tariffs** on Canadian passenger vehicles and core auto parts from 25% to 35%. While stopping short of doubling the rates as previously threatened, the White House issued an aggressive **proclamation** characterizing Canada as an abusive trade partner whose actions compromise American industrial security. The 35% ad valorem assessment targets Canadian components and non-US content under the trade pact. Automakers express profound concern that penalizing cross-border trade will fragment long-standing supply networks and inflict severe **collateral** damage on domestic manufacturers.",
+     "zh": "美國川普政府宣布將加拿大進口客車及關鍵汽車零件的關稅從 25% 調升至 35%，使美加貿易摩擦進一步升級。雖然未達到川普先前威脅的雙倍關稅幅度，但白宮發布公告痛批加拿大損害美國汽車工業的國安利益。這項從價關稅將直接衝擊非美國產製的零件價值。汽車製造商憂心，此舉將撕裂北美數十年來高度整合的汽車供應鏈，對本土產業帶來沉重的附帶損害。",
+     "words": [
+      {
+       "w": "tariff",
+       "ipa": "/ˈter.ɪf/",
+       "pos": "n.",
+       "zh": "關稅",
+       "en": "tax on imported goods",
+       "emoji": "🏷️",
+       "forms": [
+        "tariffs"
+       ],
+       "est": true
+      },
+      {
+       "w": "proclamation",
+       "ipa": "/ˌprɑː.kləˈmeɪ.ʃən/",
+       "pos": "n.",
+       "zh": "公告；正式聲明",
+       "en": "an official public announcement",
+       "emoji": "📢",
+       "est": true
+      },
+      {
+       "w": "collateral",
+       "ipa": "/kəˈlæt̬.ɚ.əl/",
+       "pos": "adj.",
+       "zh": "附帶的；相應的",
+       "en": "secondary or unintended",
+       "emoji": "💥",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c24",
+   "tag": "太空科學 Space Science",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Martian Salt and Subsurface Life\"><rect width=\"320\" height=\"110\" fill=\"#3a1614\"/><circle cx=\"60\" cy=\"22\" r=\"2.5\" fill=\"#ffffff\" opacity=\"0.8\"/><path d=\"M0,45 Q120,35 200,42 T320,38 L320,110 L0,110 Z\" fill=\"#9e3e29\"/><path d=\"M0,68 Q150,60 320,70 L320,110 L0,110 Z\" fill=\"#592117\"/><path d=\"M40,78 Q110,68 180,74 T300,72\" stroke=\"#e0fbfc\" stroke-width=\"6\" fill=\"none\" stroke-dasharray=\"12 4\" opacity=\"0.9\"/><circle cx=\"140\" cy=\"93\" r=\"11\" fill=\"none\" stroke=\"#52b788\" stroke-width=\"1.5\" opacity=\"0.5\"/><circle cx=\"140\" cy=\"93\" r=\"6\" fill=\"#40916c\"/><circle cx=\"162\" cy=\"96\" r=\"4\" fill=\"#74c69d\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "Life on Mars could be hiding just millimeters beneath the surface",
+    "date": "2026-12-30",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+   },
+   "levels": {
+    "B2": {
+     "title": "Signs of Life May Lurk Beneath Martian Salt",
+     "en": "Scientists searching for extraterrestrial life suggest that living microbes could survive on Mars just millimeters beneath salt **crusts**. The Martian surface experiences lethal ultraviolet radiation, extreme cold, and an almost complete absence of liquid water. However, researchers point to resilient organisms in Antarctica as proof that life endures harsh environments. According to a new study, Martian microbes might remain **dormant** for nearly the entire year, absorbing tiny traces of air moisture and becoming active for fewer than one hundred hours annually.",
+     "zh": "探索火星生命的科學家提出最新觀點，認為火星微生物可能藏身於地表鹽殼下僅數毫米之處。火星表面環境極端嚴苛，充滿強烈的紫外線輻射且極度缺乏液態水，但地球南極嚴寒乾燥地區的極限微生物證明了生命在類似環境下的生存韌性。研究指出，火星微生物一年中可能處於休眠狀態超過九成以上時間，僅在極短時間內吸收空氣中的微量水分維持生存。",
+     "words": [
+      {
+       "w": "crust",
+       "ipa": "/krʌst/",
+       "pos": "n.",
+       "zh": "硬外皮；外層",
+       "en": "a hard outer surface layer",
+       "emoji": "🧂",
+       "forms": [
+        "crusts"
+       ],
+       "est": true
+      },
+      {
+       "w": "dormant",
+       "ipa": "/ˈdɔːr.mənt/",
+       "pos": "adj.",
+       "zh": "休眠的；暫停活動的",
+       "en": "temporarily inactive but alive",
+       "emoji": "💤",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "Martian Life Could Linger Beneath Surface Crust",
+     "en": "While the surface of Mars is notoriously **inhospitable** due to ionizing radiation, drastic temperature swings, and severe aridity, researchers argue that microscopic life might still persist directly below the ground. Drawing analogies to endolithic organisms inhabiting Antarctic deserts, a new perspective paper outlines several survival mechanisms for prospective Martian biota. By residing beneath thin salt deposits, specialized organisms could shield themselves from lethal solar exposure. These hypothetical microbes might survive in a state of suspended animation, remaining **quiescent** for most of the Martian year and resurrecting during rare intervals of atmospheric moisture to sustain **cellular** viability.",
+     "zh": "火星地表長年承受致命的游離輻射、極端溫差與極度乾燥，被視為生命禁區。然而頂尖科學家在最新論文中提出，微型生命仍有可能存活於地表鹽層下方數毫米處。研究團隊借鏡地球南極耐極限生物的生存策略，指出火星微生物或能藉由鹽殼阻擋強烈紫外線，並在一年中絕大多數時間維持深度休眠，僅在空氣濕度短暫提升的數十小時內甦醒修復細胞，以維持生命跡象。",
+     "words": [
+      {
+       "w": "inhospitable",
+       "ipa": "/ˌɪn.hɑːˈspɪt̬.ə.bəl/",
+       "pos": "adj.",
+       "zh": "環境惡劣的；不宜居的",
+       "en": "harsh and difficult to inhabit",
+       "emoji": "🏜️",
+       "est": true
+      },
+      {
+       "w": "quiescent",
+       "ipa": "/kwiˈes.ənt/",
+       "pos": "adj.",
+       "zh": "靜止的；休眠的",
+       "en": "dormant or completely inactive",
+       "emoji": "🧊",
+       "est": true
+      },
+      {
+       "w": "cellular",
+       "ipa": "/ˈsel.jə.lɚ/",
+       "pos": "adj.",
+       "zh": "細胞的",
+       "en": "relating to microscopic living cells",
+       "emoji": "🔬",
+       "est": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "The Prestige",
+   "zh_title": "頂尖對決",
+   "genre": "懸疑 Mystery",
+   "meta": "導演 Christopher Nolan・Hugh Jackman、Christian Bale、Michael Caine",
+   "plot_zh": "兩位十九世紀魔術師為了破解彼此的絕技，展開一場走火入魔的致命宿怨。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"film poster\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><rect x=\"10\" y=\"10\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#3e4e7a\"/><text x=\"48\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#ffffff\">The Prestige</text></svg>",
+   "lines": [
+    {
+     "en": "Are you watching closely?",
+     "zh": "你有在仔細看嗎？",
+     "speaker": "Alfred Borden（Christian Bale）"
+    },
+    {
+     "en": "Now you're looking for the secret. But you won't find it because, of course, you're not really looking. You don't really want to work it out. You want to be fooled.",
+     "zh": "現在你在找祕密，但你找不到，因為你其實並沒有真的在找。你並不想真的弄明白，你想被騙。",
+     "speaker": "Cutter（Michael Caine）"
+    }
+   ],
+   "source": "台詞文字取自：Filmsite「2000 年代經典台詞」",
+   "words": {
+    "A2": [
+     {
+      "w": "secret",
+      "ipa": "/ˈsiː.krət/",
+      "pos": "n.",
+      "zh": "祕密",
+      "en": "something kept hidden from others",
+      "emoji": "🤫"
+     }
+    ],
+    "B1": [
+     {
+      "w": "closely",
+      "ipa": "/ˈkloʊs.li/",
+      "pos": "adv.",
+      "zh": "仔細地；專注地",
+      "en": "carefully with great attention",
+      "emoji": "🔍"
+     }
+    ],
+    "B2": []
+   },
+   "classic": true,
+   "year": 2006,
+   "source_url": "https://www.filmsite.org/2000squotes.html"
+  },
+  {
+   "title": "A Christmas Story",
+   "genre": "家庭喜劇 Comedy",
+   "meta": "導演 Bob Clark・Peter Billingsley、Melinda Dillon",
+   "plot_zh": "小男孩在聖誕節渴望獲得一把氣步槍，卻不斷遭到身邊所有大人的反對與警告。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"film poster\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><rect x=\"10\" y=\"10\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#3e4e7a\"/><text x=\"48\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#ffffff\">A Christmas Stor</text></svg>",
+   "lines": [
+    {
+     "en": "You'll shoot your eye out.",
+     "zh": "你會把自己的眼睛射瞎的。",
+     "speaker": "Mrs. Parker（Melinda Dillon）"
+    }
+   ],
+   "source": "台詞文字取自：AFI 百大台詞 400 句入圍名單（Filmsite 整理）",
+   "words": {
+    "A2": [
+     {
+      "w": "shoot",
+      "ipa": "/ʃuːt/",
+      "pos": "v.",
+      "zh": "射擊；射出",
+      "en": "to fire a weapon or projectile",
+      "emoji": "🎯"
+     }
+    ]
+   },
+   "classic": true,
+   "year": 1983,
+   "source_url": "https://www.filmsite.org/afi400quotes.html"
+  }
+ ],
+ "pattern": {
+  "A2": {
+   "sentence": "Farmers usually throw away strawberry leaves after picking the fruit.",
+   "name": "Frequency Adverbs & Prepositional Gerunds",
+   "name_zh": "頻率副詞與介系詞後接動名詞結構",
+   "parts": [
+    {
+     "t": "Farmers",
+     "r": "主詞"
+    },
+    {
+     "t": "usually throw away",
+     "r": "動詞片語（頻率副詞 + 動詞）",
+     "n": "usually 放於一般動詞之前"
+    },
+    {
+     "t": "strawberry leaves",
+     "r": "受詞"
+    },
+    {
+     "t": "after picking the fruit.",
+     "r": "時間修飾語（介系詞 after + 動名詞）"
+    }
+   ],
+   "explain": "此句呈現日常生活中的習慣動作。通常頻率副詞（如 usually、often）置於一般動詞前面；而介系詞（如 after、before）後方遇到動詞時，必須轉為動名詞（V-ing）形式。",
+   "examples": [
+    {
+     "en": "She usually drinks a glass of warm water after waking up.",
+     "zh": "她起床後通常會喝一杯溫水。"
+    },
+    {
+     "en": "They usually wash their hands after playing in the park.",
+     "zh": "他們在公園玩耍後通常會洗手。"
+    }
+   ],
+   "tip": "after 後面接動作時記得加 -ing，不要直接寫原型動詞 after pick。"
+  },
+  "B1": {
+   "sentence": "Unlike the fast, exhausting pace of the previous year, the sheep encourages people to seek balance and nurture their personal relationships.",
+   "name": "Prepositional Contrast & Verb + Object + Infinitive",
+   "name_zh": "Unlike 對比結構與 encourage sb to V",
+   "parts": [
+    {
+     "t": "Unlike the fast, exhausting pace of the previous year,",
+     "r": "對比介系詞片語",
+     "n": "Unlike + 名詞，形成前後情況對比"
+    },
+    {
+     "t": "the sheep",
+     "r": "主詞"
+    },
+    {
+     "t": "encourages",
+     "r": "述語動詞"
+    },
+    {
+     "t": "people",
+     "r": "受詞"
+    },
+    {
+     "t": "to seek balance and nurture their personal relationships.",
+     "r": "受詞補語（不定詞片語）",
+     "n": "to seek 與 nurture 形成對稱平行"
+    }
+   ],
+   "explain": "句首用 Unlike 引導名詞片語，能俐落地將今年與去年的氛圍做強烈對比；主要子句則運用「encourage + 受詞 + to V」句型，表示某事物鼓舞或激勵某人去執行特定行為。",
+   "examples": [
+    {
+     "en": "Unlike his quiet brother, Leo always encourages friends to try new outdoor sports.",
+     "zh": "與他沉靜的哥哥不同，里奧總是鼓勵朋友嘗試新的戶外運動。"
+    },
+    {
+     "en": "Unlike the noisy city center, the countryside encourages visitors to slow down and relax.",
+     "zh": "與喧鬧的市中心不同，鄉村能促使遊客放慢腳步並好好放鬆。"
+    }
+   ],
+   "tip": "Unlike 是介系詞，後面只能接名詞或代名詞，不可直接接完整子句。"
+  },
+  "B2": {
+   "sentence": "The White House announced a steep increase in tariffs on Canadian passenger vehicles and automotive parts, raising the rate from 25% to 35%.",
+   "name": "Participle Clauses of Result",
+   "name_zh": "現在分詞表伴隨結果（Participle Clause of Result）",
+   "parts": [
+    {
+     "t": "The White House",
+     "r": "主詞"
+    },
+    {
+     "t": "announced",
+     "r": "及物動詞"
+    },
+    {
+     "t": "a steep increase in tariffs on Canadian passenger vehicles and automotive parts,",
+     "r": "受詞及介系詞修飾語"
+    },
+    {
+     "t": "raising the rate from 25% to 35%.",
+     "r": "分詞構句（表結果）",
+     "n": "現在分詞片語修飾前述整件事帶來的結果"
+    }
+   ],
+   "explain": "在主子句完整陳述事件後，句尾用逗號加上現在分詞（V-ing），常被用來補充說明該事件直接造成的結果或後續伴隨狀態，免去使用 and it raised... 的繁瑣，使新聞行文更緊湊專業。",
+   "examples": [
+    {
+     "en": "The central bank raised interest rates yesterday, increasing borrowing costs for homeowners.",
+     "zh": "央行昨日調升利率，使得購屋者的貸款成本隨之增加。"
+    },
+    {
+     "en": "The airline canceled dozens of flights due to the storm, leaving hundreds of travelers stranded at the airport.",
+     "zh": "暴風雨導致航空公司取消數十班航班，讓數百名旅客滯留在機場。"
+    }
+   ],
+   "tip": "逗號後的 V-ing 必須與主句主詞有邏輯主動關係，或指稱前述整個事件所帶來的結果。"
+  },
+  "C1": {
+   "sentence": "This departure from his customary assertions—which previously framed political integration as an inexorable historical mandate—signaled a deliberate rhetorical recalibration.",
+   "name": "Parenthetical Relative Clause via Em Dashes",
+   "name_zh": "破折號插入非限定關係子句",
+   "parts": [
+    {
+     "t": "This departure from his customary",
+     "r": "主詞核心前置語",
+     "n": "指示代詞與介系詞起頭"
+    },
+    {
+     "t": "assertions—which previously framed political integration as an inexorable historical",
+     "r": "名詞與插入子句前段",
+     "n": "assertions 搭配破折號插入的非限定關係子句"
+    },
+    {
+     "t": "mandate—signaled",
+     "r": "插入語結尾與主要動詞",
+     "n": "破折號閉合插入語並接主要動詞 signaled"
+    },
+    {
+     "t": "a deliberate rhetorical recalibration.",
+     "r": "受詞名詞組",
+     "n": "動詞 signaled 的受詞"
+    }
+   ],
+   "explain": "作者在主詞名詞組後方使用一對破折號（em dashes），插入以 which 引導的非限定關係子句，提供讀者深刻的背景脈絡；這種寫法能使長句層次分明，既補充高密度的背景資訊，又保留主幹動詞 signaled 的推動力。",
+   "examples": [
+    {
+     "en": "The minister's sudden resignation—which caught even his closest aides completely off guard—signaled a profound shift in foreign policy.",
+     "zh": "部長的突然辭職——這讓連他最親密的幕僚都始料未及——標誌著外交政策的重大轉變。"
+    },
+    {
+     "en": "Her radical proposal—which fundamentally questioned the feasibility of the project—sparked heated debate among board members.",
+     "zh": "她激進的提案——根本性地質疑了該專案的可行性——在董事會成員間引發了激烈爭辯。"
+    }
+   ],
+   "tip": "破折號插入語雖然拉長了主詞與動詞的距離，但主幹動詞（signaled）的時態與單複數仍必須由前方核心主詞（This departure）決定。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "The **giant** elephant walked through the forest.",
+    "opts": [
+     "巨大的",
+     "微小的",
+     "美麗的",
+     "危險的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "She gave him a **gentle** smile.",
+    "opts": [
+     "憤怒的",
+     "溫和的",
+     "冷漠的",
+     "大聲的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Parents always try to **protect** their children.",
+    "opts": [
+     "處罰",
+     "訓練",
+     "保護",
+     "遺棄"
+    ],
+    "ok": 2
+   }
+  ],
+  "B1": [
+   {
+    "q": "The lion is a dangerous **predator**.",
+    "opts": [
+     "掠食動物",
+     "草食動物",
+     "寵物",
+     "昆蟲"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "They found an **ancient** castle on the hill.",
+    "opts": [
+     "現代的",
+     "古老的",
+     "昂貴的",
+     "堅固的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Drinking water can **promote** good health.",
+    "opts": [
+     "破壞",
+     "延緩",
+     "促進",
+     "忽視"
+    ],
+    "ok": 2
+   }
+  ],
+  "B2": [
+   {
+    "q": "Doctors studied the **prevalence** of the disease.",
+    "opts": [
+     "盛行率",
+     "治療法",
+     "起源",
+     "副作用"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "She is a **resilient** person who never gives up.",
+    "opts": [
+     "軟弱的",
+     "有適應力的",
+     "衝動的",
+     "嚴肅的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The volcano has been **dormant** for years.",
+    "opts": [
+     "活躍的",
+     "危險的",
+     "休眠的",
+     "美麗的"
+    ],
+    "ok": 2
+   }
+  ],
+  "C1": [
+   {
+    "q": "They felt a strong sense of **kinship** with each other.",
+    "opts": [
+     "親族關係",
+     "競爭意識",
+     "敵意",
+     "陌生感"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The government decided to lower the **tariff** on imported goods.",
+    "opts": [
+     "利息",
+     "關稅",
+     "罰款",
+     "補助金"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The disease remained in a **quiescent** state for months.",
+    "opts": [
+     "惡化的",
+     "劇烈的",
+     "靜止的",
+     "傳播的"
+    ],
+    "ok": 2
+   }
+  ]
+ },
+ "movie_note": "今日兩部片呈現了截然不同的經典張力：諾蘭以魔術幻象探討執念，節日喜劇則以童年願望道出令人莞爾的警世名言。"
+}
