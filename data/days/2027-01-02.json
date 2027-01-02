@@ -1,0 +1,766 @@
+{
+ "date": "2027-01-02",
+ "news_label": "12 月 29 日–1 月 2 日的國際消息",
+ "news": [
+  {
+   "id": "c01",
+   "tag": "國際貿易 Trade",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Auto parts and tariff barrier\"><rect width=\"320\" height=\"110\" fill=\"#1e293b\"/><rect x=\"0\" y=\"88\" width=\"320\" height=\"22\" fill=\"#334155\"/><circle cx=\"95\" cy=\"55\" r=\"28\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"10\" stroke-dasharray=\"14 6\"/><circle cx=\"95\" cy=\"55\" r=\"10\" fill=\"#cbd5e1\"/><path d=\"M50 78 h90 v-12 l-20 -18 h-45 l-15 15 z\" fill=\"#38bdf8\" opacity=\"0.85\"/><circle cx=\"75\" cy=\"78\" r=\"8\" fill=\"#0f172a\"/><circle cx=\"120\" cy=\"78\" r=\"8\" fill=\"#0f172a\"/><rect x=\"180\" y=\"20\" width=\"12\" height=\"70\" fill=\"#ef4444\"/><rect x=\"180\" y=\"32\" width=\"110\" height=\"8\" fill=\"#ef4444\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-dasharray=\"10 10\"/><polygon points=\"240,48 260,68 250,68 250,85 230,85 230,68 220,68\" fill=\"#f59e0b\"/></svg>",
+   "source": {
+    "name": "The Japan Times",
+    "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
+    "date": "2027-01-02",
+    "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/"
+   },
+   "levels": {
+    "B2": {
+     "title": "Trump Imposes New Tariffs on Canadian Auto Parts",
+     "en": "United States President Donald Trump signed an order to place 35% taxes on core vehicle components manufactured in Canada. Previously, Canadian and Mexican parts had received exemptions to protect American car manufacturers from supply chain disruptions. This decision puts pressure on Canadian Prime Minister Mark Carney to respond. The automotive **sector** is economically critical for Canada, supporting tens of thousands of workers who **assemble** vehicles or produce spare parts. Carney must now balance trade relations against domestic industrial priorities.",
+     "zh": "美國總統川普簽署命令，對加拿大生產的核心汽車零組件課徵 35% 關稅。此前，為避免美國車廠供應鏈陷入混亂，加拿大與墨西哥零件曾獲豁免。此舉讓加拿大總理卡尼面臨強大壓力。汽車製造業對加拿大極具經濟重要性，數萬名從事組裝及零件生產的工人仰賴該產業維生，卡尼必須在對美貿易與國內產業保護之間做出取捨。",
+     "words": [
+      {
+       "w": "assemble",
+       "ipa": "/əˈsɛmbəl/",
+       "pos": "v.",
+       "zh": "組裝；裝配",
+       "en": "put together the parts of something",
+       "emoji": "🔧"
+      },
+      {
+       "w": "sector",
+       "ipa": "/ˈsɛktər/",
+       "pos": "n.",
+       "zh": "產業；領域",
+       "en": "a particular part of a country's economy",
+       "emoji": "🏭"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Carney Faces Critical Dilemma as U.S. Auto Levies Loom",
+     "en": "Canadian Prime Minister Mark Carney confronts intense political demands to **retaliate** against aggressive U.S. trade measures. President Donald Trump ordered 35% duties on Canadian core automotive components, ending previous protections designed to avert cross-border supply chain **havoc**. Canada's vehicle parts industry employs roughly 65,000 workers directly, alongside tens of thousands more in related assembly sectors. Carney must weigh the domestic economic fallout against the broader risks of an escalating North American trade dispute.",
+     "zh": "加拿大總理卡尼正承受來自國內的強烈政治壓力，需決定是否對美國的新貿易政策展開反擊。美國總統川普簽署命令，對加拿大核心汽車零件開徵 35% 關稅，打破了過去為防止跨國供應鏈混亂而給予的豁免。加拿大汽車零件業直接雇用約 6.5 萬名員工，若計入組裝等周邊產業人數更眾，卡尼必須在保護本國經濟與避免貿易爭端升級間審慎權衡。",
+     "words": [
+      {
+       "w": "retaliate",
+       "ipa": "/rɪˈtæliˌeɪt/",
+       "pos": "v.",
+       "zh": "報復；反擊",
+       "en": "react to an attack or injury",
+       "emoji": "⚔️",
+       "est": true
+      },
+      {
+       "w": "havoc",
+       "ipa": "/ˈhævək/",
+       "pos": "n.",
+       "zh": "混亂；嚴重破壞",
+       "en": "widespread destruction or great confusion",
+       "emoji": "🌪️",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c02",
+   "tag": "科學 Science",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Brain silhouette with glowing neural synapses\"><rect width=\"320\" height=\"110\" fill=\"#0f172a\"/><path d=\"M160 20 C130 20 110 38 110 60 C110 75 120 86 135 90 C145 92 155 88 160 82 C165 88 175 92 185 90 C200 86 210 75 210 60 C210 38 190 20 160 20 Z\" fill=\"#334155\"/><circle cx=\"145\" cy=\"52\" r=\"16\" fill=\"#6366f1\" opacity=\"0.4\"/><circle cx=\"175\" cy=\"50\" r=\"12\" fill=\"#38bdf8\" opacity=\"0.4\"/><circle cx=\"145\" cy=\"52\" r=\"5\" fill=\"#818cf8\"/><circle cx=\"175\" cy=\"50\" r=\"4\" fill=\"#38bdf8\"/><circle cx=\"160\" cy=\"68\" r=\"3.5\" fill=\"#c084fc\"/><path d=\"M145 52 L160 68 L175 50\" stroke=\"#a5b4fc\" stroke-width=\"2\" fill=\"none\"/><path d=\"M125 45 Q135 48 145 52 Q150 40 160 35\" stroke=\"#64748b\" stroke-width=\"1.5\" fill=\"none\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+    "date": "2027-01-01",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Scientists Find Brain Cells Linked to Depression",
+     "en": "Scientists in Canada have made an exciting discovery. They found two kinds of brain cells that change in people who suffer from depression. Depression is a serious illness that affects millions of people across the **globe**. In these cells, special systems that control human mood and stress stop working normally. The researchers hope their work will help doctors invent better medicine to help sad **patients** feel well again.",
+     "zh": "加拿大麥基爾大學的科學家獲得了振奮人心的研究進展。他們首次找出兩種在大腦中活性發生改變的特定細胞，這些改變與憂鬱症密切相關。憂鬱症影響著全球上億人口，在患者的這兩類腦細胞中，調節情緒與壓力的機制出現了異常。研究團隊期望這項突破能引導醫學界研發出更具針對性的藥物，幫助患者重獲健康生活。",
+     "words": [
+      {
+       "w": "globe",
+       "ipa": "/ɡloʊb/",
+       "pos": "n.",
+       "zh": "地球；全球",
+       "en": "the earth or world",
+       "emoji": "🌍"
+      },
+      {
+       "w": "patient",
+       "ipa": "/ˈpeɪʃənt/",
+       "pos": "n.",
+       "zh": "病人；患者",
+       "forms": [
+        "patients"
+       ],
+       "en": "a person receiving medical care",
+       "emoji": "🏥"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Breakthrough Pinpoints Specific Brain Cells in Depression",
+     "en": "For the first time, researchers at McGill University have pinpointed two specific brain cell types linked to depression. Published in Nature Genetics, the study reveals altered gene activity that causes severe disruptions in how the brain handles mood, stress, and inflammation. Depression is a major cause of **disability** worldwide, affecting over 264 million people. By tracking cellular changes in a rare brain bank, scientists obtained a much clearer picture of the disorder, creating new opportunities for targeted clinical **treatments**.",
+     "zh": "麥基爾大學的研究團隊在《自然遺傳學》發表最新成果，首次精準鎖定兩種與憂鬱症相關的腦細胞。研究顯示，這些細胞的基因活性改變，干擾了大腦處理情緒、壓力和發炎反應的系統。憂鬱症在全球造成超過 2.64 億人身心失調。科學家透過罕見的大腦組織庫追蹤細胞變化，更清晰地掌握了此疾病的生物機制，為未來精準醫療奠定基礎。",
+     "words": [
+      {
+       "w": "disability",
+       "ipa": "/ˌdɪsəˈbɪləti/",
+       "pos": "n.",
+       "zh": "殘疾；障礙",
+       "en": "a physical or mental condition that limits a person's movements or activities",
+       "emoji": "♿"
+      },
+      {
+       "w": "treatment",
+       "ipa": "/ˈtriːtmənt/",
+       "pos": "n.",
+       "zh": "治療",
+       "forms": [
+        "treatments"
+       ],
+       "en": "medical care given to a patient",
+       "emoji": "💊"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c04",
+   "tag": "國際軍事 Military",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Military jets and explosion silhouette\"><rect width=\"320\" height=\"110\" fill=\"#1c1917\"/><rect x=\"0\" y=\"92\" width=\"320\" height=\"18\" fill=\"#292524\"/><polygon points=\"230,95 245,65 260,80 275,55 290,95\" fill=\"#ea580c\"/><polygon points=\"242,95 252,70 265,95\" fill=\"#facc15\"/><polygon points=\"50,30 85,38 75,42 60,42 45,45 40,40\" fill=\"#94a3b8\"/><polygon points=\"110,48 145,56 135,60 120,60 105,63 100,58\" fill=\"#cbd5e1\"/><path d=\"M140 58 Q190 70 240 76\" stroke=\"#f97316\" stroke-width=\"2\" stroke-dasharray=\"6 4\" fill=\"none\"/><circle cx=\"255\" cy=\"72\" r=\"8\" fill=\"#fef08a\" opacity=\"0.6\"/></svg>",
+   "source": {
+    "name": "The Japan Times",
+    "title": "U.S. and Israel launch new strikes against Iran after monthslong lull",
+    "date": "2027-01-02",
+    "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/"
+   },
+   "levels": {
+    "B2": {
+     "title": "U.S. and Israel Launch Major Strikes on Iran",
+     "en": "The United States and Israel launched widespread military strikes against targets in Iran, marking a dramatic end to a monthslong **lull** in direct conflict. Talks regarding the Strait of Hormuz and Iranian nuclear ambitions had reached a complete **deadlock**. U.S. President Donald Trump confirmed the joint missile and aerial assault, calling it an unprecedented modern operation. He warned Iranian leaders that any **retaliation** against regional energy facilities would lead to the destruction of Iran's own energy infrastructure and economy.",
+     "zh": "美國與以色列對伊朗境內的多處目標發動大規模軍事打擊，打破了數個月以來的平靜局勢。此前，雙方針對荷姆茲海峽通航及伊朗核計畫的談判陷入僵局。美國總統川普透過社群平台證實此次聯合飛彈與無人機空襲行動，並強調若伊朗膽敢襲擊中東區域的能源設施，其本國的能源網絡與整體經濟將面臨毀滅性的打擊。",
+     "words": [
+      {
+       "w": "lull",
+       "ipa": "/lʌl/",
+       "pos": "n.",
+       "zh": "暫時平靜；間歇",
+       "en": "a temporary period of calm",
+       "emoji": "⏸️",
+       "est": true
+      },
+      {
+       "w": "deadlock",
+       "ipa": "/ˈdɛdˌlɑːk/",
+       "pos": "n.",
+       "zh": "僵局",
+       "en": "a situation where no progress is possible",
+       "emoji": "🔒",
+       "est": true
+      },
+      {
+       "w": "retaliation",
+       "ipa": "/rɪˌtæliˈeɪʃən/",
+       "pos": "n.",
+       "zh": "報復行動",
+       "en": "action taken in return for an injury",
+       "emoji": "💥",
+       "est": true
+      }
+     ]
+    },
+    "C1": {
+     "title": "U.S. and Israeli Forces Conduct Unprecedented Strikes Across Iran",
+     "en": "Following prolonged, **deadlocked** diplomatic talks regarding Iranian nuclear development and maritime navigation through the Strait of Hormuz, American and Israeli forces carried out massive missile and drone strikes against Iran. Donald Trump declared that this joint aerial campaign represents an extraordinary demonstration of military power. The U.S. administration explicitly threatened that any subsequent attacks against regional energy networks would cause Iranian infrastructure and economic assets to be simultaneously **obliterated**.",
+     "zh": "在針對伊朗核計畫與荷姆茲海峽航行安全的外交談判陷入僵局後，美軍與以色列軍隊向伊朗發動大規模聯合飛彈與無人機空襲。川普宣稱這是當代罕見的軍事行動，並對伊朗發出嚴厲警告，強調若該國膽敢報復波斯灣周邊的能源樞紐，美方將毫不猶豫地同步摧毀伊朗國內所有的能源基礎建設與經濟支柱。",
+     "words": [
+      {
+       "w": "deadlocked",
+       "ipa": "/ˈdɛdˌlɑːkt/",
+       "pos": "adj.",
+       "zh": "陷入僵局的",
+       "en": "unable to reach an agreement",
+       "emoji": "🚫",
+       "est": true
+      },
+      {
+       "w": "obliterate",
+       "ipa": "/əˈblɪtəˌreɪt/",
+       "pos": "v.",
+       "zh": "完全摧毀；消滅",
+       "forms": [
+        "obliterated"
+       ],
+       "en": "destroy utterly and wipe out completely",
+       "emoji": "💣",
+       "est": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c06",
+   "tag": "健康醫療 Health",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Heart symbol with steady pulse wave\"><rect width=\"320\" height=\"110\" fill=\"#022c22\"/><path d=\"M160 32 C150 18 128 18 118 30 C106 44 116 66 160 92 C204 66 214 44 202 30 C192 18 170 18 160 32 Z\" fill=\"#059669\" opacity=\"0.4\"/><path d=\"M160 40 C152 28 134 28 126 38 C116 50 125 68 160 88 C195 68 204 50 194 38 C186 28 168 28 160 40 Z\" fill=\"#10b981\"/><path d=\"M20 62 L90 62 L105 45 L118 78 L132 55 L142 62 L300 62\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"160\" cy=\"88\" r=\"3\" fill=\"#a7f3d0\"/><circle cx=\"240\" cy=\"62\" r=\"4\" fill=\"#34d399\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "How low should your blood pressure go? Researchers make the case for going lower",
+    "date": "2026-12-30",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm"
+   },
+   "levels": {
+    "A2": {
+     "title": "Why Lower Blood Pressure Is Better for Hearts",
+     "en": "Doctors often check your blood pressure to see if you are healthy. A new report says having lower blood pressure can protect your heart. When blood pressure goes below 120, people have less risk of heart attacks and strokes. Some people worry about the bad **effects** of taking too many pills. However, researchers say the real benefits for your body are much bigger than the **trouble** of taking medicine.",
+     "zh": "醫師通常會藉由測量血壓來評估身體健康。麻省總醫院布朗學院的最新研究指出，將收縮壓控制在更低的水準對心臟更有益。當收縮壓降至 120 毫米汞柱以下時，中風與心臟病發作的風險顯著下降。儘管有些患者擔心用藥過度帶來的副作用，但科學家透過電腦模型計算證實，積極降血壓所獲得的長期健康益處遠大於副作用風險。",
+     "words": [
+      {
+       "w": "effect",
+       "ipa": "/ɪˈfɛkt/",
+       "pos": "n.",
+       "zh": "效果；影響",
+       "forms": [
+        "effects"
+       ],
+       "en": "a change caused by something",
+       "emoji": "✨"
+      },
+      {
+       "w": "trouble",
+       "ipa": "/ˈtrʌbəl/",
+       "pos": "n.",
+       "zh": "麻煩；困擾",
+       "en": "difficulty or problems",
+       "emoji": "😟"
+      }
+     ]
+    },
+    "B1": {
+     "title": "Lowering Systolic Blood Pressure Cuts Cardiovascular Risks",
+     "en": "Targeting a lower systolic blood pressure could offer better **protection** against heart attacks and heart failure. Researchers from Mass General Brigham analyzed extensive health data to evaluate targets below 120, 130, and 140 mm Hg. Systolic pressure measures the force placed on artery walls during heart beats. The study concluded that even though imperfect readings or intensive medications might cause minor adverse **symptoms**, the long-term health benefits comfortably outweigh the risks of overtreatment.",
+     "zh": "麻省總醫院布朗學院研究團隊發現，設定較低的收縮壓目標有助於大幅降低心臟病與心臟衰竭機率。研究人員利用長期健康模擬模型，分析了收縮壓低於 120、130 及 140 毫米汞柱三種目標值。收縮壓是指心臟收縮時動脈壁承受的壓力。結果顯示，即使測量有微小誤差或藥物可能產生副作用，積極控制血壓為整體人群帶來的益處仍明顯高於過度治療的風險。",
+     "words": [
+      {
+       "w": "protection",
+       "ipa": "/prəˈtɛkʃən/",
+       "pos": "n.",
+       "zh": "保護；防護",
+       "en": "the state of being kept safe",
+       "emoji": "🛡️"
+      },
+      {
+       "w": "symptom",
+       "ipa": "/ˈsɪmptəm/",
+       "pos": "n.",
+       "zh": "症狀",
+       "forms": [
+        "symptoms"
+       ],
+       "en": "a physical feature that indicates an illness",
+       "emoji": "🤒"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c07",
+   "tag": "人物教育 Education",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Dolphins jumping above sea waves\"><rect width=\"320\" height=\"110\" fill=\"#0369a1\"/><circle cx=\"270\" cy=\"35\" r=\"16\" fill=\"#fef08a\"/><path d=\"M0 80 Q40 72 80 80 T160 80 T240 80 T320 80 L320 110 L0 110 Z\" fill=\"#0284c7\"/><path d=\"M0 92 Q40 86 80 92 T160 92 T240 92 T320 92 L320 110 L0 110 Z\" fill=\"#075985\"/><path d=\"M90 68 C110 40 145 35 170 48 C160 46 142 48 132 58 C130 52 122 50 118 55 C122 62 120 68 116 72 C106 72 96 70 90 68 Z\" fill=\"#f8fafc\"/><polygon points=\"92,68 80,62 84,72\" fill=\"#f8fafc\"/><path d=\"M175 75 C190 54 216 50 235 60 C228 58 214 60 206 68 C204 63 198 62 195 66 C198 71 196 76 193 78 Z\" fill=\"#bae6fd\"/><polygon points=\"176,75 168,70 171,78\" fill=\"#bae6fd\"/></svg>",
+   "source": {
+    "name": "The Japan Times",
+    "title": "A sea of opportunity: How MEXT scholarships connect global talent with Japan",
+    "date": "2027-01-02",
+    "url": "https://www.japantimes.co.jp/environment/2027/01/02/wildlife/british-researcher-mie-dolphins/"
+   },
+   "levels": {
+    "A2": {
+     "title": "British Student Follows Wild Dolphins in Japan",
+     "en": "Leanne Rosser is a British student living in Japan. Ten years ago, she moved there to teach English without any science **background**. Today, she studies wild dolphins in Mutsu Bay. She won a special scholarship from the Japanese **ministry** of education. This money pays for her university school fees and living costs. Rosser says watching wild dolphins swim freely in the cold ocean is her childhood **dream** come true.",
+     "zh": "來自英國的羅瑟在過去十年居住在日本。十年前她抵達日本時毫無科學背景，僅打算從事一年的英語教學。如今 37 歲的她在三重大學攻讀海洋生物學博士，並在青森縣陸奧灣追蹤野生太平洋斑紋海豚。她成功獲得了日本文部科學省（MEXT）全額獎學金資助學費與生活費，羅瑟高興地表示這讓她完成了長久以來的夢想。",
+     "words": [
+      {
+       "w": "background",
+       "ipa": "/ˈbækɡraʊnd/",
+       "pos": "n.",
+       "zh": "背景；經歷",
+       "en": "a person's education or experience",
+       "emoji": "📋"
+      },
+      {
+       "w": "ministry",
+       "ipa": "/ˈmɪnɪstri/",
+       "pos": "n.",
+       "zh": "（政府的）部",
+       "en": "a government department",
+       "emoji": "🏛️",
+       "est": true
+      },
+      {
+       "w": "dream",
+       "ipa": "/driːm/",
+       "pos": "n.",
+       "zh": "夢想",
+       "en": "something that you hope to achieve",
+       "emoji": "💭"
+      }
+     ]
+    },
+    "B1": {
+     "title": "How Japan’s MEXT Scholarship Supports Marine Research",
+     "en": "British researcher Leanne Rosser transformed her life from an English instructor into a marine biologist studying wild dolphins in Japan. Supported by a prestigious Japanese government scholarship known as MEXT, she **currently** conducts doctoral fieldwork in Aomori Prefecture. Established in 1954 to assist international scholars, the initiative covers tuition, flights, and monthly living expenses. While the program **frequently** favors traditional engineering degrees, Rosser successfully earned backing to preserve wild dolphins in their natural marine habitat.",
+     "zh": "英國籍的羅瑟成功從一名英語教師轉型為研究野生海豚的海洋生物學家。在獲得日本文部科學省（MEXT）公費獎學金的支持下，她正在三重大學攻讀博士學位，每年春天前往青森縣陸奧灣實地觀察野生海豚。該獎學金創設於 1954 年，旨在支持與日本建交國家的國際學生，全額補助學費與機票生活費，協助各領域青年學者專心投入前沿研究。",
+     "words": [
+      {
+       "w": "currently",
+       "ipa": "/ˈkɜːrəntli/",
+       "pos": "adv.",
+       "zh": "目前",
+       "en": "at the present time",
+       "emoji": "📅"
+      },
+      {
+       "w": "frequently",
+       "ipa": "/ˈfriːkwəntli/",
+       "pos": "adv.",
+       "zh": "經常；頻繁地",
+       "en": "often or regularly",
+       "emoji": "🔄"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c26",
+   "tag": "地球科學 Earth Science",
+   "art": "<svg class=\"art\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Curved tectonic fault slip under ground\"><rect width=\"320\" height=\"110\" fill=\"#451a03\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"35\" fill=\"#15803d\"/><path d=\"M0 35 L120 35 C150 48 170 70 190 110 L0 110 Z\" fill=\"#78350f\"/><path d=\"M120 35 C150 48 170 70 190 110 L320 110 L320 35 Z\" fill=\"#9a3412\"/><path d=\"M120 35 C150 48 170 70 190 110\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/><polygon points=\"130,55 142,50 138,62\" fill=\"#fef08a\"/><polygon points=\"170,85 162,96 174,94\" fill=\"#fef08a\"/><circle cx=\"152\" cy=\"65\" r=\"8\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.5\" opacity=\"0.8\"/></svg>",
+   "source": {
+    "name": "ScienceDaily",
+    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+    "date": "2026-12-29",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+   },
+   "levels": {
+    "B2": {
+     "title": "Myanmar Earthquake Footage Reveals Curved Fault Slips",
+     "en": "Security camera footage recorded during Myanmar’s 2025 earthquake has provided the first visual evidence that earthquake faults can move along curved paths rather than straight lines. Geophysicists noticed this **groundbreaking** detail while analyzing video clips of the ground shifting rapidly. Although geologists have observed curved scratches called slickenlines on rock surfaces, actual curved movement had never been captured live. This discovery will help scientists refine dynamic models of seismic ruptures and **evaluate** earthquake hazard risks more accurately.",
+     "zh": "在 2025 年緬甸地震期間由監視攝影機拍下的驚人畫面，為科學家提供了首個地震斷層沿曲線路徑滑動的直接視覺證據。地球物理學家在反覆分析地面劇烈位移的影片後，證實了斷層運動並非始終呈直線。地質學家以往只能在岩石摩擦表面觀察到彎曲的擦痕，卻從未親眼目睹其發生過程。該發現將有助於優化地震破裂電腦模型並更精確評估未來災害風險。",
+     "words": [
+      {
+       "w": "groundbreaking",
+       "ipa": "/ˈɡraʊndˌbreɪkɪŋ/",
+       "pos": "adj.",
+       "zh": "突破性的；創新的",
+       "en": "introducing new ideas or discoveries",
+       "emoji": "💡",
+       "est": true
+      },
+      {
+       "w": "evaluate",
+       "ipa": "/ɪˈvæljueɪt/",
+       "pos": "v.",
+       "zh": "評估",
+       "en": "to judge the value or condition of something",
+       "emoji": "📊"
+      }
+     ]
+    },
+    "C1": {
+     "title": "Camera Footage Captures Elusive Curved Slip During Earthquake",
+     "en": "Surveillance footage from Myanmar's 2025 earthquake has yielded the first **empirical** confirmation of curved fault slip. Geophysicists discovered that instead of advancing strictly along a linear path, tectonic blocks shifted along a curved **trajectory**. Prior geological evidence was restricted to curved slickenlines etched upon rock surfaces, but the real-time physical dynamics remained unverified. Published in The Seismic Record, this seismic insight promises to significantly enhance numerical simulations of rupture mechanics and ground motion forecasting.",
+     "zh": "一段記錄 2025 年緬甸地震的監視錄影畫面，為地質學界提供了斷層彎曲滑移的首個實證依據。研究人員發現，板塊在地震初期並非僅沿直線位移，而是呈現明顯的曲線軌跡。在此之前，相關證據僅限於岩石斷層面上刻蝕的摩擦痕跡，從未有過即時動態紀錄。這項發表在《地震紀錄》期刊的研究將顯著提升地震破裂力學數值模擬與地面震動預測的精準度。",
+     "words": [
+      {
+       "w": "empirical",
+       "ipa": "/ɪmˈpɪrɪkəl/",
+       "pos": "adj.",
+       "zh": "實證的；以觀察為依據的",
+       "en": "based on observation rather than theory",
+       "emoji": "🔍",
+       "est": true
+      },
+      {
+       "w": "trajectory",
+       "ipa": "/trəˈdʒɛktəri/",
+       "pos": "n.",
+       "zh": "軌跡；路線",
+       "en": "the curved path of an object",
+       "emoji": "📐",
+       "est": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "movies": [
+  {
+   "title": "Arsenic and Old Lace",
+   "zh_title": "毒藥與老婦",
+   "genre": "喜劇 Comedy",
+   "meta": "導演 Frank Capra・Cary Grant",
+   "plot_zh": "專欄作家在大婚之日意外發現，撫養自己長大的兩位慈祥姑姑竟是連環殺手。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"film poster\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><rect x=\"10\" y=\"10\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#3e4e7a\"/><text x=\"48\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#ffffff\">Arsenic and Old </text></svg>",
+   "lines": [
+    {
+     "en": "Insanity runs in my family. It practically gallops.",
+     "zh": "我們家族有瘋狂的遺傳，簡直是一路狂奔。（run 雙關）",
+     "speaker": "Mortimer Brewster（Cary Grant）"
+    }
+   ],
+   "source": "台詞文字取自：AFI 百大台詞 400 句入圍名單（Filmsite 整理）",
+   "words": {
+    "A2": [],
+    "B2": [
+     {
+      "w": "practically",
+      "ipa": "/ˈpræk.tɪ.kli/",
+      "pos": "adv.",
+      "zh": "簡直；幾乎",
+      "en": "almost or very nearly",
+      "emoji": "🤏"
+     }
+    ],
+    "C1": [
+     {
+      "w": "insanity",
+      "ipa": "/ɪnˈsæn.ə.ti/",
+      "pos": "n.",
+      "zh": "精神錯亂；瘋狂",
+      "en": "seriously disordered state of mind",
+      "emoji": "🤯",
+      "est": true
+     },
+     {
+      "w": "gallop",
+      "match": "gallops",
+      "ipa": "/ˈɡæl.əp/",
+      "pos": "v.",
+      "zh": "飛馳；狂奔",
+      "en": "to progress or run extremely fast",
+      "emoji": "🐎",
+      "est": true
+     }
+    ]
+   },
+   "classic": true,
+   "year": 1944,
+   "source_url": "https://www.filmsite.org/afi400quotes.html"
+  },
+  {
+   "title": "Ghostbusters",
+   "zh_title": "魔鬼剋星",
+   "genre": "喜劇 Comedy",
+   "meta": "導演 Ivan Reitman・Bill Murray、Dan Aykroyd",
+   "plot_zh": "三名失業的大學教授在紐約開設捉鬼公司，意外遭遇意圖毀滅世界的古老惡靈。",
+   "poster": "<svg viewBox=\"0 0 96 132\" role=\"img\" aria-label=\"film poster\"><rect width=\"96\" height=\"132\" fill=\"#1f2747\"/><rect x=\"10\" y=\"10\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#3e4e7a\"/><text x=\"48\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#ffffff\">Ghostbusters</text></svg>",
+   "lines": [
+    {
+     "en": "I've been slimed.",
+     "zh": "我被黏液噴到了。",
+     "speaker": "Dr. Peter Venkman（Bill Murray）"
+    }
+   ],
+   "source": "台詞文字取自：AFI 百大台詞 400 句入圍名單（Filmsite 整理）",
+   "words": {
+    "B2": [
+     {
+      "w": "slime",
+      "match": "slimed",
+      "ipa": "/slaɪm/",
+      "pos": "v.",
+      "zh": "沾滿黏液；被黏液噴塗",
+      "en": "to cover with sticky slimy substance",
+      "emoji": "🟢",
+      "est": true
+     }
+    ]
+   },
+   "classic": true,
+   "year": 1984,
+   "source_url": "https://www.filmsite.org/afi400quotes.html"
+  }
+ ],
+ "pattern": {
+  "A2": {
+   "sentence": "Scientists in Canada have made an exciting discovery.",
+   "name": "Present Perfect Tense",
+   "name_zh": "現在完成式",
+   "parts": [
+    {
+     "t": "Scientists in Canada",
+     "r": "主詞",
+     "n": "加拿大科學家"
+    },
+    {
+     "t": "have made",
+     "r": "現在完成式動詞",
+     "n": "have + 動詞第三態 (p.p.)"
+    },
+    {
+     "t": "an exciting discovery.",
+     "r": "受詞",
+     "n": "令人興奮的發現"
+    }
+   ],
+   "explain": "現在完成式（have / has + 過去分詞）用來表示過去發生的動作對現在造成的影響，或強調動作已經完成的狀態。",
+   "examples": [
+    {
+     "en": "We have solved the problem successfully.",
+     "zh": "我們已經成功解決了這個問題。"
+    },
+    {
+     "en": "She has found a new hobby recently.",
+     "zh": "她最近發現了一個新愛好。"
+    }
+   ],
+   "tip": "在現在完成式中，不可與明確的過去時間副詞（如 yesterday, last year）連用。"
+  },
+  "B1": {
+   "sentence": "Published in Nature Genetics, the study reveals altered gene activity that causes severe disruptions in how the brain handles mood, stress, and inflammation.",
+   "name": "Relative Clause",
+   "name_zh": "關係子句（形容詞子句）",
+   "parts": [
+    {
+     "t": "Published in Nature Genetics,",
+     "r": "過去分詞短語",
+     "n": "修飾主詞 the study"
+    },
+    {
+     "t": "the study",
+     "r": "主詞"
+    },
+    {
+     "t": "reveals",
+     "r": "動詞"
+    },
+    {
+     "t": "altered gene activity",
+     "r": "受詞"
+    },
+    {
+     "t": "that causes severe disruptions in how the brain handles mood, stress, and inflammation.",
+     "r": "關係子句",
+     "n": "關係代名詞 that 引導修飾 altered gene activity"
+    }
+   ],
+   "explain": "關係代名詞 that 用來引導限定關係子句，緊接在先行詞（altered gene activity）之後，用以補充說明該名詞的具體內容與功能。",
+   "examples": [
+    {
+     "en": "This is the novel that won the national award.",
+     "zh": "這就是獲得全國獎項的那本小說。"
+    },
+    {
+     "en": "They created a program that helps children learn English faster.",
+     "zh": "他們開發了一套幫助兒童更快學習英語的程式。"
+    }
+   ],
+   "tip": "作為關係子句的主詞時，that 絕對不能省略。"
+  },
+  "B2": {
+   "sentence": "The automotive sector is economically critical for Canada, supporting tens of thousands of workers who assemble vehicles or produce spare parts.",
+   "name": "Present Participle Clause",
+   "name_zh": "現在分詞構句（補充說明結果或狀態）",
+   "parts": [
+    {
+     "t": "The automotive sector",
+     "r": "主要子句主詞"
+    },
+    {
+     "t": "is",
+     "r": "主要子句動詞"
+    },
+    {
+     "t": "economically critical for Canada,",
+     "r": "主要子句補語與介系詞短語"
+    },
+    {
+     "t": "supporting tens of thousands of workers who assemble vehicles or produce spare parts.",
+     "r": "現在分詞短語",
+     "n": "supporting 引導分詞構句，修飾主詞或補充說明前述句意"
+    }
+   ],
+   "explain": "逗點後使用現在分詞（V-ing）構句，代表與主要子句動詞同時發生的伴隨狀況或產生的結果，可省略連接詞與重複的主詞，使句子更加精煉。",
+   "examples": [
+    {
+     "en": "The new policy passed yesterday, encouraging foreign investments across the country.",
+     "zh": "新政策於昨天通過，鼓勵了全國各地的外國投資。"
+    },
+    {
+     "en": "He worked tirelessly all night, completing the report before dawn.",
+     "zh": "他整晚不知疲倦地工作，在天亮前完成了報告。"
+    }
+   ],
+   "tip": "分詞構句的邏輯主詞必須與主要子句的主詞一致，主動語態用 V-ing，被動語態用 p.p.。"
+  },
+  "C1": {
+   "sentence": "Geophysicists discovered that instead of advancing strictly along a linear path, tectonic blocks shifted along a curved trajectory.",
+   "name": "Clause with Embedded Prepositional Phrase",
+   "name_zh": "帶插入性介系詞短語的名詞子句",
+   "parts": [
+    {
+     "t": "Geophysicists",
+     "r": "主要子句主詞"
+    },
+    {
+     "t": "discovered",
+     "r": "主要子句動詞"
+    },
+    {
+     "t": "that",
+     "r": "名詞子句引導詞"
+    },
+    {
+     "t": "instead of advancing strictly along a linear path,",
+     "r": "插入語／介系詞短語",
+     "n": "表示對比與例外"
+    },
+    {
+     "t": "tectonic blocks",
+     "r": "從屬子句主詞"
+    },
+    {
+     "t": "shifted along a curved trajectory.",
+     "r": "從屬子句動詞與片語"
+    }
+   ],
+   "explain": "在 that 引導的名詞子句開頭插入介系詞短語（instead of...），用來提供對比條件或補充細節，隨後才出現從屬子句的主詞與動詞。這種長句結構能夠豐富文章的邏輯層次。",
+   "examples": [
+    {
+     "en": "Economists warned that rather than relying solely on exports, the government should boost internal consumption.",
+     "zh": "經濟學家警告說，政府不應僅依賴出口，而應提振國內消費。"
+    },
+    {
+     "en": "The manager noted that despite facing strict deadlines, the engineering team maintained exceptionally high quality.",
+     "zh": "經理指出，儘管面臨緊迫的截止日期，工程團隊仍保持了極高的品質。"
+    }
+   ],
+   "tip": "閱讀此類複雜句型時，先劃開插入短語，便能快速抓出從屬子句的核心主詞與動詞。"
+  }
+ },
+ "quiz": {
+  "A2": [
+   {
+    "q": "The scientist made an important **discovery** in the lab.",
+    "opts": [
+     "發現",
+     "發明",
+     "決定"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "We should wear a helmet to **protect** our head.",
+    "opts": [
+     "攻擊",
+     "保護",
+     "練習"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "If you have any **trouble**, please ask for help.",
+    "opts": [
+     "好運",
+     "進步",
+     "麻煩"
+    ],
+    "ok": 2
+   }
+  ],
+  "B1": [
+   {
+    "q": "The medicine may cause **adverse** side effects.",
+    "opts": [
+     "不利的",
+     "有益的",
+     "明顯的"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "Her parents paid for her university **tuition**.",
+    "opts": [
+     "住宿費",
+     "學費",
+     "生活費"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "He **frequently** visits his grandparents on weekends.",
+    "opts": [
+     "偶爾",
+     "罕見地",
+     "經常"
+    ],
+    "ok": 2
+   }
+  ],
+  "B2": [
+   {
+    "q": "There was a short **lull** in the storm before it blew again.",
+    "opts": [
+     "暫時平靜",
+     "強烈爆發",
+     "持續惡化"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The company announced a **groundbreaking** new technology.",
+    "opts": [
+     "傳統的",
+     "突破性的",
+     "過時的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "Icy roads present a serious **hazard** to drivers.",
+    "opts": [
+     "優勢",
+     "機會",
+     "危險"
+    ],
+    "ok": 2
+   }
+  ],
+  "C1": [
+   {
+    "q": "The typhoon caused **havoc** across the coastal city.",
+    "opts": [
+     "混亂與嚴重破壞",
+     "和平與寧靜",
+     "繁榮發展"
+    ],
+    "ok": 0
+   },
+   {
+    "q": "The theory is supported by strong **empirical** evidence.",
+    "opts": [
+     "主觀的",
+     "實證的",
+     "推測的"
+    ],
+    "ok": 1
+   },
+   {
+    "q": "The two events happened **simultaneously** in different cities.",
+    "opts": [
+     "前後相繼地",
+     "同時地",
+     "偶然地"
+    ],
+    "ok": 1
+   }
+  ]
+ },
+ "movie_note": "《毒藥與老婦》中巧用「run（遺傳／跑步）」雙關「gallop（狂奔）」，展現黑色喜劇的機智對白。"
+}
